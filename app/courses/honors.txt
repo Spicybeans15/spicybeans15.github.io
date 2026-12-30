@@ -1,0 +1,139 @@
+# biology-honors
+0-3|A cube-shaped cell grows from 1 cm sides to 3 cm sides. What happens to its surface-to-volume ratio?|It falls from 6 to 1 to 2 to 1|It rises from 2 to 1 to 6 to 1|It stays at 6 to 1|It falls from 9 to 1 to 3 to 1
+1-3|What directly drives ATP synthase in a mitochondrion?|Protons flowing back across the inner membrane|Oxygen splitting into two atoms|Glucose entering the matrix|Electrons joining with ADP
+2-3|Two AaBb parents are crossed and the genes assort independently. What share of offspring shows both dominant traits?|9/16|3/4|3/16|1/2
+3-3|In a population, 16% shows a recessive trait. In Hardy-Weinberg equilibrium, what share are carriers?|48%|36%|40%|84%
+4-0|What happens at the lac operon when lactose is present?|The repressor lets go and transcription can start|The repressor binds more tightly|The lactose genes are cut out|The DNA sequence changes
+4-0|Why do a nerve cell and a skin cell differ if their DNA is the same?|They use different genes|They have different chromosomes|They have lost unused genes|They have different genetic codes
+4-1|In gel electrophoresis, which DNA fragments travel farthest?|The shortest ones|The longest ones|The positively charged ones|The ones with the most genes
+4-1|In PCR, what does the heating step do?|Separates the two strands|Sticks primers to the target|Builds new strands|Sorts fragments by size
+4-2|In CRISPR, what leads the cutting enzyme to the right place?|A guide RNA|A repressor protein|A primer pair|A plasmid
+4-2|What is a plasmid often used for in genetic engineering?|Carrying a gene into a cell|Cutting DNA at a chosen place|Sorting DNA by size|Reading a DNA sequence
+# chemistry-honors
+0-3|What is the electron configuration of oxygen, which has 8 electrons?|1s² 2s² 2p⁴|1s² 2s⁶|1s² 2p⁶|1s² 2s² 2p⁶
+1-3|Carbon dioxide has polar bonds. Why is the molecule nonpolar?|It is straight, so the pulls cancel|It has no lone pairs on oxygen|Its bonds are ionic|It is bent, so the pulls cancel
+2-3|A reaction could make 18.0 g but makes 15.3 g. What is the percent yield?|85%|118%|15%|90%
+3-3|For N₂ + 3H₂ ⇌ 2NH₃, what does raising the pressure do?|Shifts it toward ammonia|Shifts it toward nitrogen and hydrogen|Changes nothing|Stops both reactions
+4-0|At a constant temperature, the volume of a gas is halved. What happens to its pressure?|It doubles|It halves|It stays the same|It becomes four times as large
+4-0|About how much space does 1 mole of an ideal gas take up at 0°C and 1 atm?|22.4 L|1.0 L|8.2 L|273 L
+4-1|How much 2.0 M stock do you need to make 500 mL of 0.10 M acid?|25 mL|50 mL|100 mL|250 mL
+4-1|What is the molarity of 0.50 moles of salt in 2.0 L of solution?|0.25 M|1.0 M|2.5 M|4.0 M
+4-2|What is the pH of 0.010 M HCl, a strong acid?|2|0.01|10|12
+4-2|How does the hydrogen ion concentration at pH 3 compare with pH 5?|100 times greater|2 times greater|20 times greater|100 times smaller
+# economics-honors
+0-3|What does a point inside a production possibilities curve show?|Resources are being wasted|The economy has reached its limit|New technology has arrived|The point cannot be reached yet
+1-3|Who carries more of the burden of a tax?|The side less able to change its behavior|The side that sends in the money|Always the sellers|Always the buyers
+1-4|Up to what point should a firm keep producing to earn the most?|Marginal revenue equals marginal cost|Fixed cost equals variable cost|Total revenue is highest|Average cost is highest
+1-5|In a prisoner's dilemma, why do both firms cut prices?|Each gains by cutting its own price|They agree to do so|The law requires it|Buyers refuse to compare prices
+2-3|What is stagflation?|Falling output with rising prices|Rising output with falling prices|Falling output with falling prices|Rising output with rising prices
+2-4|If banks keep 10 percent of deposits, what is the most money a 100 dollar deposit could support?|1000 dollars|110 dollars|190 dollars|900 dollars
+4-0|Who loses more than others gain when a tariff is added?|Buyers in the country that adds it|Producers in the country that adds it|The government that collects it|Holders of import licenses
+4-0|How does a quota differ from a tariff?|It limits the amount instead of taxing it|It lowers the price at home|It applies only to exports|It removes deadweight loss
+4-1|A dollar goes from buying 100 yen to buying 120. What tends to happen?|US exports fall and imports rise|US exports rise and imports fall|Both rise|Nothing changes for trade
+4-1|What tends to happen to a currency when its country raises interest rates?|It rises, because investors want its assets|It falls, because borrowing costs more|It becomes fixed|It is replaced by another
+4-2|At 7 percent growth a year, about how long does income take to double?|10 years|7 years|35 years|70 years
+4-2|What does the Human Development Index add to income per person?|Life expectancy and schooling|Population and area|Exports and imports|Prices and wages
+# algebra-honors
+0-3|What are the solutions of $\lvert 2x - 3 \rvert = 7$?|5 and −2|5 only|2 and −5|7 and −7
+1-3|If $f(x) = 2x + 1$ and $g(x) = x^2$, what is $f(g(3))$?|19|49|13|10
+2-3|What is the remainder when $x^2 + 5x + 7$ is divided by $x + 2$?|1|0|7|21
+3-3|What are the solutions of $x^2 - 4x + 13 = 0$?|$2 \pm 3i$|$4 \pm 6i$|$2 \pm 9i$|$-2 \pm 3i$
+4-0|What is $\log_2 32$?|5|16|6|64
+4-0|What is the logarithm of 1 in any base?|0|1|The base itself|It is not defined
+4-1|Which is equal to $\log(MN)$?|$\log M + \log N$|$\log M \cdot \log N$|$\log M - \log N$|$N \log M$
+4-1|Which is the solution of $3^x = 20$?|$\log 20 / \log 3$|$\log 3 / \log 20$|$\log(20/3)$|$20/3$
+4-2|What is the 20th term of 4, 7, 10, …?|61|64|60|80
+4-2|What does $1/2 + 1/4 + 1/8 + …$ add up to?|1|2|3/4|It grows without limit
+# geometry-honors
+0-3|Which statement is always equivalent to "if P, then Q"?|If not Q, then not P|If Q, then P|If not P, then not Q|P and Q
+1-3|Two sides of a triangle are 5 and 9. Which could be the third side?|10|4|14|15
+2-3|Two chords cross in a circle. One is cut into 3 and 8, the other into 4 and x. What is x?|6|7|5.5|12
+3-3|What are the center and radius of $(x - 3)^2 + (y + 2)^2 = 25$?|Center (3, −2), radius 5|Center (−3, 2), radius 5|Center (3, −2), radius 25|Center (−3, 2), radius 25
+4-0|A square has sides of 10. How long is its diagonal?|$10\sqrt{2}$|$10\sqrt{3}$|20|$5\sqrt{2}$
+4-0|In a 30-60-90 triangle, how does the hypotenuse compare with the shortest side?|Twice as long|$\sqrt{3}$ times as long|$\sqrt{2}$ times as long|Three times as long
+4-1|When can you use the law of sines?|You know a side, its opposite angle and one more part|You know only the three sides|You know only the three angles|You know one side only
+4-1|Which gives the area of any triangle?|$\frac{1}{2}ab \sin C$|$\frac{1}{2}ab \cos C$|$ab \sin C$|$a^2 + b^2 - 2ab \cos C$
+4-2|What does the law of cosines become when angle C is 90°?|The Pythagorean theorem|The law of sines|The area formula|The triangle inequality
+4-2|What does a negative cosine tell you about an angle in a triangle?|It is obtuse|It is acute|It is a right angle|It cannot exist
+# algebra-2-honors
+0-3|What is the solution of $x^2 - x - 6 > 0$?|$x < -2$ or $x > 3$|$-2 < x < 3$|$x > 3$ only|$x < -3$ or $x > 2$
+1-3|One zero of $x^3 - 3x^2 + 4x - 12$ is 3. What are the others?|$2i$ and $-2i$|2 and −2|4 and −1|$3i$ and $-3i$
+1-4|What does $\frac{(x - 1)(x + 2)}{(x - 1)(x - 3)}$ have at $x = 1$?|A hole|A vertical asymptote|A zero|A horizontal asymptote
+3-3|What is the coefficient of $x^5$ in $(x + 3)^7$?|189|21|63|9
+4-0|When can you multiply matrices $AB$?|Columns of A equal rows of B|Rows of A equal rows of B|Columns of A equal columns of B|Only when both are square
+4-0|What is the determinant of $\begin{pmatrix}1 & 2\\3 & 4\end{pmatrix}$?|−2|10|2|−10
+4-1|What is the center of $x^2 + y^2 - 6x + 4y = 3$?|(3, −2)|(−3, 2)|(6, −4)|(−6, 4)
+4-1|What is a parabola the set of?|Points equally far from a focus and a directrix|Points a fixed distance from a center|Points whose distances to two foci add to a constant|Points whose distances to two foci differ by a constant
+4-2|For $\frac{x^2}{25} + \frac{y^2}{9} = 1$, how far is each focus from the center?|4|5|3|$\sqrt{34}$
+4-2|What is true of every point on a hyperbola?|Its distances to two foci differ by a constant|Its distances to two foci add to a constant|It is equally far from both foci|It is a fixed distance from the center
+# precalculus-honors
+1-3|From 0 up to $2\pi$, where does sine equal $\frac12$?|$\frac{\pi}{6}$ and $\frac{5\pi}{6}$|$\frac{\pi}{3}$ and $\frac{2\pi}{3}$|$\frac{\pi}{6}$ only|$\frac{\pi}{6}$ and $\frac{11\pi}{6}$
+1-4|The law of sines gives $\sin B = 1.25$. How many triangles are there?|None|One|Two|Endlessly many
+2-3|What path do $x = 2t$, $y = t^2$ trace?|$y = \frac{x^2}{4}$|$y = 4x^2$|$y = \frac{x}{2}$|$y = 2x^2$
+2-4|What is $(1 + i)^8$?|16|8|256|$16i$
+3-3|In a proof by induction, what do you show after the first case?|If it is true for $k$, it is true for $k + 1$|It is true for $n = 2$ and $n = 3$|It is false for some $k$|It is true for every negative number
+3-4|What does $\frac{(x + h)^2 - x^2}{h}$ become as $h \to 0$?|$2x$|$x^2$|0|$2x + 1$
+# calculus-honors
+0-3|What is $\lim_{x \to 0} \frac{e^x - 1 - x}{x^2}$?|$\frac12$|0|1|It does not exist
+2-3|What is $\int x e^x\,dx$?|$xe^x - e^x + C$|$xe^x + C$|$\frac{x^2}{2}e^x + C$|$xe^x + e^x + C$
+2-4|When does $\int_1^\infty \frac{1}{x^p}\,dx$ converge?|When $p > 1$|When $p \ge 1$|When $p < 1$|For every $p$
+3-3|In logistic growth with carrying capacity $M$, when is growth fastest?|At $P = \frac M2$|At $P = M$|At $P = 0$|At $P = 2M$
+4-0|What is the slope $\frac{dy}{dx}$ of a parametric curve?|$\frac{dy/dt}{dx/dt}$|$\frac{dx/dt}{dy/dt}$|$\frac{dy}{dt} \cdot \frac{dx}{dt}$|$\frac{dy}{dt} + \frac{dx}{dt}$
+4-1|Which formula gives the area inside a polar curve?|$\frac12\int r^2\,d\theta$|$\int r\,d\theta$|$\int r^2\,d\theta$|$2\pi\int r\,d\theta$
+4-1|What shape is $r = 1 + \cos\theta$?|A heart shape called a cardioid|A circle of radius 1|A straight line|A spiral
+4-2|If $\vec v = \langle 2t, 3\rangle$, what is the speed at $t = 2$?|5|7|4|25
+5-0|What does $1 + \frac12 + \frac14 + \dots$ add up to?|2|$\frac32$|1|It diverges
+5-0|What is true of the harmonic series $1 + \frac12 + \frac13 + \dots$?|Its terms go to 0, yet it diverges|Its terms go to 0, so it converges|Its terms do not go to 0|It converges to 2
+5-1|In the ratio test, what do you learn if $L = 1$?|Nothing|It converges|It diverges|It converges to 1
+5-2|Which is the Maclaurin series for $\cos x$?|$1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \dots$|$x - \frac{x^3}{3!} + \frac{x^5}{5!} - \dots$|$1 + x + \frac{x^2}{2!} + \dots$|$1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \dots$
+# statistics-honors
+4-0|A game pays 10 dollars with probability 0.1 and nothing otherwise. What is the expected payout?|1 dollar|10 dollars|5 dollars|0.1 dollars
+4-1|What is the mean number right when guessing on 5 questions with 4 choices each?|1.25|2.5|1|0.25
+4-2|What happens to the spread of the sample mean if the sample is four times as large?|It is cut in half|It is cut to a quarter|It doubles|It stays the same
+4-3|What is a Type I error?|Rejecting a null hypothesis that is true|Keeping a null hypothesis that is false|Choosing a sample that is too small|Mixing up cause and correlation
+4-4|How many degrees of freedom does a chi-square test of one six-sided die have?|5|6|7|12
+4-5|A regression slope is 2.4 and its standard error is 0.8. What is $t$?|3|1.92|1.6|3.2
+# physics-honors
+0-3|A ball is kicked at 20 m/s at 30° above the ground. What is the vertical part of its velocity?|10 m/s|17.3 m/s|20 m/s|15 m/s
+1-3|Without friction, what is the acceleration of a box on a slope of angle θ?|g sin θ|g cos θ|mg sin θ|g tan θ
+2-3|Why does a skater spin faster when they pull in their arms?|Their rotational inertia falls|Their angular momentum rises|An outside torque acts|Their mass falls
+3-3|The distance between two charges doubles. What happens to the force?|It falls to a quarter|It falls to a half|It doubles|It becomes four times as large
+4-0|What happens to temperature during a change of state?|It stays the same|It rises steadily|It falls steadily|It doubles
+4-0|What does the second law of thermodynamics rule out?|A heat engine that turns all its heat into work|Heat moving through empty space|Energy changing from one form to another|Two objects at the same temperature
+4-1|Light enters water from air at an angle. What happens?|It slows and bends toward the normal|It speeds up and bends toward the normal|It slows and bends away from the normal|It keeps its speed and direction
+4-1|What keeps light inside an optical fiber?|Total internal reflection|Destructive interference|Radiation|The photoelectric effect
+4-2|In the photoelectric effect, why does bright light below a certain frequency do nothing?|Each photon has too little energy|There are too few photons|The light is reflected|The metal gets too hot
+4-2|What do bright and dark bands behind two narrow slits show?|Light acts as a wave|Light has mass|Light always travels in one path|Light is made only of particles
+# psychology-honors
+0-3|About what share of scores in a normal curve falls within one standard deviation of the mean?|68 percent|50 percent|95 percent|99 percent
+0-4|When do most vivid dreams happen?|In REM sleep|In deep sleep|While falling asleep|Just before the first cycle
+1-3|Which schedule of reinforcement do slot machines use?|Variable ratio|Fixed ratio|Variable interval|Fixed interval
+3-3|What is group polarization?|Views become more extreme when people who agree talk|People put in less effort in a group|A small request leads to a larger one|People do worse when they are watched
+4-0|What is the difference between sensation and perception?|Sensation takes in energy, and perception makes sense of it|Sensation is learned, and perception is inborn|Sensation uses the brain, and perception uses the eyes|They are two words for the same thing
+4-0|Which cells in the eye let you see color and detail?|Cones|Rods|The cornea|The lens
+4-1|Someone fears planes more than cars because crashes come easily to mind. What is this?|The availability heuristic|The representativeness heuristic|Anchoring|Functional fixedness
+4-1|What is an algorithm in problem solving?|A sure but slow method|A quick rule that is usually good enough|A guess based on the first number heard|A habit that blocks new ideas
+4-2|How many morphemes are in the word "cats"?|Two|One|Three|Four
+4-2|A test gives steady results but does not measure what it claims to. What is it?|Reliable but not valid|Valid but not reliable|Both reliable and valid|Neither reliable nor valid
+# us-history-honors
+0-3|In Federalist No. 10, why did Madison think a large republic would control factions better?|Many competing interests would keep one from dominating|Voters would all agree|States would lose their power|Factions would be banned
+1-3|What followed the compromise over the disputed 1876 election?|The last federal troops left Southern statehouses|The Thirteenth Amendment was passed|The Ku Klux Klan was first founded|Black men first won the vote
+2-3|What did Executive Order 9066 lead to?|About 120,000 people of Japanese descent were forced into camps|The United States entered World War I|Speech against the draft was protected|The Sedition Act was ended
+3-3|What was the domino theory?|If one country fell to communism, its neighbors would follow|If one ally left NATO, the others would too|If prices fell, wages would fall|If one war ended, another would begin
+4-0|What is corroboration?|Checking a source against other sources|Asking who a source was written for|Copying a source exactly|Choosing only sources without bias
+4-0|A factory owner wrote in 1890 that workers were content. What is this strong evidence of?|What owners wanted others to believe|How workers truly felt|What workers were paid|How many workers joined unions
+4-1|Lincoln's election in 1860 led to secession. What do historians call an event like this?|An immediate trigger|A long-term cause|A turning point in Europe|A secondary source
+4-1|What did the Nineteenth Amendment leave unchanged for many Black women in the South?|They were still kept from voting|They could not travel between states|They were still enslaved|They could not own any property
+4-2|Which of these is a thesis?|A claim that someone could dispute|A list of true facts|A quotation from a source|A question for the reader
+4-2|Which part of a paragraph do students most often leave out?|Explaining how the evidence supports the claim|Giving the date|Naming the topic|Adding a quotation
+# world-history-honors
+0-3|What did Han China rely on to hold its empire together?|A trained bureaucracy and Confucian learning|Citizenship for all free people|Edicts carved on pillars by Ashoka|A shared religion from Rome
+1-3|Why did many Indigenous Americans die after 1492?|They had no built-up immunity to diseases such as smallpox|They lost their maize and potatoes|Plague had spread there in 1347|They moved to Europe
+2-3|What set Haiti's revolution apart?|A large slave revolt created an independent state|It kept slavery in place|It ended in Napoleon's rule|It was supported by the United States from the start
+3-3|What did Fritz Fischer argue about World War I?|German leaders deliberately risked war to gain power|No leader made any choices|Serbia alone caused the war|Alliances had made war impossible
+4-0|How do you defend a turning point?|Show what was true before and after, and why the event caused it|Show that it happened in Europe|Show that it was sudden|Show that everyone noticed it then
+4-0|Why does the label "the Middle Ages" fit China poorly?|It was made to describe Europe|China had no writing then|China had no dynasties then|It covers only one year
+4-1|Spanish and Nahua accounts of the conquest differ. What can that difference show?|The writers' aims and memories|That both are useless|That neither event happened|That one must be a perfect record
+4-1|Which source helps most with a society that left few written texts?|Archaeology|A royal letter from abroad|A modern novel|A textbook summary
+4-2|What does a strong comparison do beyond listing facts?|Makes a claim about a likeness or difference and explains it|Covers one side fully before the other|Avoids any weak points|Uses as many dates as possible
+4-2|According to the lesson, why did Japan industrialize faster than China?|A new Meiji government replaced the old order|Japan faced no Western pressure|China had no reformers|Japan won the Opium Wars

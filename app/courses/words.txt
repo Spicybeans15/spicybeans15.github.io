@@ -1,0 +1,1295 @@
+# algebra
+variable|A letter that stands for a number we do not know yet or that can change
+coefficient|The number multiplied by a variable, like the 5 in 5x
+like terms|Terms with the same variables and powers, so they can be added
+inequality|A statement that one side is larger or smaller than the other
+slope|How steep a line is: the rise divided by the run
+y-intercept|Where a graph crosses the y-axis
+function|A rule that gives exactly one output for each input
+system of equations|Two or more equations that must be true at the same time
+exponent|A small raised number that says how many times to multiply the base
+polynomial|A sum of terms whose variables have whole-number powers
+factor|To write something as a product, or one of the parts of that product
+parabola|The U-shaped graph of a quadratic function
+vertex|The highest or lowest point of a parabola
+quadratic equation|An equation whose highest power is 2
+exponential growth|Growth by the same percent in each step
+# geometry
+ray|A part of a line with one end that goes on forever the other way
+angle bisector|A line that cuts an angle into two equal halves
+complementary angles|Two angles that add up to 90 degrees
+supplementary angles|Two angles that add up to 180 degrees
+transversal|A line that crosses two or more other lines
+theorem|A statement that has been proved
+congruent|Having the same size and shape
+similar|Having the same shape but maybe a different size
+hypotenuse|The longest side of a right triangle, across from the right angle
+sine|In a right triangle, the opposite side divided by the hypotenuse
+regular polygon|A shape whose sides are all equal and whose angles are all equal
+chord|A segment whose ends are both on a circle
+arc|A part of the edge of a circle
+transformation|A slide, flip, turn or change of size
+surface area|The total area of all the faces of a solid
+# algebra-2
+parent function|The simplest graph of its kind, which others are moved and stretched from
+completing the square|Rewriting a quadratic as a perfect square plus a number
+imaginary unit|The number i, whose square is −1
+complex number|A number of the form a + bi
+end behavior|What a graph does far to the left and far to the right
+zero of a function|An input that makes the output 0
+rational expression|A fraction made of polynomials
+extraneous solution|An answer that came from the steps but does not fit the original equation
+exponential decay|Shrinking by the same percent in each step
+logarithm|The exponent you need: log base 2 of 8 is 3
+arithmetic sequence|A list that adds the same number each time
+geometric sequence|A list that multiplies by the same number each time
+series|The sum of the terms of a sequence
+permutation|An arrangement in which order matters
+combination|A choice in which order does not matter
+# precalculus
+radian|The angle made by an arc as long as the radius; pi radians is 180 degrees
+unit circle|The circle of radius 1 centered at the origin
+amplitude|Half the distance from the top to the bottom of a wave
+period|How long a repeating graph takes to start over
+phase shift|How far a wave is moved left or right
+identity|An equation that is true for every allowed value
+law of sines|In any triangle, each side divided by the sine of its opposite angle is the same
+vector|A quantity with both a size and a direction
+magnitude|The length of a vector
+dot product|A number found by multiplying matching parts of two vectors and adding
+polar coordinates|A distance from the center and an angle
+limit|The value a function gets close to
+continuous|Having no breaks, holes or jumps
+asymptote|A line that a graph gets closer and closer to
+average rate of change|The change in output divided by the change in input
+# calculus
+derivative|The rate at which a function is changing at one moment
+tangent line|The line that touches a curve at a point and has its slope there
+chain rule|The way to take the derivative of a function inside another
+implicit differentiation|Taking a derivative without solving for y first
+related rates|Problems in which several quantities change with time together
+critical point|Where the derivative is 0 or does not exist
+inflection point|Where a curve changes the way it bends
+concave up|Bending like a cup
+optimization|Finding the largest or smallest value
+integral|The total built up from many tiny pieces, such as the area under a curve
+antiderivative|A function whose derivative is the one you started with
+Riemann sum|An estimate of area made from rectangles
+fundamental theorem of calculus|Derivatives and integrals undo each other
+u-substitution|Undoing the chain rule by renaming the inside part
+differential equation|An equation that includes a derivative
+# statistics
+mean|The total divided by how many there are
+median|The middle value when the data is in order
+standard deviation|The typical distance from the mean
+outlier|A value far from the rest
+interquartile range|The width of the middle half of the data
+correlation|How closely two quantities follow a straight-line pattern, from −1 to 1
+residual|The real value minus the value predicted by a line
+lurking variable|A hidden cause behind two things that move together
+independent events|Events that do not change each other's chances
+conditional probability|The chance of one event given that another has happened
+normal distribution|The bell-shaped pattern around a mean
+z-score|How many standard deviations a value is from the mean
+random sample|A group in which everyone had a fair chance of being chosen
+margin of error|How far off an estimate could reasonably be
+p-value|The chance of a result at least this extreme if nothing is really going on
+# biology
+prokaryote|A cell without a nucleus, such as a bacterium
+eukaryote|A cell with a nucleus
+organelle|A small part of a cell with its own job
+osmosis|Water moving through a membrane toward the saltier side
+active transport|Moving something against its gradient, using energy
+enzyme|A protein that speeds up a reaction without being used up
+photosynthesis|How plants use light to make sugar from water and carbon dioxide
+ATP|The molecule that carries energy for a cell
+transcription|Copying a gene from DNA into RNA
+translation|Building a protein by reading RNA
+mitosis|Division that makes two identical nuclei
+meiosis|Division that makes sex cells with half the chromosomes
+allele|One version of a gene
+natural selection|Individuals with helpful inherited traits leave more offspring
+ecosystem|All the living and nonliving things in a place
+# chemistry
+proton|A positive particle in the nucleus; its number names the element
+isotope|An atom of the same element with a different number of neutrons
+valence electron|An electron in the outer shell, which takes part in bonding
+electronegativity|How strongly an atom pulls on shared electrons
+ion|An atom or group with a charge
+ionic bond|The pull between a positive and a negative ion
+covalent bond|A pair of electrons shared by two atoms
+hydrogen bond|A strong attraction between molecules with H bonded to N, O or F
+conservation of mass|Atoms are never made or destroyed in a reaction
+mole|An amount of 6.022 × 10²³ particles
+molar mass|The mass in grams of one mole
+stoichiometry|Using a balanced equation to work out amounts
+exothermic|Giving off heat
+catalyst|Something that speeds up a reaction and is left over at the end
+pH|A scale of acidity; below 7 is acidic
+# physics
+velocity|Speed with a direction
+acceleration|How quickly velocity changes
+free fall|Falling with only gravity acting
+inertia|The tendency to keep moving or stay still
+net force|All the forces added together
+friction|A force that acts against sliding
+centripetal force|The inward force that keeps something moving in a circle
+work|Force times the distance moved in its direction
+kinetic energy|The energy of motion
+potential energy|Stored energy that depends on position
+momentum|Mass times velocity
+wavelength|The distance from one crest to the next
+frequency|How many waves pass each second, in hertz
+voltage|The push that drives a current
+resistance|How hard it is for current to flow, in ohms
+# earth-science
+mineral|A natural solid with a definite makeup and crystal structure
+igneous|Rock made from cooled magma or lava
+sedimentary|Rock made from pieces pressed together, or from dissolved minerals
+metamorphic|Rock changed by heat and pressure
+superposition|In undisturbed layers, the lowest is the oldest
+mantle|The thick layer between the crust and the core
+plate tectonics|The movement of large pieces of Earth's outer shell
+subduction|One plate sliding under another
+epicenter|The point on the surface above the start of an earthquake
+weathering|Breaking down rock where it is
+erosion|Carrying broken rock away
+aquifer|Rock or sediment that holds groundwater
+troposphere|The lowest layer of the air, where weather happens
+front|The boundary between two air masses
+greenhouse effect|Gases in the air holding in some of the heat that leaves the ground
+# environmental-science
+producer|A living thing that makes its own food
+trophic level|A step in a food chain
+nitrogen fixation|Turning nitrogen from the air into a form that plants can use
+succession|The way a community changes over time after a disturbance
+carrying capacity|The largest population that an environment can support
+biodiversity|The variety of living things
+keystone species|A species that others depend on far more than its numbers suggest
+invasive species|A species from elsewhere that causes harm
+sustainable|Able to go on without using up what it needs
+renewable energy|Energy from a source that refills, such as sun or wind
+monoculture|Growing one crop over a large area
+eutrophication|Too many nutrients in water, which leads to low oxygen
+bioaccumulation|A poison building up in a living thing over time
+mitigation|Reducing the cause of a problem, such as emissions
+adaptation|Changing how we live to cope with a problem
+# astronomy
+axis|The line an object spins around
+solstice|The longest or shortest day of the year
+waxing|When the lit part of the Moon is growing
+umbra|The darkest part of a shadow
+ellipse|A stretched circle; the shape of an orbit
+astronomical unit|The average distance from Earth to the Sun
+spectrum|Light spread out by wavelength
+nuclear fusion|Joining light nuclei into heavier ones, which releases energy
+luminosity|The total light that a star gives off
+main sequence|The long stage when a star fuses hydrogen
+supernova|The explosion of a star
+black hole|A place where gravity is so strong that light cannot leave
+redshift|Light stretched toward red as its source moves away
+light-year|The distance light travels in a year
+dark matter|Matter that we cannot see but whose gravity we can measure
+# anatomy
+homeostasis|Keeping the inside of the body steady
+proximal|Closer to where a limb joins the body
+epidermis|The outer layer of skin
+ligament|Tissue that joins bone to bone
+tendon|Tissue that joins muscle to bone
+neuron|A nerve cell
+synapse|The tiny gap where one nerve cell signals another
+reflex|A fast response that does not wait for the brain
+artery|A vessel that carries blood away from the heart
+alveoli|Tiny air sacs where oxygen enters the blood
+diaphragm|The muscle under the lungs that drives breathing
+antibody|A protein that sticks to one particular invader
+villi|Tiny folds in the small intestine that absorb food
+nephron|A tiny filter in the kidney
+hormone|A chemical message carried by the blood
+# psychology
+independent variable|What the researcher changes
+control group|The group that does not get the treatment
+neurotransmitter|A chemical that carries a signal between neurons
+amygdala|A part of the brain tied to fear and strong emotion
+hippocampus|A part of the brain needed to form new memories
+classical conditioning|Learning to link one thing with another
+operant conditioning|Learning from rewards and punishments
+working memory|The few things you can hold in mind at once
+spacing effect|Study spread over time lasts longer
+attachment|The bond between a child and a caregiver
+Big Five|Five broad traits used to describe personality
+intrinsic motivation|Doing something because you enjoy it
+conformity|Changing to match a group
+bystander effect|People are less likely to help when others are around
+cognitive dissonance|The discomfort of holding ideas that do not fit together
+# sociology
+sociological imagination|Seeing how personal lives connect to society
+functionalism|The view that each part of society helps it hold together
+conflict theory|The view that society is shaped by struggles over power
+symbolic interactionism|The view that people build society through shared meanings
+norm|A rule about how to behave
+folkway|An everyday custom
+ethnocentrism|Judging another culture by the standards of your own
+socialization|Learning how to live in a society
+status|A position that a person holds
+role conflict|When two roles ask for different things
+primary group|A small, close group such as a family
+bureaucracy|A large organization run by rules and ranks
+deviance|Breaking a social norm
+social mobility|Moving up or down between classes
+cultural lag|When rules fall behind new inventions
+# economics
+scarcity|There is not enough for everything people want
+opportunity cost|The best thing you gave up
+marginal|About one more
+comparative advantage|Being able to make something at a lower opportunity cost
+demand|How much buyers want at each price
+supply|How much sellers offer at each price
+equilibrium|The price at which supply meets demand
+elasticity|How strongly buyers or sellers respond to a price
+externality|A cost or benefit that lands on someone else
+public good|Something everyone can use that is hard to charge for
+GDP|The value of everything new that a country makes in a year
+inflation|A general rise in prices
+recession|A period when the economy shrinks
+monetary policy|How a central bank steers money and interest rates
+fiscal policy|How a government uses taxes and spending
+# government
+popular sovereignty|The idea that power comes from the people
+social contract|People give up some freedom in return for order
+republic|A government in which people choose others to decide
+federalism|Power shared between national and state governments
+separation of powers|Splitting government into branches
+checks and balances|Ways that each branch limits the others
+bill|A proposed law
+filibuster|Holding up a vote in the Senate by keeping debate open
+veto|The president's refusal to sign a bill
+judicial review|The courts' power to strike down laws
+due process|Fair steps before the government takes away life, liberty or property
+equal protection|The states must treat people equally under the law
+civil liberties|Freedoms that the government may not take away
+gerrymandering|Drawing districts to help one side
+interest group|People organized to influence policy
+# us-history
+Columbian Exchange|The spread of plants, animals, people and diseases across the Atlantic after 1492
+republicanism|The idea that citizens should govern themselves
+Great Compromise|The deal that gave the House seats by population and the Senate two per state
+Manifest Destiny|The belief that the United States should spread to the Pacific
+Trail of Tears|The forced removal of the Cherokee and other nations westward in the 1830s
+abolitionist|Someone who worked to end slavery
+Emancipation Proclamation|Lincoln's 1863 order that freed enslaved people in rebelling areas
+Reconstruction|The period of rebuilding after the Civil War
+Progressive Era|A time of reform around 1900
+New Deal|Roosevelt's programs to fight the Great Depression
+containment|The policy of stopping the spread of communism
+Jim Crow|Laws that enforced segregation
+Brown v. Board of Education|The 1954 ruling against segregated schools
+Great Society|Johnson's programs against poverty and injustice
+Watergate|The scandal that led Nixon to resign
+# world-history
+Neolithic Revolution|The change from hunting and gathering to farming
+city-state|A city that governs itself and the land around it
+empire|Many peoples and lands under one ruler
+monotheism|Belief in one god
+Silk Roads|Trade routes across Asia
+caravanserai|An inn for traders and their animals
+Pax Mongolica|The peace that made trade safer under Mongol rule
+Middle Passage|The voyage of enslaved Africans across the Atlantic
+mercantilism|The idea that a country grows rich by exporting more than it imports
+Enlightenment|A movement that trusted reason and questioned authority
+nationalism|Strong loyalty to a people or nation
+industrialization|The change to making things with machines
+imperialism|One country taking control of others
+total war|War that uses a whole society
+decolonization|Colonies becoming independent
+# european-history
+humanism|Renaissance interest in people and in ancient Greek and Roman learning
+patron|Someone who pays for art
+indulgence|A church pardon that could be bought, which Luther attacked
+Counter-Reformation|The Catholic Church's response to Protestantism
+absolutism|Rule by a king with few limits
+constitutional monarchy|A monarchy limited by law
+scientific method|Testing ideas with observation and experiment
+philosophe|A thinker of the French Enlightenment
+estate|One of the three legal classes of old France
+Reign of Terror|The months when the French Revolution executed thousands
+Congress of Vienna|The meeting that redrew Europe after Napoleon
+realpolitik|Politics based on power, not ideals
+Treaty of Versailles|The treaty that ended the First World War with Germany
+Holocaust|The Nazi murder of six million Jews, along with millions of other victims
+Iron Curtain|The Cold War divide between East and West Europe
+# human-geography
+spatial|About where things are
+scale|The level at which you look, from local to global
+projection|A way to draw the round Earth on a flat map
+population density|How many people live in each unit of area
+demographic transition|The change from high to low birth and death rates
+push factor|A reason to leave a place
+pull factor|A reason to go to a place
+diffusion|How something spreads from place to place
+lingua franca|A language shared by people with different first languages
+nation-state|A state whose people mostly share one national identity
+centripetal force|Something that holds a country together
+subsistence farming|Growing food mainly for your own family
+urbanization|The growth of the share of people living in cities
+gentrification|Wealthier people moving into an area, which raises its costs
+Human Development Index|A score built from income, schooling and length of life
+# computer-science
+bit|A single 0 or 1
+byte|Eight bits
+CPU|The part of a computer that carries out instructions
+operating system|The software that manages the machine and its programs
+algorithm|A clear set of steps that solves a problem
+binary search|Finding an item by halving a sorted list again and again
+big O|A way to describe how work grows as the input grows
+packet|A small piece of data sent across a network
+IP address|A number that identifies a device on a network
+protocol|Rules that let machines talk to each other
+encryption|Scrambling data so that only someone with the key can read it
+public key|A key that anyone can use to lock a message for you
+phishing|Tricking someone into giving away secrets
+metadata|Data about data, such as when a photo was taken
+digital divide|The gap between those with and without good access to technology
+# artificial-intelligence
+machine learning|Programs that find patterns in examples
+training data|The examples that a model learns from
+label|The right answer attached to an example
+supervised learning|Learning from labeled examples
+unsupervised learning|Finding groups in data without labels
+reinforcement learning|Learning by trial, error and reward
+neural network|A model made of layers of simple connected units
+weight|A number inside a model that training adjusts
+overfitting|Memorizing the examples but failing on new ones
+token|A small piece of text that a language model reads or writes
+large language model|A model trained to predict text
+hallucination|A made-up answer that sounds sure of itself
+deepfake|A fake but realistic image, voice or video
+bias|Errors that treat some groups unfairly
+heuristic|A rule of thumb that is usually good enough
+# cybersecurity
+confidentiality|Only the right people can see something
+integrity|Data has not been changed without permission
+availability|A system works when it is needed
+threat|Someone or something that could cause harm
+vulnerability|A weakness that could be used
+defense in depth|Using several layers of protection
+multi-factor authentication|Signing in with two or more kinds of proof
+social engineering|Tricking people instead of machines
+hash|A one-way scramble used to check data or store passwords
+salt|Random data added to a password before hashing
+firewall|A filter that decides which traffic may pass
+ransomware|Malware that locks files and demands money
+patch|An update that fixes a weakness
+SQL injection|Sneaking commands into a database through an input box
+least privilege|Giving only the access that is needed
+# python
+variable|A name that points to a value
+string|Text, written inside quotes
+integer|A whole number
+float|A number with a decimal point
+input|A function that asks the user for text
+condition|Something that is either True or False
+loop|Code that repeats
+indentation|The spaces at the start of a line that show what belongs together
+list|An ordered collection that can change
+index|A position in a list, starting at 0
+dictionary|A collection of keys and their values
+function|A named block of code you can call
+parameter|A name for a value passed to a function
+exception|An error that stops a program unless it is handled
+module|A file of code that you can import
+# java
+class|A plan for making objects
+object|One thing made from a class
+compiler|A program that turns source code into something a machine can run
+int|The type for whole numbers
+double|The type for numbers with decimals
+boolean|A type that is either true or false
+method|A named block of code that belongs to a class
+parameter|A value that a method receives
+constructor|The code that sets up a new object
+private|Usable only inside the same class
+static|Belonging to the class and not to one object
+inheritance|Building a class on top of another
+array|A fixed-length list of values of one type
+ArrayList|A list that can grow and shrink
+recursion|A method that calls itself
+# web-development
+element|A piece of a page, such as a paragraph or a link
+tag|The code in angle brackets that marks an element
+attribute|Extra information inside a tag
+semantic HTML|Using elements for what they mean
+selector|The part of a CSS rule that says what to style
+property|What a CSS rule changes, such as color
+box model|Content, padding, border and margin
+flexbox|A way to line up items in a row or column
+responsive design|Pages that fit any screen
+DOM|The page as a tree that JavaScript can change
+event|Something that happens, such as a click
+event listener|Code that waits for an event
+API|A way for programs to ask each other for things
+accessibility|Making pages that everyone can use
+hosting|Keeping a site on a server so others can visit
+# data-science
+data set|A collection of related data
+variable|A quality that is recorded for each case
+CSV|A plain text file of rows with commas between the values
+missing value|A gap where data was not recorded
+data cleaning|Finding and fixing problems in data
+distribution|How often each value appears
+histogram|A chart that counts values in ranges
+scatter plot|A chart of two numbers for each case
+confounder|Something else that explains a link
+sampling bias|When the people asked are unlike the whole group
+regression|Predicting a number from other values
+classification|Predicting which group something belongs to
+overfitting|Fitting the examples so closely that new cases go wrong
+anonymization|Removing details that point to a person
+reproducible|Able to be repeated by someone else with the same result
+# writing
+independent clause|A group of words that can stand as a sentence
+dependent clause|A clause that cannot stand alone
+fragment|A piece of a sentence written as if it were whole
+comma splice|Two sentences joined by only a comma
+active voice|The subject does the action
+passive voice|The subject receives the action
+parallel structure|Using the same form for items in a list
+connotation|The feeling a word carries
+thesis|The main claim of an essay
+topic sentence|A sentence that says what a paragraph is about
+evidence|Facts, examples or quotes that support a claim
+counterargument|The best case against your claim
+paraphrase|Putting an idea in your own words
+citation|A note that says where an idea came from
+plagiarism|Using someone's work as if it were your own
+# literature
+exposition|The opening, where we meet the people and place
+conflict|The struggle that drives a story
+climax|The turning point
+protagonist|The main character
+foil|A character whose contrast shows us another more clearly
+point of view|Who tells the story and what they know
+theme|An idea about life that a work explores
+symbol|A thing that also stands for an idea
+irony|A gap between what is expected and what is so
+metaphor|Saying one thing is another
+meter|A pattern of stressed and unstressed syllables
+stanza|A group of lines in a poem
+enjambment|A line that runs on into the next
+soliloquy|A speech by a character alone on stage
+tragedy|A serious play in which the hero falls
+# spanish
+hola|hello
+gracias|thank you
+por favor|please
+el amigo, la amiga|the friend
+la familia|the family
+la escuela|the school
+la casa|the house
+el agua|the water
+la comida|the food
+hoy|today
+mañana|tomorrow, or morning
+ayer|yesterday
+hablar|to speak
+comer|to eat
+vivir|to live
+tener|to have
+querer|to want or to love
+¿Dónde está…?|Where is…?
+¿Cuánto cuesta?|How much does it cost?
+la izquierda|the left
+la derecha|the right
+# personal-finance
+gross pay|What you earn before anything is taken out
+net pay|What you take home
+withholding|Tax taken from each paycheck
+tax bracket|A range of income taxed at one rate
+budget|A plan for your money
+compound interest|Interest earned on interest
+APY|The yearly rate you earn, with compounding included
+APR|The yearly cost of borrowing
+liquid|Easy to turn into cash
+credit score|A number that estimates how likely you are to repay
+principal|The amount borrowed or invested
+collateral|Something a lender can take if you do not pay
+diversification|Spreading money over many investments
+index fund|A fund that follows a list of companies
+deductible|What you pay before insurance pays
+# how-to-study
+forgetting curve|How quickly memory fades without review
+retrieval practice|Remembering without looking
+spaced practice|Spreading study over several days
+interleaving|Mixing kinds of problems
+fluency illusion|Thinking you know it because it looks familiar
+metacognition|Thinking about your own thinking
+Cornell notes|A page split into notes, questions and a summary
+SQ3R|Survey, question, read, recite, review
+dual coding|Learning with both words and pictures
+planning fallacy|Expecting a task to take less time than it will
+time blocking|Giving each task its own slot in the day
+Pomodoro|Working in short timed bursts with breaks
+implementation intention|A plan of the form “if this, then I will”
+procrastination|Putting off what you know you should do
+self-explanation|Telling yourself why each step works
+# art-history
+composition|How the parts of a work are arranged
+value|How light or dark something is
+medium|What a work is made from
+patron|A person or group that pays for a work
+fresco|Painting on wet plaster
+relief|Carving that stands out from a flat surface
+contrapposto|A pose with the weight on one leg
+mosaic|A picture made of small pieces
+flying buttress|An arched support outside a tall wall
+linear perspective|Lines that meet at a point to show depth
+chiaroscuro|Strong contrast of light and dark
+sfumato|Soft, smoky edges
+Impressionism|A movement that painted changing light with quick strokes
+Cubism|A style that shows several views at once
+abstract art|Art that does not show recognizable things
+# music-theory
+staff|The five lines that notes are written on
+clef|The sign that says which lines are which notes
+octave|The distance from a note to the next one with its name
+sharp|A sign that raises a note a half step
+flat|A sign that lowers a note a half step
+time signature|How many beats are in a measure and which note gets one
+half step|The smallest distance between two keys on a piano
+scale|A set of notes in order
+key signature|The sharps or flats at the start of the staff
+interval|The distance between two notes
+triad|A chord of three notes stacked in thirds
+tonic|The home note or chord
+dominant|The fifth note or chord, which pulls toward home
+cadence|The chords that end a phrase
+syncopation|Accents off the main beat
+# french
+bonjour|hello, good day
+merci|thank you
+s’il vous plaît|please
+au revoir|goodbye
+l’ami, l’amie|the friend
+la famille|the family
+l’école|the school
+la maison|the house
+l’eau|the water
+le pain|the bread
+aujourd’hui|today
+demain|tomorrow
+hier|yesterday
+parler|to speak
+manger|to eat
+avoir|to have
+être|to be
+aller|to go
+Où est… ?|Where is…?
+Combien ça coûte ?|How much does it cost?
+à gauche|to the left
+à droite|to the right
+# health
+nutrient|A substance in food that the body needs
+fiber|The part of plant food that you do not digest
+serving size|The amount that a label’s numbers describe
+body clock|The daily rhythm that tells you when to sleep
+stress|The body’s response to a challenge
+anxiety|Strong worry that lasts and gets in the way
+boundary|A limit you set about how you are treated
+consent|A clear, free yes that can be taken back
+virus|A tiny germ that copies itself inside cells
+antibiotic|A medicine that kills bacteria but not viruses
+vaccine|A safe way to train the immune system in advance
+addiction|Needing a drug despite the harm it does
+CPR|Chest pushes that keep blood moving when a heart has stopped
+randomized trial|A test in which chance decides who gets a treatment
+public health|Protecting the health of a whole community
+# philosophy
+argument|Premises offered in support of a conclusion
+premise|A statement given as a reason
+valid|If the premises are true, the conclusion must be true
+sound|Valid, with premises that are true
+induction|Reasoning from cases to what is likely
+fallacy|A common mistake in reasoning
+epistemology|The study of knowledge
+metaphysics|The study of what is real
+skepticism|Doubt about whether we can know
+empiricism|The view that knowledge begins with experience
+rationalism|The view that reason alone gives some knowledge
+dualism|The view that mind and body are different kinds of thing
+utilitarianism|The right act brings the most happiness for all
+categorical imperative|Act only on a rule you could want everyone to follow
+veil of ignorance|Choosing fair rules without knowing your own place
+# test-prep
+percentile|The share of test takers who scored the same as you or lower
+practice test|A full test taken under real timing
+error log|A record of what you missed and why
+pacing|Spending the right time on each question
+elimination|Crossing out answers that must be wrong
+inference|A small step beyond what the text says
+main idea|The point that covers the whole passage
+context|The words around a word that show its meaning
+transition|A word that links ideas, such as however
+modifier|A word or phrase that describes something else
+agreement|Matching a verb to its real subject
+percent change|The change divided by the starting value
+similar triangles|Triangles with equal angles and sides in one ratio
+complement|The angle that makes 90 degrees with another
+superscore|Your best section scores from different days combined
+# marine-biology
+intertidal zone|Shore that tides cover and uncover
+continental shelf|The shallow edge of a continent under the sea
+osmosis|Water moving toward the saltier side of a membrane
+gyre|A huge loop of ocean currents
+upwelling|Cold, nutrient-rich water rising to the surface
+phytoplankton|Drifting, microscopic living things that photosynthesize
+zooplankton|Drifting animals that eat phytoplankton or each other
+cnidarian|An animal with stinging cells, such as a jellyfish or coral
+swim bladder|A gas-filled bag that helps a bony fish hold its depth
+keystone species|A species whose loss changes the whole community
+estuary|Where a river meets the sea
+bleaching|When a stressed coral loses its algae and turns white
+bioluminescence|Light made by a living thing
+chemosynthesis|Making food with energy from chemicals, not light
+bycatch|Animals caught by accident
+# world-religions
+ritual|An action done in a set way that carries meaning
+pilgrimage|A journey to a holy place
+karma|The idea that actions have results, now or in a later life
+dharma|The right way to live, in Hindu thought
+moksha|Release from the round of rebirth
+nirvana|The end of craving, in Buddhism
+bodhisattva|One who seeks awakening for the sake of all
+ahimsa|Harming no living thing
+gurdwara|A Sikh house of worship
+covenant|A lasting agreement between God and a people
+Trinity|One God in three persons, in Christian belief
+Five Pillars|The five basic practices of Islam
+Dao|The Way, the source and flow of everything
+syncretism|The blending of religious traditions
+secular|Not tied to any religion
+# public-speaking
+thesis|The main idea, in one full sentence
+transition|Words that join one part of a talk to the next
+outline|Key words in order, used in place of a script
+filler|An empty word such as “um” or “like”
+pace|How fast you speak
+pitch|How high or low your voice is
+ethos|Persuading by earning trust
+logos|Persuading by reasoning and facts
+pathos|Persuading by feeling
+rebuttal|An answer to the other side’s point
+plagiarism|Using someone’s words or ideas as your own
+impromptu|Done with no time to prepare
+# forensic-science
+exchange principle|Every contact leaves a trace
+class characteristic|A feature shared by a group
+individual characteristic|A feature that points to one source
+circumstantial evidence|Evidence that needs an inference
+chain of custody|The record of who held evidence, when and why
+latent print|A print that must be treated to be seen
+minutiae|Places where fingerprint ridges end or split
+PCR|A way to copy tiny amounts of DNA
+STR|A short stretch of DNA that repeats, used in profiles
+chromatography|A way to separate the parts of a mixture
+toxicology|The study of poisons and drugs in the body
+hash|A number computed from data to show that it has not changed
+confirmation bias|Seeing what you expect to see
+prosecutor’s fallacy|Mistaking how rare a trait is for the chance of innocence
+expert witness|A person allowed to give an opinion because of special knowledge
+# business
+revenue|All the money a business takes in from sales
+profit|Revenue minus costs
+target market|The group most likely to buy
+minimum viable product|The smallest version that lets you learn from customers
+pivot|A change of direction after learning something
+brand|What people expect when they see your name
+markup|Profit as a share of cost
+margin|Profit as a share of price
+fixed cost|A cost that stays the same however much you sell
+variable cost|A cost that rises with each sale
+break-even|The point where revenue just covers all costs
+balance sheet|What a business owns and owes on one day
+cash flow|Money as it really moves in and out
+equity|The owners’ share of a business
+limited liability|Owners can usually lose only what they put in
+stakeholder|Anyone affected by what a business does
+# linear-algebra
+vector|A list of numbers, or an arrow with a size and direction
+scalar|A plain number that multiplies a vector
+dot product|Multiply matching parts of two vectors and add
+matrix|A grid of numbers
+identity matrix|The matrix that changes nothing, with ones on its diagonal
+linear transformation|A movement that keeps lines straight and the origin fixed
+determinant|How a square matrix changes area or volume
+inverse|The matrix that undoes another
+linear combination|Vectors multiplied by numbers and added
+span|Everything a set of vectors can reach
+linearly independent|No vector is a combination of the others
+basis|Independent vectors that span a space
+dimension|The number of vectors in a basis
+rank|The number of independent columns
+eigenvector|A vector that a matrix only stretches, shrinks or flips
+eigenvalue|The factor by which an eigenvector is stretched
+least squares|The best fit when no exact answer exists
+# german
+Umlaut|The two dots on ä, ö and ü, which change the vowel’s sound
+article|A word such as der, die, das or ein that stands before a noun
+stem|The part of a verb left when you remove -en
+accusative|The case of the thing that receives the action; der becomes den
+dative|The case used after words such as mit; das becomes dem
+possessive|A word that shows who owns something, such as mein or dein
+compound noun|A noun made by joining words, such as Schlafzimmer
+past participle|The form such as gespielt that goes at the end in the perfect tense
+cognate|A word that looks and means the same in two related languages, such as Haus and house
+false friend|A word that looks familiar but means something else, such as Gift, poison
+Hochdeutsch|Standard German, used in school and writing
+# latin
+declension|A family of nouns that share the same endings
+nominative|The case of the subject
+genitive|The case that shows “of,” as in “of the girl”
+ablative|The case for by, with or from
+vocative|The case used when you speak to someone, as in “Brūte”
+conjugation|A family of verbs that share the same endings
+infinitive|The “to” form of a verb, such as amāre, to love
+imperfect|A past tense for something going on or repeated
+perfect|A past tense for a finished act
+paterfamiliās|The head of a Roman household
+Vulgar Latin|The everyday spoken Latin that grew into the Romance languages
+# mythology
+myth|A traditional story that a people treats as meaningful
+legend|An old story set in human history, perhaps with a real person in it
+hubris|Reckless pride that leads to a fall
+epic|A long poem about the deeds of heroes
+trickster|A clever figure who breaks rules, such as Loki, Anansi or Coyote
+underworld|The place of the dead in many traditions
+Maat|Truth and order in Egypt, shown as a feather
+Edda|One of two Icelandic books that keep the Norse myths
+Ragnarök|The end of the Norse world, and its new beginning
+orisha|A power who links people with the supreme being in Yoruba religion
+griot|A trained West African singer of history
+# genetics
+allele|One version of a gene
+genotype|The pair of alleles that a living thing has
+homozygous|Having two like alleles of a gene
+heterozygous|Having two different alleles of a gene
+polygenic trait|A trait shaped by many genes, such as height
+transcription|Copying a gene into messenger RNA
+translation|Building a protein by reading messenger RNA
+codon|Three bases that name one amino acid
+frameshift|A mutation that makes every later codon be read wrongly
+carrier|A healthy person with one copy of a recessive changed allele
+pedigree|A family tree that tracks a trait
+gel electrophoresis|Sorting pieces of DNA by size with an electric field
+CRISPR|A tool from bacteria that cuts DNA at a chosen place
+# engineering
+criterion|A measure of what success looks like
+prototype|An early version built to answer a question
+orthographic drawing|A drawing that shows an object straight on from several sides
+CAD|Computer-aided design: drawing and testing on a computer
+precision|How closely repeated results agree
+tolerance|The variation allowed in a part’s size
+live load|A weight that changes, such as people or snow
+truss|A frame made of triangles
+factor of safety|How many times stronger a part is than it needs to be
+composite|A material made of two or more materials joined together
+mechanical advantage|The ratio of load to effort in a machine
+torque|Turning force
+actuator|A part that acts, such as a motor, light or speaker
+# african-american-history
+Middle Passage|The voyage that carried captive Africans across the Atlantic
+spiritual|A religious song created by enslaved African Americans
+abolition|The movement to end slavery
+Underground Railroad|Routes and safe houses used to escape slavery
+Emancipation Proclamation|Lincoln’s 1863 order freeing people in areas in rebellion
+Reconstruction|The years after the Civil War when the South was rebuilt and rights were expanded
+Jim Crow|Laws that kept Black and white people apart
+lynching|A killing by a mob, without a trial
+redlining|Refusing loans to people in Black areas
+Great Migration|The move of some 6 million Black Americans out of the South
+sit-in|A protest where people sit and refuse to leave
+Black Power|A call for Black pride, self-reliance and political strength
+# spanish-2
+preterite|The past tense for finished actions
+imperfect tense|The past tense for descriptions and habits
+reflexive verb|A verb whose subject acts on itself, such as levantarse
+direct object pronoun|A word such as lo or la that replaces the thing acted on
+indirect object pronoun|A word such as le that shows who receives something
+conditional|The verb form that means “would”
+subjunctive|Verb forms used after wishes, doubts and feelings about someone else’s action
+command|A verb form that tells someone what to do
+voseo|Using vos in place of tú, as in Argentina
+magical realism|A style in which marvelous things happen as if they were ordinary
+# native-american-history
+Haudenosaunee|The confederacy of six nations also called the Iroquois
+clan mother|A woman leader who chooses and can remove a chief in the Haudenosaunee
+three sisters|Maize, beans and squash grown together
+Cahokia|A great city of mounds near today’s St. Louis
+treaty|An agreement between nations
+removal|The policy of forcing Native nations off their land, above all in the 1830s
+allotment|Splitting shared tribal land into plots for single families
+reservation|Land that a tribal nation kept or was assigned under a treaty or law
+termination|The 1950s policy of ending federal recognition of tribes
+code talkers|Native service members who sent messages in codes based on their languages
+sovereignty|The right of a nation to govern itself
+# media-literacy
+media literacy|The skill of finding, judging and making messages
+sponsored content|An advertisement dressed like an article
+satire|Humor that copies a serious form to make a point
+lateral reading|Leaving a site to see what others say about it
+SIFT|Stop, investigate the source, find better coverage, trace claims
+reverse image search|A search that shows where else a picture has appeared
+testimonial|Using a famous or trusted person to sell something
+bandwagon|The claim that you should do it because everyone does
+framing|Choosing words that steer how people see something
+confirmation bias|Favoring information that fits what you already think
+fair use|A US rule that allows limited use of copyrighted work
+phishing|Tricking people into giving away passwords or data
+# discrete-math
+conditional statement|An “if p, then q” statement
+converse|The statement you get by swapping the two parts of “if p, then q”
+contrapositive|If not q, then not p; it always matches the original
+union|Everything that is in either of two sets
+intersection|Everything that two sets share
+permutation|An arrangement in which order matters
+combination|A choice in which order does not matter
+factorial|The product of all whole numbers from 1 to n
+recursion|Defining something by way of a smaller version of itself
+counterexample|One case that shows a claim is false
+induction|Proving a first case, and that each case leads to the next
+degree|The number of edges that meet at a vertex
+modulus|The number you divide by in clock arithmetic
+# nutrition
+calorie|A unit of energy; food labels count kilocalories
+fiber|The part of plants you cannot digest, which helps digestion
+amino acid|A building block of protein
+unsaturated fat|A fat that is kind to the heart, as in nuts and olive oil
+micronutrient|A vitamin or mineral, needed in small amounts
+daily value|How much of a day’s need one serving gives, in percent
+added sugar|Sugar put in during making, not found there naturally
+sodium|The part of salt that can raise blood pressure
+cross-contamination|Germs moving from raw food to other food
+unit price|The cost for each ounce or gram
+dietitian|A trained, licensed expert on food and health
+# film-studies
+establishing shot|A wide view that tells you where a scene takes place
+close-up|A shot that fills the frame with a face or object
+Dutch angle|A tilted frame that feels wrong on purpose
+tracking shot|A shot in which the whole camera moves
+mise-en-scène|Everything arranged in front of the camera
+low-key lighting|Deep shadows and strong contrast
+rule of thirds|Placing subjects on lines that split the frame in three
+continuity editing|Cutting so smoothly that viewers do not notice
+montage|A series of shots whose meaning comes from how they are joined
+diegetic sound|Sound that belongs to the world of the story
+Foley|Everyday sound effects made by hand after filming
+storyboard|A comic strip of the shots you plan to film
+# multivariable-calculus
+dot product|A number from two vectors; zero when they are perpendicular
+cross product|A vector perpendicular to two others, as long as the area they span
+level curve|A line that joins points where a function has the same value
+partial derivative|The slope in one direction, with the other variables held still
+gradient|The vector of partial derivatives; it points in the direction of steepest climb
+critical point|A point where the gradient is zero
+saddle point|A critical point that is high one way and low another
+Lagrange multiplier|A tool for finding the best value under a condition
+Jacobian factor|The extra factor, such as r, when you change coordinates in an integral
+line integral|A sum along a path, such as the work done by a force
+conservative field|A field that is the gradient of a function, so the path does not matter
+divergence|How much a field spreads out from a point
+curl|How much a field spins around a point
+# organic-chemistry
+skeletal structure|A zigzag drawing in which corners and ends are carbons
+isomers|Compounds with the same formula but different structures
+functional group|The part of a molecule that reacts
+chiral|Not the same as its own mirror image
+enantiomers|Two molecules that are mirror images of each other
+pKa|A number for acid strength; lower means stronger
+resonance|One true structure shown as a blend of several drawings
+nucleophile|A particle with electrons to give
+electrophile|A particle that takes electrons
+leaving group|The part that departs, with its electrons, in a reaction
+carbocation|A carbon with a positive charge
+aromatic|A flat ring with unusually stable shared electrons
+ester|A compound made from an acid and an alcohol, often fruity
+# neuroscience
+neuron|A cell that carries signals
+glia|Cells that support, protect and insulate neurons
+axon|The long fiber that carries a neuron’s signal away
+dendrite|A branch on which a neuron receives signals
+myelin|A fatty coat that speeds up signals along axons
+action potential|The brief electrical pulse that travels down an axon
+synapse|The tiny gap where one neuron signals another
+neurotransmitter|A chemical that carries a signal across a synapse
+cerebral cortex|The wrinkled outer layer of the brain
+hippocampus|A structure needed to form new memories
+plasticity|The brain’s power to change with experience
+fMRI|A scan that tracks oxygen in the blood to show active areas
+# latin-american-history
+chinampas|Raised farm beds built in a lake by the Mexica
+khipu|Knotted cords on which the Inca kept records
+mit’a|Labor owed to the Inca state, later abused by the Spanish
+viceroy|An official who ruled a colony in the king’s name
+criollo|A person of Spanish descent born in the Americas
+mestizo|A person of mixed Spanish and Native descent
+caudillo|A local strongman with his own armed followers
+Monroe Doctrine|The 1823 US warning to European powers to stay out of the Americas
+junta|A group of military officers who rule a country
+disappeared|People secretly taken and killed by a government
+land reform|Sharing out large estates among farmers
+# creative-writing
+freewriting|Writing without stopping or judging
+show, don’t tell|Let details and actions reveal feelings
+conflict|What stands between a character and what they want
+climax|The moment of the hardest choice
+point of view|Who tells the story and what they can know
+subtext|What is meant but not said
+simile|A comparison that uses like or as
+iamb|A soft beat followed by a strong one
+free verse|Poetry with no set rhyme or rhythm
+volta|The turn in a sonnet
+memoir|A true story about one part or question of your life
+revision|Seeing a draft again and changing it, from large to small
+# college-and-careers
+apprenticeship|Paid training for a trade while you work
+associate degree|A two-year college degree
+net price|What you pay after grants and scholarships
+FAFSA|The free federal form for student aid
+grant|Money for school that you do not pay back
+work-study|A part-time job offered as student aid
+Early Decision|An early application that binds you to attend
+informational interview|A talk in which you ask someone about their work
+STAR|Situation, Task, Action, Result: a way to tell a work story
+gross pay|What you earn before anything is taken out
+net pay|What you take home
+W-4|The form that sets how much income tax is held back
+# geology
+mineral|A natural solid with a set recipe and an orderly crystal structure
+igneous rock|Rock formed when melted rock cools
+sedimentary rock|Rock made from pieces or from minerals left by water
+metamorphic rock|Rock changed by heat and pressure without melting
+ore|Rock with enough of something valuable to be worth mining
+subduction|The sinking of one plate beneath another
+epicenter|The point on the surface above where an earthquake starts
+magnitude|A measure of the size of an earthquake
+unconformity|A gap in the rock record where layers are missing
+half-life|The time in which half of the radioactive atoms decay
+moraine|A ridge of rock and dirt dropped by a glacier
+aquifer|Rock that holds water and lets it through
+# microbiology
+archaea|Single cells without a nucleus that differ from bacteria in their chemistry
+germ theory|The idea that microbes cause many diseases
+Gram stain|A dye test that sorts most bacteria into two groups
+plasmid|A small extra ring of DNA in a bacterium
+spore|A tough, resting form that some bacteria take
+conjugation|The passing of DNA from one bacterium to another by contact
+antibiotic resistance|The power of bacteria to survive a drug that once killed them
+phage|A virus that infects bacteria
+prion|A misfolded protein that makes others misfold
+antibody|A protein that fits one target and marks it for attack
+sterilize|To kill all microbes, spores included
+microbiome|All the microbes that live in or on a body
+# ancient-history
+cuneiform|Wedge-shaped writing pressed into clay
+ziggurat|A stepped temple tower in Mesopotamia
+pharaoh|The ruler of ancient Egypt
+Mandate of Heaven|The Chinese idea that Heaven supports only good rulers
+satrap|The governor of a Persian province
+polis|A Greek city-state
+helot|A member of the conquered people who farmed for Sparta
+Hellenistic|Of the age after Alexander, when Greek and local ways mixed
+consul|One of two leaders whom the Roman Republic chose each year
+veto|The power to block a law; Latin for “I forbid”
+Pax Romana|About 200 years of rough peace in the Roman Empire
+aqueduct|A channel that carries water to a city
+# journalism
+lead|The first sentence of a news story
+nut graf|The paragraph that tells why a story matters
+inverted pyramid|A story form with the most important facts first
+libel|A false statement of fact, in writing or broadcast, that harms someone’s name
+primary source|A source close to the event, such as a witness or a record
+on the record|Said with permission to use the words and the name
+attribution|Saying where a fact or a quote came from
+editorial|An article that gives the view of the paper itself
+verification|Checking that something is true before you publish it
+conflict of interest|A tie that could sway a reporter’s judgment
+# theater
+blocking|The planned movement of actors on stage
+upstage|Away from the audience
+soliloquy|A speech in which a character alone thinks aloud
+dramatic irony|When the audience knows what a character does not
+objective|What a character wants in a scene
+beat|A moment in a scene when a tactic or a mood changes
+cue|The signal for a line, a move, a light or a sound
+proscenium|A stage that the audience watches from one side, as through a frame
+prompt book|The stage manager’s script with every move and cue
+off book|Able to rehearse without the script
+# game-design
+mechanic|Something that players do again and again under the rules
+core loop|The set of actions that a player repeats every minute
+dominant strategy|A move that is always best
+flow|The state of being absorbed in a task that is just hard enough
+prototype|A quick, rough version made to answer a question
+delta time|The time since the last frame
+frame|One picture out of the many that a game draws each second
+collision detection|Testing whether two things in a game touch
+playtest|Watching new people play in order to find problems
+juice|Small touches that make actions feel good
+loot box|A bought surprise whose contents depend on chance
+# meteorology
+troposphere|The lowest layer of the air, where nearly all weather happens
+isobar|A line on a map that joins places of equal air pressure
+Coriolis effect|The way Earth's turning bends moving air
+dew point|The temperature at which air becomes full of water vapor
+cumulonimbus|A tall cloud that brings thunder and heavy rain
+front|The border where two air masses meet
+wind shear|A change of wind speed or direction with height
+supercell|A thunderstorm that turns
+storm surge|A rise of the sea pushed on shore by a storm
+ensemble|Many forecasts run from slightly different starts
+rain shadow|The dry area on the far side of a mountain
+El Niño|Warm water spreading east over the Pacific, which shifts weather worldwide
+greenhouse effect|Gases taking in heat from the ground and sending some of it back
+# differential-equations
+differential equation|An equation that contains the rate of change of an unknown function
+initial condition|A known starting value that picks out one solution
+equilibrium|A solution that does not change
+slope field|A drawing of short lines that show the slope at each point
+separable|Able to be split with one variable on each side
+integrating factor|What you multiply by to turn a side into the derivative of a product
+steady state|What remains after the fading part has died away
+damping|Friction that takes energy out of a swing
+resonance|Growth of a swing when pushed at its own frequency
+superposition|Adding solutions of a linear equation to get another one
+saddle|An equilibrium that pulls in one direction and pushes in another
+Laplace transform|A tool that turns derivatives into algebra
+# african-history
+griot|A West African keeper of history in story and song
+Kush|A kingdom south of Egypt that once ruled it
+Aksum|A trading power in the highlands of Ethiopia and Eritrea
+Bantu|A large family of related languages spread over central and southern Africa
+Timbuktu|A city in Mali famous for scholars and books
+Swahili coast|Trading cities on the Indian Ocean in East Africa
+Great Zimbabwe|A stone city built with no mortar
+scramble for Africa|The quick conquest of Africa by Europe in the late 1800s
+Adwa|The battle of 1896 in which Ethiopia beat Italy
+apartheid|South Africa's system of forced separation by race
+sanctions|Limits on trade meant to press a government to change
+Nollywood|The film industry of Nigeria
+# everyday-law
+plaintiff|The one who brings a civil case
+defendant|The one who is sued or charged
+statute|A law passed by lawmakers
+default judgment|A loss because you did not answer in time
+consideration|What each side gives in a contract
+arbitration|Settling a dispute outside court with a private judge
+implied warranty|The unspoken promise that goods work as they should
+at will|Able to quit or be let go at any time
+lease|A contract to rent a home
+eviction|Removal of a tenant by order of a court
+probable cause|Good reason to believe that a crime took place, needed for an arrest
+statute of limitations|The time limit for bringing a case
+liability|Being responsible for harm to others
+# photography
+golden hour|The warm, low light after sunrise and before sunset
+composition|How the parts of a picture are arranged
+rule of thirds|Placing the subject on lines that cut the frame in three
+aperture|The hole in a lens that lets in light
+f-number|The length of a lens divided by the width of its hole
+depth of field|How much from near to far is sharp
+shutter speed|How long the sensor sees light
+ISO|How strongly the camera boosts its signal
+stop|A doubling or halving of light
+panning|Turning with a moving subject while taking the picture
+histogram|A graph of how much of a photo is dark, medium and light
+RAW|A file that keeps all that the sensor saw
+Creative Commons|Licenses that let others use a work on certain terms
+# asian-history
+monsoon|A wind that changes direction with the season and brings summer rain
+place value|Writing numbers so that a digit's place tells its worth
+dynasty|A line of rulers from the same family
+civil service exam|A test that chose officials in China
+Silk Roads|A net of trade paths across Asia
+shogun|The military leader who held real power in Japan
+samurai|A warrior who served a lord in Japan
+Hangul|The Korean alphabet made in the 1440s
+khan|A ruler of the Mongols or other peoples of the steppe
+Mughal|Of the empire that ruled most of India from 1526
+Meiji Restoration|The change of 1868 that began Japan's modern age
+partition|The splitting of British India into India and Pakistan in 1947
+# critical-thinking
+premise|A statement given as a reason
+conclusion|The statement that the reasons should support
+valid|Having a shape in which true premises force a true conclusion
+sound|Valid, and with only true premises
+counterexample|One case that shows that a claim or shape fails
+inductive argument|Reasoning that makes a conclusion likely, not certain
+contrapositive|The turned-around "if not Q, then not P," always as true as "if P, then Q"
+necessary|Needed: without it, the thing cannot be
+sufficient|Enough by itself
+fallacy|A common kind of bad reasoning
+straw man|A silly version of a view, made to be easy to beat
+confirmation bias|Looking only for what fits your view
+sunk cost|What is spent and cannot be had back
+base rate|How common something is before you test for it
+# modern-physics
+postulate|A claim that a theory starts from
+time dilation|The slowing of a clock that moves or sits deep in gravity
+length contraction|The shrinking of a moving object along its direction of motion
+photon|A packet of light
+work function|The least energy that frees an electron from a metal
+de Broglie wavelength|The wavelength of a moving particle, h over its momentum
+uncertainty principle|The limit on knowing both place and momentum
+isotopes|Atoms with the same number of protons but not of neutrons
+binding energy|The energy needed to pull a nucleus apart
+half-life|The time in which half of the unstable nuclei decay
+fission|The splitting of a heavy nucleus
+fusion|The joining of light nuclei
+quark|A basic particle that protons and neutrons are made of
+lepton|A basic particle such as the electron or a neutrino
+antiparticle|A twin with the same mass and the opposite charge
+# graphic-design
+brief|A short text that says the goal, audience, size and date
+hierarchy|The order in which the eye meets things
+proximity|Placing things that belong together near each other
+alignment|Lining items up along shared edges
+typeface|A family of letters with one look
+serif|A small foot at the end of a letter's stroke
+kerning|Changing the space between two letters
+saturation|How strong a color is
+accent color|A bright color kept for what matters most
+contrast ratio|A number for how clearly text stands out, from 1 to 21
+grid|Unseen lines that a layout snaps to
+white space|Empty space that frames and groups
+thumbnail|A small, quick sketch of an idea
+# italian
+ciao|Hi or bye, among friends
+buongiorno|Good day
+grazie|Thank you
+prego|You're welcome
+per favore|Please
+Lei|The polite word for "you"
+essere|To be
+avere|To have
+vorrei|I would like
+mi piace|I like (it is pleasing to me)
+il conto|The bill
+ieri|Yesterday
+a destra|To the right
+a sinistra|To the left
+sempre dritto|Straight ahead
+# entrepreneurship
+customer interview|A talk to learn what people do now, not to sell
+MVP|The least you can make to learn from real customers
+pivot|Changing one big thing while keeping what you learned
+fixed cost|A cost that stays the same however much you sell
+variable cost|A cost that comes with each item
+contribution|What is left of the price after the variable cost
+break-even|The number of sales at which costs are covered
+cash flow|Money coming in and going out over time
+bootstrapping|Starting with savings and first sales
+investor|A person who gives money for a share of a business
+sole proprietor|One person who is the business in the eyes of the law
+pitch|A short talk that asks for money or help
+# public-health
+public health|The work of keeping whole groups well
+epidemiology|The study of who gets sick, where, when and why
+social determinants of health|Living conditions that shape health
+incubation period|The time from catching a germ to feeling sick
+basic reproduction number|How many people one case infects when nobody is immune
+relative risk|The risk in one group divided by the risk in another
+herd immunity|When so many are immune that a germ cannot spread
+incidence|New cases in a given time
+prevalence|All cases, old and new, at one time
+cohort study|A study that follows a group forward in time
+sensitivity|The share of sick people whom a test catches
+specificity|The share of healthy people whom a test clears
+One Health|Seeing human, animal and natural health as one
+# architecture
+plan|A drawing of a building cut through and seen from above
+section|A drawing of a building cut from top to bottom
+elevation|A flat view of one side of a building
+compression|A pushing or squeezing force
+tension|A pulling force
+vault|An arch repeated along a line
+buttress|A support that takes the outward push of a wall or vault
+pediment|The low triangle above a row of columns
+reinforced concrete|Concrete with steel bars where it is pulled
+facade|The front of a building
+program|The list of what a building must do
+insulation|Material that slows the flow of heat
+
+# linguistics
+linguistics|The science of how language works
+descriptive|Saying what speakers really do
+prescriptive|Saying what speakers should do
+productivity|Making endless new sentences from a small set of parts
+voicing|The buzz of the vocal folds in a sound
+phoneme|A sound that can change one word into another
+minimal pair|Two words that differ in just one sound
+morpheme|The smallest piece of a word that carries meaning
+syntax|How words group into phrases and sentences
+semantics|What words and sentences mean
+pragmatics|What people mean by their words in a setting
+dialect|The form of a language that one group shares
+creole|A full language that grew out of a simple trade language
+
+# anthropology
+anthropology|The study of humans everywhere, in all times
+culture|What people learn and share as members of a group
+ethnocentrism|Judging others by the ways of one's own group
+cultural relativism|Understanding a custom in its own setting first
+participant observation|Living with people, joining in and taking notes
+ethnography|A written study of a way of life
+primate|The group of animals with monkeys, apes and humans
+hominin|A member of the human line after it split from chimpanzees
+artifact|A thing that people made or changed
+context|Just where a find lay and what was near it
+radiocarbon dating|Finding the age of once living things from carbon-14
+kinship|How people reckon who belongs to whom
+reciprocity|Giving and giving back
+rite of passage|A ritual that moves a person into a new role
+
+# middle-eastern-history
+caliph|A leader of the Muslim community after Muhammad
+Sunni|The larger branch of Islam, which backed the first caliphs
+Shia|The branch of Islam that holds the lead belonged to Ali and his line
+Hijra|The move of Muhammad from Mecca to Medina in 622
+Abbasids|The dynasty of caliphs that founded Baghdad
+Mamluks|Soldiers bought as slaves who came to rule Egypt
+sultan|A ruler, such as the head of the Ottoman Empire
+Safavids|The dynasty that made Iran a Shia land
+Tanzimat|Ottoman reforms that began in 1839
+mandate|Land that a foreign power ran after the First World War
+Zionism|The movement for a Jewish national home
+Nakba|The Palestinian word for the flight and loss of 1948
+Arab Spring|The wave of uprisings that began in Tunisia in 2010
+
+# electronics
+voltage|The push that drives a current, in volts
+current|How much charge flows each second, in amps
+resistance|How hard it is for current to flow, in ohms
+short circuit|A path with almost no resistance from plus to minus
+voltage divider|Two resistors that share out a voltage
+capacitor|A part that stores charge on two plates
+diode|A part that lets current pass one way only
+LED|A diode that glows
+transistor|A part in which a small signal controls a big one
+logic gate|A circuit that turns yes-or-no signals into one answer
+flip-flop|A circuit that remembers one bit
+sampling|Measuring a signal many times a second
+microcontroller|A small computer on one chip with pins to sense and act
+
+# databases
+database|A store of data that many people can use and search at once
+row|One thing in a table
+column|One fact about each thing in a table
+query|A question that you ask a database
+NULL|The mark for a value that is not known
+aggregate|A number worked out from many rows, such as a sum
+primary key|The column that names each row and is never the same twice
+foreign key|A column that points to a row in another table
+join|Putting together rows from two tables that belong to each other
+transaction|Steps that all count together or not at all
+normalization|Tidying tables so that each fact is stored once
+index|A sorted helper that makes searches fast
+SQL injection|An attack that slips commands in through typed text

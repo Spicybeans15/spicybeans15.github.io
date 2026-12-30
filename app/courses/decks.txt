@@ -1,0 +1,794 @@
+# algebra
+What is 3x when x = 4?|12|7|34|1
+Solve 2x + 6 = 14.|x = 4|x = 10|x = 7|x = 5
+What is the slope of y = 3x − 5?|3|−5|5|1/3
+A line goes through (0, 1) and (2, 5). What is its slope?|2|4|1/2|3
+What is x³ · x⁴?|x⁷|x¹²|2x⁷|x¹
+Factor x² − 9.|(x − 3)(x + 3)|(x − 3)²|(x − 9)(x + 1)|x(x − 9)
+What are the solutions of x² − 6x + 5 = 0?|1 and 5|−1 and −5|2 and 3|0 and 6
+A price grows 5% a year. What do you multiply by each year?|1.05|0.05|5|1.5
+# geometry
+Two angles add to 90°. What are they called?|Complementary|Supplementary|Vertical|Congruent
+Two parallel lines are cut by a third line. Corresponding angles are…|equal|adding to 90°|adding to 180°|never equal
+Which of these does not prove two triangles congruent?|AAA|SSS|SAS|ASA
+A right triangle has legs 6 and 8. How long is the hypotenuse?|10|14|48|100
+What do the inside angles of a pentagon add up to?|540°|360°|720°|180°
+What is the area of a circle with radius 3?|9π|6π|3π|12π
+How far apart are (0, 0) and (3, 4)?|5|7|12|25
+What is the volume of a cylinder with radius r and height h?|πr²h|2πrh|πrh²|⅓πr²h
+# algebra-2
+How does y = (x − 2)² differ from y = x²?|It moves 2 right|It moves 2 left|It moves 2 up|It moves 2 down
+What is i²?|−1|1|i|−i
+How many times can a cubic graph cross the x-axis at most?|3|2|4|1
+Which value is not allowed in 1/(x − 7)?|7|−7|0|1
+What is log₂ 8?|3|4|16|6
+Which equation says the same as 10ˣ = 50?|x = log 50|x = 50 log 10|x = 5|x = log 5
+What is the next term of 3, 6, 12, 24, …?|48|36|30|42
+How many ways can 4 books be ordered on a shelf?|24|16|4|12
+# precalculus
+How many radians are in 180°?|π|2π|π/2|180π
+What is the period of y = sin x?|2π|π|1|π/2
+sin²x + cos²x equals…|1|0|tan²x|2
+sin 2x equals…|2 sin x cos x|2 sin x|sin²x|cos²x − sin²x
+What is the length of the vector ⟨3, 4⟩?|5|7|12|1
+What does a dot product of zero tell you about two nonzero vectors?|They are perpendicular|They are parallel|They are equal|They point opposite ways
+As x grows without bound, 1/x approaches…|0|1|infinity|−1
+Average rate of change is the slope of which line?|A secant line|A tangent line|A horizontal line|The y-axis
+# calculus
+What is the derivative of x³?|3x²|x²|3x|x⁴/4
+What is the derivative of sin x?|cos x|−cos x|−sin x|tan x
+Where f′(x) > 0, the function f is…|increasing|decreasing|concave down|at a maximum
+If f″(x) > 0, the graph is…|concave up|concave down|a straight line|falling
+What is the integral of 2x?|x² + C|2 + C|2x² + C|x + C
+What does a definite integral of a positive function measure?|Area under the curve|Slope of the curve|Length of the curve|The highest point
+What is the average value of f on [a, b]?|The integral divided by (b − a)|f(b) − f(a)|f′(b)|(a + b) / 2
+What solves dy/dx = ky?|y = Ceᵏˣ|y = kx + C|y = xᵏ|y = C sin kx
+# statistics
+What is the median of 2, 3, 7, 9, 20?|7|8.2|9|3
+Which measure is pulled most by one huge value?|Mean|Median|Mode|Interquartile range
+Which correlation is the strongest?|−0.9|0.6|0.1|−0.3
+Ice cream sales and drownings rise together. The likely reason?|Hot weather raises both|Ice cream causes drowning|Drowning causes sales|The data must be wrong
+What is the chance of two heads in two fair flips?|1/4|1/2|1/3|1/8
+About how much of a normal distribution is within 1 standard deviation?|68%|50%|95%|99.7%
+What does a bigger random sample do to the margin of error?|Shrinks it|Grows it|Doubles it|Nothing
+What does a small p-value suggest?|The data would be unusual if the null were true|The null is surely true|The effect is large|The sample was biased
+# biology
+Which organelle releases energy from food?|Mitochondrion|Ribosome|Nucleus|Golgi apparatus
+Which cells have no nucleus?|Prokaryotic cells|Plant cells|Animal cells|Fungal cells
+What do enzymes lower?|Activation energy|Temperature|pH|The number of substrates
+Where does photosynthesis happen?|Chloroplast|Mitochondrion|Vacuole|Ribosome
+In DNA, which base pairs with A?|T|G|C|U
+How many cells does meiosis make from one?|4|2|1|8
+What does natural selection act on?|Differences that affect survival and reproduction|What an organism wants|Only new mutations|Traits gained by practice
+About how much energy passes to the next level of a food chain?|10%|50%|90%|100%
+# chemistry
+What sets which element an atom is?|Number of protons|Number of neutrons|Number of electrons|Its mass
+Elements in the same column share the same number of…|valence electrons|neutrons|protons|shells
+What happens to electrons in an ionic bond?|They are transferred|They are shared|They are destroyed|They become protons
+Why does water boil at a high temperature for its size?|Hydrogen bonds between molecules|Ionic bonds|It is heavy|It is nonpolar
+Balance H₂ + O₂ → H₂O. What goes in front of H₂O?|2|1|3|4
+How many particles are in one mole?|6.022 × 10²³|3.14 × 10⁸|1,000|9.8 × 10²³
+What does a catalyst do?|Speeds a reaction without being used up|Makes more product possible|Raises activation energy|Turns acids into bases
+A solution has pH 3. It is…|acidic|neutral|basic|pure water
+# physics
+A car goes 100 m in 5 s. What is its average speed?|20 m/s|500 m/s|105 m/s|0.05 m/s
+What is the slope of a position–time graph?|Velocity|Acceleration|Distance|Force
+A 2 kg object speeds up at 3 m/s². What is the net force?|6 N|5 N|1.5 N|9 N
+You push a wall with 50 N. What does the wall do?|Pushes back with 50 N|Nothing|Pushes back with less|Pushes back with more
+What is the formula for kinetic energy?|½mv²|mgh|mv|ma
+What stays the same in a collision with no outside forces?|Total momentum|Each object’s speed|Kinetic energy, always|Each object’s momentum
+Wave speed equals frequency times…|wavelength|amplitude|period|energy
+A 12 V battery drives a 4 Ω resistor. What is the current?|3 A|48 A|8 A|0.33 A
+# psychology
+Which method can show that one thing causes another?|An experiment|A survey|A case study|A correlation
+What carries a signal across the gap between neurons?|Neurotransmitters|Hormones in blood|Oxygen|Myelin
+Pavlov’s dogs learned by…|classical conditioning|operant conditioning|insight|imitation
+Which way of studying lasts longest?|Testing yourself over several days|Rereading the night before|Highlighting everything|Copying notes once
+In Piaget’s theory, knowing a hidden toy still exists is called…|object permanence|conservation|egocentrism|attachment
+Which is one of the Big Five traits?|Openness|Intelligence|Humor|Honesty
+Why might nobody help when many people are watching?|Bystander effect|Placebo effect|Halo effect|Conditioning
+Blaming a person’s character and ignoring the situation is the…|fundamental attribution error|confirmation bias|placebo effect|hindsight bias
+# economics
+You study instead of working for $30. What is the $30?|Opportunity cost|Profit|Tax|Interest
+A country should specialize where it has the lowest…|opportunity cost|population|price level|wage
+Demand rises and supply stays the same. The price…|rises|falls|stays the same|becomes zero
+Demand barely changes when the price rises. Demand is…|inelastic|elastic|surplus|perfect
+What does GDP measure?|Value of final goods and services made in a country|Money in banks|Government debt|Average wages
+What is inflation?|A general rise in prices|A rise in jobs|A fall in prices|A rise in exports
+What makes compound interest grow so fast?|Interest earns interest|The bank adds tips|Taxes shrink it|The rate rises daily
+What does spreading money over many investments do?|Lowers risk|Guarantees profit|Removes all risk|Avoids taxes
+# government
+Which idea says government power comes from the people?|Popular sovereignty|Federalism|Judicial review|Monarchy
+Power split between national and state governments is called…|federalism|separation of powers|a veto|due process
+How many senators does each state have?|2|1|It depends on population|4
+Which case established judicial review?|Marbury v. Madison|Brown v. Board of Education|Miranda v. Arizona|Gideon v. Wainwright
+Which amendment protects freedom of speech?|First|Second|Fourth|Tenth
+Which amendment promises equal protection of the laws?|Fourteenth|First|Sixth|Tenth
+How many electoral votes win the presidency?|270|538|435|100
+Who leads a state’s executive branch?|The governor|The mayor|A senator|The chief justice
+# us-history
+What did the Declaration of Independence do in 1776?|Said why the colonies were leaving Britain|Set up Congress|Ended slavery|Ended the war
+Which plan replaced the Articles of Confederation?|The Constitution|The Mayflower Compact|The Bill of Rights|The Monroe Doctrine
+Which 1803 purchase roughly doubled the country?|Louisiana|Alaska|Florida|Texas
+Which amendment ended slavery?|Thirteenth|First|Fifteenth|Nineteenth
+What was the New Deal?|Roosevelt’s programs to fight the Depression|A treaty ending WWI|A trade deal with Japan|A tax on tea
+What brought the US into World War II?|The attack on Pearl Harbor|The sinking of the Lusitania|D-Day|The fall of France
+What did Brown v. Board of Education decide in 1954?|Segregated public schools are unconstitutional|Women can vote|Schools can charge fees|Police must read rights
+The Cold War was mainly between the US and…|the Soviet Union|Germany|Japan|Cuba
+# world-history
+What let the first cities grow?|Farming made extra food|Steam engines|Ocean trade|Printing
+Which empire ruled much of the land around the Mediterranean?|Roman|Han|Aztec|Mongol
+What was the Silk Road?|Trade routes across Eurasia|A Roman highway|A Chinese wall|A river in India
+Who founded the Mongol Empire?|Genghis Khan|Alexander the Great|Mansa Musa|Saladin
+Which revolution created the first nation led by formerly enslaved people?|Haitian|French|American|Russian
+Where did the Industrial Revolution begin?|Britain|France|Japan|The United States
+What did the Berlin Conference of 1884–85 set rules for?|European claims in Africa|Ending WWI|Trade with China|German unification
+Who led nonviolent protest against British rule in India?|Mohandas Gandhi|Ho Chi Minh|Nelson Mandela|Kwame Nkrumah
+# european-history
+Where did the Renaissance begin?|The Italian city-states|England|Spain|Russia
+Whose 95 Theses helped start the Reformation?|Martin Luther|John Calvin|Henry VIII|Erasmus
+Which king is a symbol of absolute monarchy?|Louis XIV|William III|George I|Charles II
+Who argued that people have natural rights to life, liberty and property?|John Locke|Thomas Hobbes|Isaac Newton|Louis XIV
+What did crowds storm on 14 July 1789?|The Bastille|Versailles|Notre-Dame|The Louvre
+Who led the unification of Germany?|Otto von Bismarck|Napoleon|Garibaldi|Metternich
+Which treaty placed harsh terms on Germany after World War I?|Versailles|Westphalia|Utrecht|Maastricht
+What was built in 1961 and opened in 1989?|The Berlin Wall|The Eiffel Tower|The Maginot Line|The Channel Tunnel
+# human-geography
+Why does every flat map distort the world?|The Earth is round|Maps are old|Oceans move|Borders change
+A region defined by people’s feelings about it is called…|perceptual|formal|functional|political
+In the demographic transition, what usually falls first?|Death rate|Birth rate|Migration|City size
+A drought drives people out. The drought is a…|push factor|pull factor|remittance|barrier
+A trend jumps between big cities first, then smaller towns. This is…|hierarchical diffusion|contagious diffusion|relocation diffusion|assimilation
+A common language used between groups is a…|lingua franca|dialect|creole only|toponym
+A nation without its own country is called a…|stateless nation|nation-state|colony|federal state
+Drawing voting districts to favor one side is called…|gerrymandering|devolution|annexation|irredentism
+Farming mainly to feed your own family is…|subsistence farming|commercial farming|plantation farming|agribusiness
+What did the Green Revolution bring?|High-yield seeds, fertilizer and irrigation|Organic farming|City parks|The first plows
+A city far larger than any other in its country is a…|primate city|suburb|edge city|world city
+Wealthier people move in and rents rise. This is…|gentrification|redlining|sprawl|zoning
+The Human Development Index combines income, education and…|life expectancy|land area|exports|military size
+Moving factory work to a country with lower costs is…|offshoring|tariffs|remittance|zoning
+# computer-science
+What is binary 101 in decimal?|5|101|3|6
+How many values can one byte hold?|256|8|128|100
+Binary search only works on a list that is…|sorted|short|random|full of numbers
+You double the list and the work doubles. The algorithm is…|linear, O(n)|constant, O(1)|quadratic, O(n²)|logarithmic, O(log n)
+What does DNS do?|Turns names into IP addresses|Encrypts files|Blocks viruses|Stores passwords
+In public-key encryption, which key can you share?|The public key|The private key|Both keys|Neither key
+What is metadata?|Data about data|Deleted data|Encrypted data|Very large data
+What does a machine learning model learn from?|Examples in data|Its own wishes|Only typed rules|The screen
+# artificial-intelligence
+How does machine learning differ from hand-written rules?|It finds patterns from examples|It never makes mistakes|It needs no data|It only plays games
+Who proposed the “imitation game” test in 1950?|Alan Turing|Ada Lovelace|Grace Hopper|John McCarthy
+Learning from examples that come with the right answers is…|supervised learning|unsupervised learning|reinforcement learning|search
+A model is great on training data but poor on new data. This is…|overfitting|underpaying|encryption|bias correction
+What does a large language model predict?|The next token|The weather|Your password|The one true answer
+A chatbot states a false thing confidently. This is often called a…|hallucination|crash|virus|firewall
+Why can an AI system be unfair?|Its training data can hold bias|Computers dislike people|It runs too fast|Code is always biased
+What should you do with an AI answer you plan to use?|Check it against a trusted source|Trust it|Post it at once|Ask it if it is sure and stop
+# cybersecurity
+What does the C in the CIA triad stand for?|Confidentiality|Control|Cybercrime|Certificate
+Using several layers of protection is called…|defense in depth|least effort|open access|zero-day
+What does two-factor sign-in add to a password?|A second kind of proof|A longer password|A username|A backup file
+A fake email that tricks you into signing in is…|phishing|a firewall|hashing|patching
+What does a firewall do?|Filters network traffic by rules|Cools the computer|Backs up files|Cracks passwords
+Malware that locks your files and asks for money is…|ransomware|spyware|adware|a cookie
+What usually fixes a known software weakness?|Installing the update|Turning off the screen|A new keyboard|Deleting emails
+You find a security hole in a site. What is the ethical step?|Report it privately to the owner|Post it publicly at once|Use it to look around|Sell it
+# python
+What does `print("Hi")` do?|Shows Hi on the screen|Sends Hi to a printer|Saves a file|Makes a variable named Hi
+What type is `3.5`?|float|int|str|bool
+What does `==` do?|Checks whether two values are equal|Sets a variable|Adds numbers|Starts a loop
+How many times does `for i in range(3):` run?|3|2|4|1
+What is `nums[0]`?|The first item of nums|The last item|The length|An error, always
+Which word sends a value back from a function?|`return`|`def`|`print`|`break`
+What does a `NameError` usually mean?|A name was used before it was defined|A file is missing|Two numbers cannot divide|The loop never ends
+What does `import random` let you do?|Use the random module|Run lines in random order|Delete a module|Make a random file
+# web-development
+What does HTML describe?|What is on the page|How the server stores data|The page’s colors only|The internet speed
+Which tag makes a link?|`<a>`|`<link>`|`<p>`|`<img>`
+What does the CSS selector `.card` match?|Elements with the class card|The element with id card|Every card tag|Only the first card
+From inside out, the box model goes content, padding, border, and…|margin|color|header|grid
+Which keyword makes a value you will not reassign?|`const`|`let`|`if`|`for`
+What does `document.querySelector` do?|Finds an element on the page|Creates a new page|Styles all text|Deletes an element
+What should every form input have so everyone can use it?|A label|A picture|A border|A script
+What does `fetch` give you right away?|A promise|The finished data|An error|A new page
+# earth-science
+Which test helps most to identify a mineral?|Its hardness|Its color|Its size|Its weight in your hand
+What does the principle of superposition say?|Lower layers are older|Lower layers are younger|Fossils are always on top|Layers form in one day
+How do scientists know that the outer core is liquid?|S waves do not pass through it|They have drilled into it|Volcanoes bring it up|It is visible from space
+What forms where two continents collide?|Mountains|A mid-ocean ridge|A deep trench|A hot spot
+Water freezes in a crack and splits a rock. This is…|mechanical weathering|chemical weathering|deposition|erosion by wind
+What mainly causes ocean tides?|The Moon’s gravity|Winds|Earthquakes|Ocean currents
+In which layer of the atmosphere does most weather happen?|Troposphere|Stratosphere|Mesosphere|Thermosphere
+What is the difference between weather and climate?|Climate is the long-term pattern|Weather is the long-term pattern|Climate is only about rain|They are the same
+# environmental-science
+About how much energy passes to the next level of a food chain?|10 percent|50 percent|90 percent|100 percent
+Where do most plants get nitrogen that they can use?|From compounds made by bacteria|Straight from the air|From sunlight|From rock
+What is carrying capacity?|The number an environment can support|The fastest a population can grow|The weight an animal can carry|The number of species in an area
+What is the largest threat to land species?|Habitat loss|Zoos|Tourism|Noise
+Which energy source releases almost no carbon dioxide but leaves long-lasting waste?|Nuclear|Coal|Natural gas|Oil
+Which of the three Rs should come first?|Reduce|Recycle|Reuse|Replace
+Fertilizer in a lake can kill fish because…|decay uses up the oxygen|it poisons them at once|it makes the water cold|it blocks the river
+Which is an example of adapting to climate change?|Building flood defenses|Driving less|Installing solar panels|Planting trees to store carbon
+# astronomy
+What causes the seasons?|The tilt of Earth’s axis|Earth’s distance from the Sun|The Moon’s gravity|Changes in the Sun
+At which phase can a solar eclipse happen?|New moon|Full moon|First quarter|Last quarter
+Why is Venus hotter than Mercury?|Its thick air traps heat|It is closer to the Sun|It is larger|It spins faster
+When does a planet move fastest?|When it is closest to the Sun|When it is farthest from the Sun|In summer|Always at the same speed
+What makes a star shine?|Nuclear fusion|Burning coal|Reflected light|Friction
+Which stars are the hottest?|Blue|Yellow|Orange|Red
+What does a shift toward red tell us about a galaxy?|It is moving away|It is very old|It is getting hotter|It is moving toward us
+What faint glow is left over from the early universe?|Cosmic microwave background|The aurora|The Milky Way|Zodiacal light
+# anatomy
+What is homeostasis?|Keeping conditions in the body steady|Growing taller|Fighting germs|Breaking down food
+Which direction word means closer to where a limb joins the body?|Proximal|Distal|Lateral|Posterior
+What joins muscle to bone?|Tendons|Ligaments|Cartilage|Nerves
+Why is a reflex so fast?|The signal does not wait for the brain|The muscle acts alone|Blood carries the signal|The skin moves first
+Which chamber pumps blood to the whole body?|Left ventricle|Right ventricle|Left atrium|Right atrium
+Where does oxygen enter the blood?|The alveoli|The trachea|The heart|The diaphragm
+Where are most nutrients absorbed?|The small intestine|The stomach|The large intestine|The esophagus
+What does insulin do?|Lowers blood sugar|Raises blood sugar|Digests fat|Speeds up the heart
+# writing
+Which is a complete sentence?|The rain stopped.|Because the rain stopped.|After the rain.|Running in the rain.
+Which one correctly joins two full sentences?|A semicolon|A comma alone|No punctuation|An apostrophe
+Which sentence is in the active voice?|Maya wrote the song.|The song was written by Maya.|The song was written.|The song had been written.
+Which sentence has parallel structure?|She likes to read, to run and to cook.|She likes reading, to run and cooks.|She likes to read, running and cook.|She likes reading, runs and to cook.
+Which is a thesis?|Schools should start later because teens need sleep.|This essay is about sleep.|Teens sleep at night.|What time does school start?
+What should follow the evidence in a paragraph?|An explanation of what it proves|A new topic|The conclusion of the essay|Another essay
+What is lateral reading?|Checking what other sites say about a source|Reading from right to left|Reading only the first line|Reading the page twice
+What should you revise first?|The main argument and order|Spelling|Commas|The font
+# literature
+What is the turning point of a story called?|The climax|The exposition|The resolution|The setting
+A narrator who knows everyone’s thoughts is…|omniscient|unreliable|first person|limited
+Which is a theme and not just a topic?|Unchecked ambition destroys what it hopes to win|Ambition|A king in Scotland|Power and war
+The audience knows a secret that a character does not. This is…|dramatic irony|verbal irony|hyperbole|a symbol
+A line of poetry that runs into the next without a pause uses…|enjambment|rhyme|a caesura|a stanza
+How many lines does a sonnet have?|14|10|12|16
+What is a soliloquy?|A character thinking aloud while alone on stage|A fight between two characters|A song at the end|A stage direction
+In “Wherefore art thou Romeo?”, “wherefore” means…|why|where|when|who
+# spanish
+Which letter is always silent in Spanish?|h|j|ñ|r
+Which form do you use with a teacher you have just met?|usted|tú|vosotros|yo
+Which verb tells where the book is: El libro ___ en la mesa?|está|es|son|ser
+How do you say “I am fifteen”?|Tengo quince años|Soy quince años|Estoy quince|Hago quince años
+What is the nosotros form of comer?|comemos|como|coméis|comen
+How do you say “I like dogs”?|Me gustan los perros|Me gusta los perros|Yo gusto perros|Me gusto los perros
+What does “Fui al cine” mean?|I went to the movies|I am at the movies|I will go to the movies|I like the movies
+Which phrase asks for the bill?|La cuenta, por favor|El baño, por favor|Más despacio, por favor|Mucho gusto
+# personal-finance
+What is net pay?|What you take home after taxes|What you earn before taxes|Only your overtime|Your yearly bonus
+A raise moves you into a higher tax bracket. The higher rate applies to…|only the income in that bracket|all of your income|last year’s income|your savings
+What makes compound interest grow faster than simple interest?|You earn interest on interest|The bank adds a gift|The rate rises every year|You pay no tax
+Where should an emergency fund be kept?|In a savings account|In stocks|In a long-term bond|Lent to a friend
+How do most credit cards let you avoid interest on purchases?|Pay the full balance on time|Pay the minimum|Pay late|Use it only once a year
+What matters most for a credit score?|Paying on time|Your income|Your age|Checking your own report
+Why hold many kinds of investments?|One failure cannot ruin you|Gains are guaranteed|There are no fees|Taxes disappear
+Someone asks you to pay with gift cards. It is…|a scam|a normal bill|a tax rule|a bank policy
+# art-history
+What is value in art?|How light or dark something is|How much it costs|How old it is|How large it is
+Fresco is painted on…|wet plaster|dry wood|canvas|metal
+Why did Egyptian artists show faces from the side with a front-facing eye?|Each part was shown from its clearest side|They had never seen a face|They used cameras|They wanted to be funny
+What is contrapposto?|A pose with the weight on one leg|A kind of dome|A method of printing|A type of paint
+What do flying buttresses do?|Carry the weight of the roof outward|Hold up bells|Decorate the altar|Mark the direction of prayer
+In linear perspective, lines that go away from us meet at a…|vanishing point|focal length|frame|mihrab
+What did the Impressionists most want to catch?|Changing light|Ancient myths|Perfect detail|Royal power
+Which style breaks objects up and shows several views at once?|Cubism|Impressionism|Baroque|Gothic
+# music-theory
+What do the spaces of the treble staff spell?|FACE|EGBDF|ACEG|GBDFA
+How many beats does a dotted half note get in 4/4?|Three|Two|Four|One and a half
+What is the pattern of a major scale?|W W H W W W H|W H W W H W W|H W W H W W W|W W W H W W H
+Which key has one sharp?|G major|F major|D major|C major
+How many half steps are in a perfect fifth?|7|5|6|8
+Which notes make a C minor triad?|C E♭ G|C E G|C F G|C E G♯
+In C major, what is the V chord?|G|F|A minor|D minor
+A melody with chords under it is…|homophonic|monophonic|polyphonic|atonal
+# sociology
+What is the sociological imagination?|Seeing how personal lives connect to larger forces|Making up stories about people|Imagining the future|Studying dreams
+Which perspective focuses on power and who benefits?|Conflict theory|Functionalism|Symbolic interactionism|Psychology
+Wearing pajamas to a formal dinner breaks a…|folkway|law|more|value of the state
+What is an achieved status?|One that you earn or choose|One given at birth|One set by law for all|One that never changes
+Your job and your brother’s graduation are at the same time. This is…|role conflict|role strain|groupthink|deviance
+Which is usually a primary group?|A family|A bank|A lecture class|A city
+What is wealth?|What you own minus what you owe|Your yearly pay|Your job title|Your spending
+When rules have not caught up with a new invention, it is called…|cultural lag|ethnocentrism|socialization|anomie
+# java
+What is 7 / 2 in Java when both are ints?|3|3.5|4|2
+How should you compare two Strings?|With equals|With =|With ==|With compare!
+Which operator means “and”?|&&|OR|!|%
+How many times does for (int i = 0; i < 5; i++) run?|5|4|6|Forever
+What does a constructor do?|Sets up a new object|Deletes an object|Prints an object|Copies a file
+Why make a field private?|So other code must use your methods|So it runs faster|So it can never change|So it is shared by all objects
+What is the last position in an array of length 10?|9|10|11|0
+What does binary search need?|Sorted data|An ArrayList|Exactly 100 items|Two loops
+# data-science
+What does one row in a table usually stand for?|One case, such as one student|One question|One chart|One file
+An age is recorded as 999. What should you suspect?|A code for “unknown”|A very old person|A computer virus|A rounding error
+Which summary is least affected by one huge value?|The median|The mean|The range|The total
+Which chart suits change over time?|A line chart|A pie chart|A histogram|A word cloud
+Why must the bars of a bar chart start at zero?|We compare their lengths|It saves ink|It is the law|It looks nicer
+Ice cream sales and drownings rise together because of…|hot weather|ice cream|swimming lessons|chance alone
+What is overfitting?|Memorizing examples but failing on new data|Using too little data|Drawing too many charts|Working too fast
+Is data private once the names are removed?|No, other details can identify people|Yes, always|Yes, if it is a CSV file|Only on weekends
+# how-to-study
+What strengthens a memory most?|Recalling it from memory|Rereading it|Highlighting it|Copying it out
+Which plan leads to the best long-term memory?|Four short sessions over two weeks|One long night|Two hours right before|Reading it once
+In the Cornell method, what goes in the narrow left side?|Questions|Drawings only|The date|Nothing
+What should you do before you read a chapter?|Look over the headings and ask questions|Highlight every line|Memorize the first page|Read the last word
+Where should your phone be while you study?|In another room|On the desk, silent|In your hand|Under the book
+What is a good way to beat procrastination?|Promise yourself just five minutes|Wait until you feel ready|Call yourself lazy|Start with a bigger goal
+Which questions should you answer first in a test?|The ones you know|The hardest ones|The last ones|The longest ones
+How much sleep do teenagers need?|About 8 to 10 hours|About 5 hours|About 6 hours|About 12 to 14 hours
+# french
+Which letter is always silent in French?|h|c|r|f
+Which form do you use with a teacher?|vous|tu|on|je
+How do you say “my mother”?|ma mère|mon mère|mes mère|la mère de me
+What is 80 in France?|quatre-vingts|huitante-dix|soixante-dix|vingt-quatre
+How do you say “I do not like tea”?|Je n’aime pas le thé|Je ne aime le thé|Je pas aime le thé|Non j’aime le thé
+What does “Je vais étudier” mean?|I am going to study|I studied|I like to study|I must study
+Which helping verb does “aller” use in the past?|être|avoir|faire|pouvoir
+What does “tout droit” mean?|straight ahead|to the right|to the left|right away
+# health
+Which nutrient mainly builds and repairs tissue?|Protein|Carbohydrate|Fiber|Water
+About how much sleep do teenagers need?|8 to 10 hours|5 to 6 hours|6 to 7 hours|12 to 14 hours
+What breathing helps calm you?|Slow, with a longer breath out|Fast and shallow|Holding it as long as you can|Breathing only in
+How long should low mood last before you seek help?|About two weeks|About one day|About a year|It never needs help
+What do antibiotics do to a cold virus?|Nothing|Kill it slowly|Kill it at once|Make it spread
+What do you do first for heavy bleeding?|Press hard on the wound|Wash it with soap|Give the person water|Put ice on the feet
+Which is the strongest evidence for a treatment?|Many randomized trials together|One person’s story|A popular video|An advertisement
+What did John Snow trace to a water pump?|Cholera|Smallpox|The flu|Malaria
+# philosophy
+What makes an argument sound?|It is valid and its premises are true|Its conclusion is popular|It is long|It is valid
+What is a straw man?|Twisting a view to attack it more easily|Attacking the person|Offering only two choices|Repeating a claim
+What did Descartes find he could not doubt?|That he was thinking, so he existed|That the world is real|That he was awake|That his senses were right
+What did Locke compare a newborn’s mind to?|A blank sheet of paper|A locked room|A ship|A clock
+What matters most to a utilitarian?|The results for everyone’s happiness|Keeping every promise|Good character|Obeying the law
+What did Kant say we must never treat people merely as?|Means|Ends|Friends|Equals
+What do you not know behind Rawls’s veil of ignorance?|Your own place in society|What justice means|How money works|Any history
+What does Mill’s harm principle allow force for?|Preventing harm to others|A person’s own good|Good manners|Making people happy
+# test-prep
+How is a wrong answer on the SAT or ACT counted?|The same as a blank|It loses a full point|It loses a quarter point|It cancels a right answer
+What should you do with your first practice test?|Sort your mistakes by cause|Throw it away|Only look at the total|Take it again the same day
+Which reading choice is usually wrong?|One with “always” or “only” that the text does not support|One you can point to in the text|One that covers the whole passage|One that takes a small step
+Which joins two full sentences correctly?|A semicolon|A comma alone|No mark|A colon and a comma
+A price goes up 20%, then down 20%. What is the result?|4% lower|The same|4% higher|20% lower
+If lengths double, what happens to area?|It is 4 times as large|It doubles|It is 8 times as large|It stays the same
+What does a percentile tell you?|The share of test takers who scored the same or lower|The percent you got right|Your grade|How many colleges accept you
+What do colleges look at first?|Your grades and classes|Your test score alone|How early you apply|The number of tests you took
+# marine-biology
+About how deep does the sunlit zone go?|200 meters|20 meters|2,000 meters|11,000 meters
+What causes most tides?|The Moon’s pull|Wind|Earthquakes|Underwater volcanoes
+What is upwelling?|Cold, nutrient-rich water rising|Warm water sinking|A very high tide|A kind of storm
+What do reef corals get from the algae inside them?|Sugar|Salt|Stinging cells|Shells
+What is a keystone species?|One whose loss changes the whole community|The largest animal there|The most common plant|The first to arrive
+What feeds the life around hydrothermal vents?|Bacteria using chemicals|Sunlight|Kelp|Ice algae
+What is bycatch?|Animals caught by accident|A second boat|Fish raised on farms|The day’s limit
+What makes seawater more acidic?|Carbon dioxide|Oxygen|Salt|Oil
+# world-religions
+What does polite academic study of religion ask?|What people believe and do, and why|Which faith is true|Who is the most devout|How to convert people
+What is moksha in Hinduism?|Release from rebirth|A festival|A temple|A sacred river
+What do the Four Noble Truths explain?|Suffering and how to end it|How the world was made|Four gods|Laws of a city
+What is the langar in Sikhism?|A free kitchen open to all|A scripture|A sword|A holy day
+What is the Torah?|The first five books of the Hebrew Bible|The Christian gospels|A building|A Jewish month
+What does Easter celebrate?|The resurrection of Jesus|The birth of Jesus|The Reformation|The Last Judgment
+What is the hajj?|The pilgrimage to Mecca|The daily prayer|A gift to the poor|The month of fasting
+What does wu wei mean in Daoism?|Acting without force|Obeying the ruler|Fasting|Studying the classics
+# public-speaking
+What is the best cure for most speaking fear?|Preparing and practicing aloud|Reading from a script|Speaking faster|Avoiding all eyes
+How many main points should a talk have?|Two to four|One|Six to eight|As many as you can
+What is a good thing to do instead of saying “um”?|Pause|Speak louder|Laugh|Look at the floor
+What does ethos mean?|Trust in the speaker|Feeling|Reasoning|Rhythm
+What does logos mean?|Reasoning and facts|Feeling|Trust|A brand
+What belongs on one slide?|One idea|Your whole script|Six paragraphs|Every fact you found
+What does PREP stand for?|Point, reason, example, point|Plan, read, edit, present|Pause, repeat, explain, praise|People, reasons, evidence, proof
+What is a rebuttal?|An answer to the other side’s point|An opening joke|A list of sources|A vote
+# forensic-science
+What does Locard’s principle say?|Every contact leaves a trace|All prints are alike|Witnesses are always right|DNA never fades
+Why put damp evidence in paper?|Plastic traps water and mold grows|Paper is cheaper|Paper blocks light|Plastic leaves prints
+What is the chain of custody?|A record of everyone who held the evidence|A lock on the door|A list of suspects|The order of a trial
+Which fingerprint pattern is most common?|Loop|Whorl|Arch|Spiral
+What does PCR do?|Copies DNA|Reads fingerprints|Measures speed|Finds poison
+What does chromatography do?|Separates a mixture|Weighs atoms|Takes photos|Dates bones
+What can class evidence do for certain?|Rule someone out|Name one person|Prove guilt|Give an exact time
+What is confirmation bias?|Seeing what you expect to see|Checking a result twice|A lab error rate|A type of DNA
+# business
+What is profit?|Revenue minus costs|All the money coming in|Money from a loan|The price of a product
+What is a target market?|The group most likely to buy|Everyone|A shop’s location|A sales goal
+What are the four Ps?|Product, price, place, promotion|People, plan, profit, pay|Pitch, print, post, phone|Price, power, prize, product
+What is a fixed cost?|One that stays the same however much you sell|One that rises with each sale|A tax|A discount
+How do you find break-even?|Fixed costs divided by what each sale adds|Price times sales|Revenue plus costs|Profit divided by price
+What does a balance sheet show?|What a business owns and owes on one day|Sales for a year|Every customer|The price list
+What is equity funding?|Money given for a share of the business|A loan with interest|A gift|A grant
+What does limited liability mean?|Owners can usually lose only what they put in|The business pays no debts|Prices are capped|Sales are limited
+# linear-algebra
+What is $(3, 4) + (1, -2)$?|$(4, 2)$|$(2, 6)$|$(3, -8)$|$(4, 6)$
+What does a dot product of zero mean?|The vectors are perpendicular|The vectors are equal|One is longer|They point the same way
+When can you multiply matrices $A$ and $B$ as $AB$?|Columns of $A$ equal rows of $B$|They are the same size|Both are square|Always
+What is the determinant of $\begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$?|$1$|$11$|$6$|$-1$
+What does a determinant of zero tell you?|The matrix has no inverse|The matrix is the identity|Area doubles|Nothing moves
+What is a basis?|Independent vectors that span the space|Any two vectors|The longest vector|A row of zeros
+What is an eigenvector?|A vector that a matrix only stretches, shrinks or flips|A vector of length 1|The first column|A vector that is always zero
+What does least squares find?|The best fit when no exact answer exists|The exact answer to any system|The smallest matrix|The longest vector
+# german
+How does the German w sound?|Like English v|Like English w|Like f|It is silent
+Which word for “you” do you use with a teacher?|Sie|du|ihr|ich
+Which article goes with a neuter noun?|das|der|die|den
+Where does the verb go in a German statement?|Second|First|Always last|Anywhere
+What time is “halb vier”?|3:30|4:30|4:00|3:45
+What number is “einundzwanzig”?|21|12|120|22
+Which words mean “I would like”?|Ich möchte|Ich muss|Ich habe|Ich bin
+Which verb helps form the past of “fahren,” to go?|sein|haben|werden|können
+# latin
+What shows the subject of a Latin sentence?|Its ending|Its place in the sentence|A capital letter|The word “the”
+What does “amant” mean?|They love|I love|You love|We love
+Which case marks a direct object?|Accusative|Nominative|Genitive|Vocative
+What is the plural of “bellum,” war?|bella|bellī|bellōs|bellum
+What does “sumus” mean?|We are|I am|They are|You are
+What does “in urbem” mean?|Into the city|In the city|Out of the city|Near the city
+What does “i.e.” mean?|That is|For example|And the rest|After noon
+Which English word comes from “portāre,” to carry?|Transport|Portrait|Party|Poet
+# mythology
+How do scholars use the word “myth”?|A traditional story a people finds meaningful|Any false statement|A true history|A joke
+Which goddess sprang fully armed from Zeus’s head?|Athena|Hera|Aphrodite|Artemis
+Which poem follows Odysseus on his way home?|The Odyssey|The Iliad|The Aeneid|The Prose Edda
+In Egyptian belief, what was the heart weighed against?|The feather of Maat|A gold coin|A loaf of bread|The sun disk
+What is Yggdrasil?|The ash tree that joins the nine worlds|Thor’s hammer|A wolf|The hall of the dead
+Which small animal is Anansi?|A spider|A rabbit|A tortoise|A coyote
+Who hides in a cave and leaves the world dark in a Japanese story?|Amaterasu|Nüwa|Sita|Isis
+From what do the gods make people in the Popol Vuh?|Maize dough|Clay from a river|Gold|Stone
+# genetics
+What is a phenotype?|The trait that shows|The pair of alleles|A type of chromosome|A copy of RNA
+What are the odds of a pp child from Pp × Pp?|1 in 4|1 in 2|3 in 4|None
+Which base pairs with adenine in DNA?|Thymine|Guanine|Cytosine|Uracil
+What does helicase do?|Unzips the DNA ladder|Joins short pieces|Reads codons|Cuts out introns
+Where is a protein built?|At a ribosome|In the nucleus|On a histone|Inside a virus
+What does losing one base often cause?|A frameshift|A new chromosome|Codominance|Nothing at all, ever
+What does PCR do?|Copies a chosen piece of DNA|Sorts DNA by size|Edits a gene|Counts chromosomes
+In CRISPR, what does the guide RNA do?|Finds the place to cut|Repairs the cut|Builds the protein|Carries amino acids
+# engineering
+What is a constraint?|A limit the design may not break|A wish list|A kind of force|A test result
+What does a decision matrix help you do?|Compare ideas against weighted criteria|Draw to scale|Measure force|Find a leak
+At a scale of 1:10, what does 3 cm on paper stand for?|30 cm|3 cm|0.3 cm|13 cm
+What force makes a part longer?|Tension|Compression|Friction|Dead load
+Why are trusses made of triangles?|A triangle keeps its shape|They look better|They weigh nothing|They are easy to paint
+Why does concrete get steel bars?|Concrete is weak in tension|Concrete is weak in compression|Steel is cheaper|To make it lighter
+In a fair test, how many things do you change at once?|One|Two|As many as you can|None
+What comes first in codes of engineering ethics?|Public safety|Profit|Speed|The client’s wishes
+# african-american-history
+About how many Africans were carried toward the Americas in the Atlantic trade?|12.5 million|400,000|1 million|60 million
+What was the Middle Passage?|The voyage across the Atlantic|A mountain road|A law of 1807|A part of the Underground Railroad
+Who escaped slavery and went back about 13 times to free others?|Harriet Tubman|Sojourner Truth|Ida B. Wells|Rosa Parks
+Which amendment ended slavery?|The 13th|The 1st|The 15th|The 19th
+What did Plessy v. Ferguson allow?|Separate but equal|Votes for women|Mixed schools|Freedom for escaped slaves
+What was the Great Migration?|Millions moving from the South to other regions|The first voyage to Virginia|A march on Washington|A return to Africa
+Which case ruled that separate schools are unequal?|Brown v. Board of Education|Dred Scott|Plessy v. Ferguson|Marbury v. Madison
+What did the Voting Rights Act of 1965 protect?|The right to vote|Fair pay|Bus seats|Housing loans
+# spanish-2
+Which tense tells about finished actions?|The preterite|The imperfect|The present|The conditional
+What does “supe” usually mean?|I found out|I used to know|I will know|I want to know
+How do you say “I get up”?|Me levanto|Levanto|Se levanta|Me levantas
+What does “se lo doy” mean?|I give it to him or her|I give myself|She gives it to me|They gave it
+How do you say “as tall as”?|tan alto como|más alto que|tanto alto como|menos alto de
+What does “tendré” mean?|I will have|I would have|I had|I have
+Which form follows “Quiero que tú…” for estudiar?|estudies|estudias|estudiar|estudiaste
+From which language does “ojalá” come?|Arabic|Latin|Nahuatl|French
+# native-american-history
+What was Beringia?|Land that joined Siberia and Alaska|A Plains nation|A treaty|A trade fair
+What are the “three sisters”?|Maize, beans and squash|Three rivers|Three nations|Three leaders
+Who chose the chiefs in the Haudenosaunee Confederacy?|Clan mothers|The oldest men|The British king|Priests
+What killed the most Native people after 1492?|Diseases from Europe|Horses|Earthquakes|Gold mining
+What is a treaty?|An agreement between nations|A kind of tax|A court order|A map
+What did the Indian Removal Act of 1830 lead to?|The Trail of Tears|The Pueblo Revolt|The Little Bighorn|Alcatraz
+What did the Dawes Act do?|Split shared tribal land into plots|Gave the vote|Ended the schools|Returned the Black Hills
+What does tribal sovereignty mean?|Tribes govern themselves|Tribes pay no attention to law|States rule tribes|Tribes are clubs
+# media-literacy
+What is lateral reading?|Checking what others say about a source|Reading very fast|Reading the About page twice|Reading aloud
+What does the S in SIFT stand for?|Stop|Share|Search|Save
+What pays for most free websites and apps?|Advertising|Taxes|Libraries|Magic
+What should you look at first on a chart?|The axes|The colors|The title font|The logo
+What is confirmation bias?|Favoring what fits your views|Checking facts twice|Trusting experts|Fear of numbers
+Which tool shows where else a picture has appeared?|A reverse image search|A spell checker|A calculator|A password manager
+What is sponsored content?|An ad dressed like an article|A news report|A satire|A fact check
+Which license lets you reuse work if you follow its terms?|Creative Commons|Copyright|A .org address|Fair play
+# discrete-math
+When is “p and q” true?|Only when both are true|When either is true|When both are false|Always
+Which statement always matches “if p then q”?|If not q, then not p|If q, then p|If not p, then not q|p and q
+How many subsets does a set with 4 elements have?|16|8|4|12
+What is 5! (5 factorial)?|120|25|15|60
+How many ways can you pick 2 people from 5, order not counted?|10|20|7|25
+What does proof by induction need first?|A true starting case|A counterexample|A graph|A computer
+How many edges does a tree with 10 vertices have?|9|10|11|20
+What is 9 + 5 on a 12-hour clock?|2|14|4|12
+# nutrition
+How many Calories does a gram of fat give?|About 9|About 4|About 7|About 1
+Which nutrient slows digestion and feeds gut bacteria?|Fiber|Sugar|Sodium|Iron
+What helps the body take up iron from beans?|Vitamin C|Caffeine|Salt|Fat
+Half of a balanced plate should be what?|Vegetables and fruit|Meat|Grains|Dairy
+On a label, what percent daily value counts as high?|20 percent or more|5 percent|10 percent|2 percent
+Where does most sodium in the diet come from?|Packaged and restaurant food|The salt shaker|Fruit|Tap water
+To what temperature should you cook chicken?|165°F|120°F|100°F|212°F
+Why does no one need a “detox” diet?|The liver and kidneys do that job|Water is enough food|Vitamins do it|Sleep replaces food
+# film-studies
+Which shot fills the frame with a face?|A close-up|A long shot|An establishing shot|A tracking shot
+What does a low angle often suggest?|Power|Weakness|Calm|Sleep
+What is mise-en-scène?|Everything arranged in front of the camera|The final edit|The music|The script
+What does the 180-degree rule keep clear?|Where people stand|The color|The volume|The date
+What did Kuleshov’s experiment show?|Meaning comes from joining shots|Sound beats picture|Color sells tickets|Long takes are best
+Which sound can the characters hear?|Diegetic sound|Nondiegetic sound|The score|The narrator
+Who are Foley artists?|People who make sound effects|People who paint sets|Stunt drivers|Film critics
+Which film was the first full-length computer animation?|Toy Story|Jaws|Citizen Kane|Spirited Away
+# multivariable-calculus
+When is the dot product of two nonzero vectors zero?|When they are perpendicular|When they are parallel|When they are equal|Never
+What does a contour join?|Points with the same value|The highest points|The steepest points|Random points
+What does the gradient point toward?|Steepest climb|Steepest descent|The origin|The nearest contour
+To find ∂f/∂x, what do you do with y?|Treat it as a constant|Set it to zero|Differentiate it too|Replace it with x
+What extra factor do polar double integrals need?|r|θ|2π|r²
+What does the integral of 1 over a solid give?|Its volume|Its mass|Its surface area|Its height
+What does divergence measure?|How a field spreads out|How a field spins|Its length|Its angle
+In a conservative field, what does work depend on?|Only the end points|The path|The speed|The time
+# organic-chemistry
+How many bonds does carbon usually form?|Four|Two|Three|Six
+In a skeletal drawing, what is each corner?|A carbon|A hydrogen|An oxygen|A bond
+What makes a carbon chiral?|Four different groups|A double bond|A negative charge|Two hydrogens
+What does a low pKa mean?|A strong acid|A weak acid|A strong base|A neutral compound
+What does a nucleophile do?|Gives electrons|Takes electrons|Gives protons only|Does nothing
+What does an elimination reaction make?|An alkene|An ester|An amine|A salt only
+How many shared electrons does benzene’s ring have?|6|4|3|12
+What forms when a carboxylic acid reacts with an alcohol?|An ester|An alkane|An amine|A ketone
+# neuroscience
+Which part of a neuron carries the signal away?|The axon|The dendrite|The nucleus|The synapse
+What rushes in when an action potential begins?|Sodium|Potassium|Calcium|Chloride
+Which lobe handles sight?|Occipital|Frontal|Temporal|Parietal
+Which chemical messenger is lost in Parkinson’s disease?|Dopamine|GABA|Serotonin|Adrenaline
+Which structure is vital for new memories?|The hippocampus|The cerebellum|The brainstem|The retina
+How long is a sleep cycle, about?|90 minutes|10 minutes|4 hours|24 hours
+What does fMRI measure?|Oxygen in the blood|Electrical waves|Thoughts|Brain weight
+What does FAST help you spot?|A stroke|A concussion|Epilepsy|Migraine
+# latin-american-history
+Which people used a full writing system and zero?|The Maya|The Inca|The Taíno|The Olmec only
+What were chinampas?|Raised farm beds in a lake|Stone roads|Knotted cords|Temples
+Who fought beside Cortés against the Mexica?|The Tlaxcalans|The Inca|The Portuguese|The French
+Which mountain of silver did the Spanish mine?|Potosí|Machu Picchu|Aconcagua|Palmares
+Which was the first nation to end slavery for good?|Haiti|Brazil|Cuba|Mexico
+When did Brazil end slavery?|1888|1804|1822|1910
+Who overthrew Batista in Cuba in 1959?|Fidel Castro|Pancho Villa|Augusto Pinochet|Simón Bolívar
+Which country gave up its army in 1948?|Costa Rica|Chile|Paraguay|Venezuela
+# creative-writing
+What is a first draft’s only job?|To exist|To be perfect|To be long|To rhyme
+Which line shows rather than tells?|She read the same line four times|She was nervous|She felt bad|It was a scary day
+What does every character need, according to Vonnegut?|To want something|To be good|A sad past|A long name
+What is subtext?|What is meant but not said|A footnote|A small font|The title
+What does a metaphor do?|Says one thing is another|Repeats a sound|Counts syllables|Ends a line
+How many lines does a sonnet have?|14|10|3|20
+What must a memoir not do?|Make things up|Use dialogue|Have scenes|Be short
+In what order should you revise?|From large to small|From commas up|At random|Backward
+# college-and-careers
+What is an informational interview?|Asking someone about their work|A job test|A phone scam|A group interview
+What do apprentices get while they learn?|Pay|A degree|A loan|Nothing
+What does the FAFSA cost to file?|Nothing|$25|$100|A month’s pay
+Which kind of aid must be paid back?|Loans|Grants|Scholarships|Work-study pay
+How long should a first resume be?|One page|Three pages|Five lines|As long as possible
+What does the S in STAR stand for?|Situation|Skill|Strength|Story
+What is net pay?|What reaches you after taxes|What you earn before taxes|Your yearly raise|Your tips
+What should you do before you quit a job?|Give two weeks’ notice|Stop coming|Send a text that day|Tell coworkers only
+# geology
+Which test shows the color of a mineral’s powder?|Streak|Hardness|Cleavage|Luster
+Which rock cools slowly deep underground?|Granite|Basalt|Obsidian|Sandstone
+About how fast do plates move?|A few centimeters a year|A few meters a day|A kilometer a year|They stopped long ago
+Which earthquake waves cannot pass through liquid?|S waves|P waves|Sound waves|All of them
+In undisturbed layers, where is the oldest rock?|At the bottom|At the top|In the middle|On the left
+How old is Earth?|About 4.54 billion years|About 6,000 years|About 66 million years|About 13.8 billion years
+What shape of valley does a glacier carve?|U-shaped|V-shaped|Round|Flat with no sides
+What is an aquifer?|Rock that holds water and lets it through|An underground lake|A dry cave|A kind of well pump
+# microbiology
+Which of these is not made of cells?|A virus|A bacterium|A yeast|An amoeba
+Who showed that broth stays clear if dust cannot enter?|Louis Pasteur|John Snow|Robert Hooke|Alexander Fleming
+What does penicillin attack?|The bacterial cell wall|The nucleus|Viral genes|Human ribosomes
+How many cells come from one after an hour of splitting every 20 minutes?|8|3|6|20
+What do phages infect?|Bacteria|Mosquitoes|Plants only|Human nerves
+What is a prion?|A misfolded protein|A small bacterium|A virus with RNA|A mold
+Which cells make antibodies?|B cells|Red blood cells|Nerve cells|Skin cells
+Which method kills everything, spores included?|Sterilizing|Rinsing|Pasteurizing|Freezing
+# ancient-history
+What was the first writing in Uruk mostly used for?|Lists and accounts|Love poems|Novels|Maps of the sea
+Which city had straight streets and covered drains?|Mohenjo-daro|Nineveh|Sparta|Sardis
+Who first united China as emperor, in 221 BCE?|The ruler of Qin|Confucius|The Shang king|Ashoka
+What was a satrap?|A Persian governor|A Greek poet|An Indian hymn|A Roman coin
+Who farmed for the Spartans?|The helots|The tribunes|The consuls|The satraps
+Who taught Alexander?|Aristotle|Socrates|Euclid|Caesar
+What does “veto” mean?|I forbid|I agree|I come|I serve
+When was the last western Roman emperor removed?|476|44 BCE|313|1453
+# journalism
+What makes a topic into a story?|An answer to “so what?”|A long title|A famous writer|A photo
+What is the best defense against a libel claim?|Truth|An apology|A nickname|A small audience
+Two sources heard it from the same friend. How many sources is that?|One|Two|Three|None are needed
+What kind of interview question works best?|An open one|A yes-or-no one|A very long one|One with the answer in it
+What goes first in an inverted pyramid?|The most important fact|The oldest event|A quote|The writer’s opinion
+Which verb is best for most quotes?|Said|Exclaimed|Admitted|Slammed
+What should you do about a mistake?|Correct it openly|Change it quietly|Wait for complaints|Delete the story
+A headline must be true …|on its own|only with the photo|after paragraph five|most of the time
+# theater
+At whose festival were Athenian plays performed?|Dionysus|Zeus|Ares|Poseidon
+What do we call it when we know what a character does not?|Dramatic irony|A soliloquy|A farce|A cue
+What is an objective?|What the character wants|A stage prop|The last scene|A light
+What is the first rule of improvisation?|Yes, and|No, but|Speak louder|Never sit
+Where is stage left?|On the actor’s left, facing the audience|On the audience’s left|At the back|In the wings only
+Who calls the cues during a show?|The stage manager|The director|The lead actor|The author
+What does “wherefore” mean in Shakespeare?|Why|Where|When|Who
+What must you buy to perform a recent play?|The performance rights|The theater|Nothing at a school|A costume license
+# game-design
+What are mechanics?|What players do under the rules|Broken parts|The people who fix games|The graphics
+What is a dominant strategy?|A move that is always best|A strong boss|A two-player mode|A long story
+When does flow happen?|When a task is just hard enough|When a task is very easy|When there are no goals|When you are tired
+Which sum is most likely with two dice?|7|2|12|1
+How long is one frame at 60 frames a second?|About 16.7 milliseconds|1 second|60 milliseconds|Half a second
+Why multiply speed by delta time?|So the game runs alike on every screen|To add gravity|To save files|To draw sharper art
+What should you do during a playtest?|Watch and say nothing|Explain each step|Take over when they fail|Defend your ideas
+Why not use color alone to show danger?|Some players are colorblind|Color costs more|Red is not allowed|Screens have no color
+# meteorology
+Which gas makes up most of the air?|Nitrogen|Oxygen|Carbon dioxide|Argon
+What causes the seasons?|The tilt of Earth's axis|The distance to the Sun|Changes in the Sun's heat|The Moon
+What happens at the dew point?|The air is full and water starts to leave it|All water freezes|The wind stops|Rain always falls
+What do you often get as a cold front passes?|Short heavy rain, then cooler air|Hours of drizzle, then heat|No change|Fog for a week
+What does a tornado warning mean?|One has been seen or shown by radar|One could form later|The storm is over|It is tornado season
+What is the fuel of a hurricane?|Warm sea water|Cold air|Dry land|High mountains
+What does a 30 percent chance of rain mean?|Of 10 such days, about 3 will have rain|It will rain for 30 percent of the day|It rains on 30 percent of people|It will not rain
+What is climate?|The pattern of weather over decades|Today's weather|The forecast for next week|The temperature at noon
+# differential-equations
+What is the solution of a differential equation?|A function|A single number|A shape|An angle
+What does an initial condition do?|Picks one solution from a family|Gives the highest derivative|Makes the equation linear|Removes the derivative
+Which family solves $y' = ky$?|$y = Ce^{kt}$|$y = kt + C$|$y = Ct^k$|$y = \sin kt$
+What is the integrating factor for $y' + 2y = 6$?|$e^{2t}$|$e^{6t}$|$2t$|$\ln t$
+What are the roots for $y'' - 5y' + 6y = 0$?|2 and 3|1 and 6|-2 and -3|5 and 6
+When does resonance happen?|When the push matches the system's own frequency|When there is no push|When friction is very large|When the mass is zero
+If both eigenvalues are negative, what happens to solutions?|They fall in to the middle|They fly outward|They circle for ever|They jump
+What does the Laplace transform turn derivatives into?|Algebra|Integrals|Graphs|Matrices
+# african-history
+How old are the oldest known bones of our species?|About 300,000 years|About 5,000 years|About 30 million years|About 2,000 years
+Which kingdom south of Egypt came to rule it?|Kush|Kongo|Mali|Benin
+Which two goods were at the heart of trade across the Sahara?|Gold and salt|Tea and silk|Rubber and oil|Coal and iron
+What helped sailors on the Swahili coast to plan their trips?|Monsoon winds that change with the season|Steam engines|The Suez Canal|Strong tides
+About how many people were forced onto ships to the Americas?|12.5 million|100,000|1 million|200 million
+What did Ethiopia do at Adwa in 1896?|Beat the Italian army|Joined the British Empire|Signed away its land|Fought Egypt
+How many African countries became independent in 1960?|17|2|40|54
+In which year could all South Africans first vote?|1994|1948|1960|2010
+# everyday-law
+How sure must a jury be to find someone guilty of a crime?|Beyond a reasonable doubt|More likely than not|Half sure|A judge decides without proof
+What can happen if you ignore a lawsuit?|You can lose by default|It goes away|The other side is fined|Nothing for ten years
+What does a contract need besides an offer and a yes?|Something given by each side|A lawyer|A stamp|Two witnesses in every case
+Someone demands payment by gift card. What is it?|A scam|A tax bill|A court order|A bank rule
+Who can evict a tenant?|Only a court|The landlord alone|A neighbor|The landlord's bank
+What do most hourly workers get beyond 40 hours in a week?|One and a half times their pay|Half their pay|A day off by law|Nothing
+What should you say to use your right to silence?|That you want to stay silent and want a lawyer|Nothing at all, and nod|That you are innocent|That you will talk later
+What do police mostly need to look in your phone after an arrest?|A warrant|Your age|A receipt|Your parents
+# photography
+Which light is softest on a face?|A cloudy sky or a large window|The noon sun|A bare bulb|A small flash
+What does the rule of thirds suggest?|Put the subject on a line or where two cross|Always center it|Take three photos|Use three colors
+Which f-number lets in the most light?|f/2|f/8|f/11|f/16
+Which shutter speed freezes a splash?|1/1000 second|1/30 second|1 second|10 seconds
+Where should you focus in a portrait?|On the nearest eye|On the ear|On the wall behind|On the hands
+What gives a landscape depth?|Something near, in the middle and far|A higher ISO|A tilted horizon|Only sky
+What should you do first in editing?|Crop and level|Sharpen|Add blur|Delete the original
+Who owns the copyright of a photo in the United States at first?|The one who took it|The one who is in it|The first to share it|The maker of the camera
+# asian-history
+What was special about Mohenjo-daro?|Planned streets and covered drains|A huge palace|The first pyramids|A wall of iron
+What did Ashoka do after the war in Kalinga?|He turned to Buddhism and preached kindness|He gave up his throne to Rome|He banned writing|He invaded China
+What did Qin Shi Huang make the same across China?|Weights, coins and writing|Religions|House colors|Rice prices
+What let ships cross the Indian Ocean both ways?|Monsoon winds that turn with the season|Steam engines|Canals|Whales
+What is Hangul?|The Korean alphabet|A Japanese play|A Chinese coin|An Indian tax
+How did Akbar hold his empire together?|He gave people of other faiths rights and posts|He closed all temples|He moved the capital to China|He stopped all trade
+What began in Japan in 1868?|The Meiji Restoration|The Tokugawa peace|The Korean War|The Mongol landing
+What happened in India in August 1947?|Freedom and partition|The Battle of Plassey|The great uprising|The end of the Mughals
+# critical-thinking
+What is a premise?|A statement given as a reason|The final claim|An insult|A guess about the future
+When is an argument valid?|When true premises would force a true conclusion|When its premises are true|When most people agree|When it is short
+What makes a valid argument sound?|All of its premises are true|It is loud|It has three parts|An expert said it
+From "If P, then Q," what follows?|If not Q, then not P|If Q, then P|If not P, then not Q|P only
+What disproves "All birds can fly"?|One bird that cannot|Proof that no bird flies|A bird that can|Nothing can
+What is a straw man?|A silly version of someone's view|An attack on a person|A choice of only two things|A weak expert
+Two things rise together. What do you know?|They are correlated|The first causes the second|The second causes the first|Nothing else can cause them
+What is the sunk cost trap?|Going on because you already paid|Buying the cheapest|Saving too much|Asking too many people
+# modern-physics
+Who measures the speed of light as the same?|Everyone who moves steadily|Only people at rest|Only the source|Nobody
+What happens to a fast-moving clock, seen from the ground?|It runs slow|It runs fast|It stops at once|Nothing
+What is the energy of a photon?|$hf$|$mc$|$\frac{h}{f}$|$\frac{1}{2}mv^2$
+Brighter light of the same color frees electrons that are|More in number, not faster|Faster, not more|Heavier|Fewer
+What is a particle's de Broglie wavelength?|$\frac{h}{mv}$|$mvh$|$\frac{mv}{h}$|$hf$
+What is lost in alpha decay?|2 protons and 2 neutrons|1 electron only|Only energy|4 protons
+After 2 half-lives, how much is left?|A quarter|A half|An eighth|Nothing
+What is a proton made of?|Two up quarks and one down|Three electrons|One up and two down|Two photons
+# graphic-design
+What should you know before you start a design?|Who will see it, where, and what they should do|Your favorite color|The newest font|How many effects fit
+What does visual hierarchy do?|It shows what to look at first|It names the colors|It fills the page|It makes all things equal
+What does proximity mean?|Things that belong together sit together|Everything is centered|The page is small|All fonts match
+What are serifs?|Small feet on letter strokes|Bold letters|Wide margins|Capital letters
+About how many letters should a line of text have?|45 to 75|10 to 20|120 to 150|Over 200
+What contrast does the web standard ask for in normal text?|At least 4.5 to 1|At least 1 to 1|Exactly 2 to 1|At least 50 to 1
+Why should a logo be drawn in black first?|Color can hide a weak form|Black ink is free|Color is not allowed|It prints faster
+What is a good title for a slide?|A full point, such as "Bees sleep at night"|One word|The date only|Your whole speech
+# italian
+How do you say hi to a teacher in the day?|Buongiorno|Ciao|Arrivederci|Prego
+What does "Ho quindici anni" mean?|I am fifteen|I have fifteen dogs|It is 3:15|I was fifteen
+What is the plural of "libro"?|libri|libros|libre|libra
+Which article goes with "studente"?|lo|il|la|le
+How does "chi" sound?|kee|chee|shee|hee
+How do you politely ask for something?|Vorrei|Voglio|Vado|Vedo
+How do you say "I like cats"?|Mi piacciono i gatti|Mi piace i gatti|Io piaccio gatti|Mi piaci gatti
+How does Anna say "I went"?|Sono andata|Ho andato|Sono andato|Ho andata
+# entrepreneurship
+What is the best place to start?|A problem people have|A logo|A loan|A name
+Which question gets an honest answer?|When did this last happen?|Would you buy this?|Do you like my idea?|Is it good?
+What is an MVP?|The least you can make to learn from customers|The most valued partner|A finished product|A price list
+What is a pivot?|Changing one big thing after what you learned|Closing the business|Hiring a friend|Raising the price each week
+Booth $60, price $15, cost of each $7. How many to break even?|8|4|9|15
+Why can a firm that makes a profit still fail?|It runs out of cash|It sells too much|It has records|It has no logo
+What does an investor get for the money?|A share of the business|Interest each month|Nothing|A free product
+What is a sole proprietor?|One person who is the business in law|A large company|An investor|A type of loan
+# public-health
+What does public health look after?|Whole groups of people|One patient at a time|Only hospitals|Only old people
+How did John Snow find the source of cholera?|He mapped deaths around a water pump|He used a new drug|He saw the germ|He tested the air
+What are social determinants of health?|Living conditions such as air, food and work|Genes only|Types of germs|Hospital rules
+When does an outbreak die out?|When each case leads to fewer than one new one|When it is warm|When all are sick|After two days
+With $R_0$ of 15, what share must be immune?|About 93 percent|About 15 percent|About 50 percent|About 67 percent
+What is incidence?|New cases in a given time|All cases now|Deaths only|The share of the healthy
+Which study is best for testing a drug?|A randomized trial|A cross-sectional study|One patient's story|A poll
+What does One Health join?|People, animals and nature|Rich and poor|Doctors and nurses only|Two hospitals
+# architecture
+What three things did Vitruvius ask of a building?|Strength, use and beauty|Height, width and depth|Stone, wood and glass|Speed, price and size
+What does a floor plan show?|The building cut and seen from above|The front|The roof only|The inside of a wall
+What happens to the stones in an arch?|They are squeezed together|They are pulled apart|They bend|They float
+Why are steel bars put in concrete?|Concrete is weak when pulled|To make it lighter|To make it cheaper|For color
+What let walls be made of glass?|A frame that holds the weight|Thicker stone|Arches|Smaller rooms
+What is Gothic known for?|Pointed arches and tall colored glass|Flat roofs|Steel frames|Onion shapes
+How steep may a ramp for a wheelchair be at most?|1 inch up in 12|1 inch up in 2|1 inch up in 5|1 inch up in 50
+What is a program in architecture?|A list of what the building must do|Software|A type of roof|A ticket
+
+# linguistics
+What does a descriptive rule tell you?|What speakers really do|What speakers should do|How words are spelled|Which language is best
+What does a minimal pair prove?|That two sounds are separate phonemes|That two words are related|That a word is borrowed|That spelling is wrong
+Which sound is voiced?|z|s|p|t
+How many morphemes are in "unhelpful"?|3|1|2|4
+Which order does Japanese use?|Subject, object, verb|Subject, verb, object|Verb, subject, object|Verb, object, subject
+What does pragmatics study?|What people mean in a setting|How the tongue moves|How words are built|Where languages began
+What is a creole?|A full language that grew from a pidgin|A dialect of Latin|A code for trade only|A sign language
+What shows that languages are related?|Regular sound matches in basic words|A few words that look alike|The same alphabet|A shared border
+
+# anthropology
+Which is one of the four fields?|Archaeology|Astronomy|Economics|Geology
+What is ethnocentrism?|Judging others by one's own ways|Living with a group|Studying one's own town|Giving gifts
+What is participant observation?|Living with people and joining in|A survey by mail|Watching through a camera|Asking one expert
+What came first in human evolution?|Walking on two legs|Big brains|Farming|Writing
+What is context in archaeology?|Where a find lay and what was near it|What it would sell for|Who found it|Its color
+One fourth of the carbon-14 is left. How old is the bone?|About 11,460 years|About 5,730 years|About 2,865 years|About 22,920 years
+What is reciprocity?|Giving and giving back|Paying taxes|Buying at a set price|Hiding wealth
+What are the three steps in a rite of passage?|Leaving, a time in between, returning|Birth, work, death|Asking, paying, leaving|Song, dance, meal
+
+# middle-eastern-history
+What event starts the Islamic calendar?|The move from Mecca to Medina in 622|The birth of Muhammad|The taking of Jerusalem|The founding of Baghdad
+What split Sunnis and Shia at first?|Who should lead after Muhammad|Which language to pray in|Where to build a capital|Whether to trade with Rome
+Which word comes from the name of al-Khwarizmi?|Algorithm|Alcohol|Almanac|Atlas
+Who took Constantinople in 1453?|Mehmed II|Suleiman|Salah al-Din|Hulagu
+What did the Sykes-Picot agreement do?|Split Ottoman lands between Britain and France|Ended the First World War|Founded Israel|Opened the Suez Canal
+Who founded the Turkish republic?|Mustafa Kemal Atatürk|Reza Shah|Ibn Saud|Muhammad Ali
+What was the Tanzimat?|Ottoman reforms from 1839|A treaty with Persia|A tax on salt|A holy war
+Where did the Arab Spring begin?|Tunisia|Egypt|Syria|Iran
+
+# electronics
+What is Ohm's law?|$V = IR$|$P = IV$|$E = mc^2$|$F = ma$
+Two 100 Ω resistors are in parallel. What is the total?|50 Ω|200 Ω|100 Ω|25 Ω
+Why does an LED need a resistor?|To limit the current|To make it blink|To store charge|To change its color
+What does a transistor do?|Lets a small signal control a big one|Stores charge|Makes light|Measures time
+Which gate gives 1 only if both inputs are 1?|AND|OR|XOR|NOT
+What does a flip-flop do?|Remembers one bit|Adds two bits|Makes sound|Turns AC into DC
+How many steps does a 10-bit converter have?|1024|10|100|20
+What is ground in a circuit?|The zero from which you measure|The highest voltage|A switch|A wire in the soil only
+
+# databases
+Which word keeps only some rows?|WHERE|SELECT|FROM|ORDER BY
+How do you test for an unknown value?|year IS NULL|year = NULL|year = 0|year = ''
+What does GROUP BY give?|One row for each group|All rows, sorted|Only the first row|A new table on disk
+Which one filters groups?|HAVING|WHERE|LIMIT|JOIN
+What is a foreign key?|A column that points to a row in another table|A password|A key in another language|The first column of any table
+What does a LEFT JOIN keep?|Every row of the first table|Only rows that match|Every row of the second table|No rows with NULL
+What happens if you run DELETE without WHERE?|All rows go|Nothing|One row goes|The database asks first
+How do you prevent SQL injection?|Use placeholders|Use capitals|Hide the page|Add an index

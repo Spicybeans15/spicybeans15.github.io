@@ -1,0 +1,6135 @@
+{
+ "algebra": {
+  "Expressions and equations": [
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra",
+    "title": "Use the Language of Algebra",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-3-solve-equations-with-variables-and-constants-on-both-sides",
+    "title": "Solve Equations with Variables and Constants on Both Sides",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities",
+    "title": "Solve Linear Inequalities",
+    "by": "OpenStax Elementary Algebra"
+   }
+  ],
+  "Lines and systems": [
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line",
+    "title": "Understand Slope of a Line",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-5-use-the-slope-intercept-form-of-an-equation-of-a-line",
+    "title": "Use the Slope-Intercept Form of an Equation of a Line",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination",
+    "title": "Solve Systems of Equations by Elimination",
+    "by": "OpenStax Elementary Algebra"
+   }
+  ],
+  "Exponents and polynomials": [
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents",
+    "title": "Use Multiplication Properties of Exponents",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-3-multiply-polynomials",
+    "title": "Multiply Polynomials",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-5-general-strategy-for-factoring-polynomials",
+    "title": "General Strategy for Factoring Polynomials",
+    "by": "OpenStax Elementary Algebra"
+   }
+  ],
+  "Quadratics and growth": [
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-6-quadratic-equations",
+    "title": "Quadratic Equations",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-3-solve-quadratic-equations-using-the-quadratic-formula",
+    "title": "Solve Quadratic Equations Using the Quadratic Formula",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/10-2-evaluate-and-graph-exponential-functions",
+    "title": "Evaluate and Graph Exponential Functions",
+    "by": "OpenStax Intermediate Algebra"
+   }
+  ]
+ },
+ "algebra-honors": {
+  "Exponents and polynomials": [
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/5-4-dividing-polynomials",
+    "title": "Dividing Polynomials",
+    "by": "OpenStax Intermediate Algebra"
+   }
+  ],
+  "Quadratics and growth": [
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/8-8-use-the-complex-number-system",
+    "title": "Use the Complex Number System",
+    "by": "OpenStax Intermediate Algebra"
+   }
+  ]
+ },
+ "geometry": {
+  "Foundations": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-1-points-lines-and-planes",
+    "title": "Points, Lines, and Planes",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-2-angles",
+    "title": "Angles",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments",
+    "title": "Logical Arguments",
+    "by": "OpenStax Contemporary Math"
+   }
+  ],
+  "Triangles": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+    "title": "Triangles",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions",
+    "title": "Ratios and Proportions",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-8-right-triangle-trigonometry",
+    "title": "Right Triangle Trigonometry",
+    "by": "OpenStax Contemporary Math"
+   }
+  ],
+  "Circles and polygons": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+    "title": "Polygons, Perimeter, and Circumference",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area",
+    "title": "Area",
+    "by": "OpenStax Contemporary Math"
+   }
+  ],
+  "Coordinates and solids": [
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/11-1-distance-and-midpoint-formulas-circles",
+    "title": "Distance and Midpoint Formulas; Circles",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area",
+    "title": "Volume and Surface Area",
+    "by": "OpenStax Contemporary Math"
+   }
+  ]
+ },
+ "algebra-2": {
+  "Functions and quadratics": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/1-5-transformation-of-functions",
+    "title": "Transformation of Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/9-2-solve-quadratic-equations-by-completing-the-square",
+    "title": "Solve Quadratic Equations by Completing the Square",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/3-1-complex-numbers",
+    "title": "Complex Numbers",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Polynomials and rational functions": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions",
+    "title": "Graphs of Polynomial Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-2-add-and-subtract-rational-expressions",
+    "title": "Add and Subtract Rational Expressions",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/8-6-solve-radical-equations",
+    "title": "Solve Radical Equations",
+    "by": "OpenStax Intermediate Algebra"
+   }
+  ],
+  "Exponentials and logarithms": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/4-1-exponential-functions",
+    "title": "Exponential Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions",
+    "title": "Logarithmic Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations",
+    "title": "Exponential and Logarithmic Equations",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Sequences and probability": [
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/12-2-arithmetic-sequences",
+    "title": "Arithmetic Sequences",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/12-3-geometric-sequences-and-series",
+    "title": "Geometric Sequences and Series",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles",
+    "title": "Counting Principles",
+    "by": "OpenStax Precalculus"
+   }
+  ]
+ },
+ "algebra-2-honors": {
+  "Polynomials and rational functions": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions",
+    "title": "Zeros of Polynomial Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/3-7-rational-functions",
+    "title": "Rational Functions",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Sequences and probability": [
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/12-4-binomial-theorem",
+    "title": "Binomial Theorem",
+    "by": "OpenStax Intermediate Algebra"
+   }
+  ]
+ },
+ "precalculus": {
+  "Trigonometric functions": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions",
+    "title": "Unit Circle: Sine and Cosine Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/6-1-graphs-of-the-sine-and-cosine-functions",
+    "title": "Graphs of the Sine and Cosine Functions",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/6-3-inverse-trigonometric-functions",
+    "title": "Inverse Trigonometric Functions",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Trigonometric identities and triangles": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/7-1-simplifying-and-verifying-trigonometric-identities",
+    "title": "Simplifying and Verifying Trigonometric Identities",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+    "title": "Sum and Difference Identities",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+    "title": "Non-right Triangles: Law of Sines",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Vectors and polar coordinates": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-8-vectors",
+    "title": "Vectors",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-3-polar-coordinates",
+    "title": "Polar Coordinates",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-4-polar-coordinates-graphs",
+    "title": "Polar Coordinates: Graphs",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Toward calculus": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/12-1-finding-limits-numerical-and-graphical-approaches",
+    "title": "Finding Limits: Numerical and Graphical Approaches",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/12-3-continuity",
+    "title": "Continuity",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/1-3-rates-of-change-and-behavior-of-graphs",
+    "title": "Rates of Change and Behavior of Graphs",
+    "by": "OpenStax Precalculus"
+   }
+  ]
+ },
+ "precalculus-honors": {
+  "Trigonometric identities and triangles": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/7-5-solving-trigonometric-equations",
+    "title": "Solving Trigonometric Equations",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-2-non-right-triangles-law-of-cosines",
+    "title": "Non-right Triangles: Law of Cosines",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Vectors and polar coordinates": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-5-polar-form-of-complex-numbers",
+    "title": "Polar Form of Complex Numbers",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-6-parametric-equations",
+    "title": "Parametric Equations",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Toward calculus": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/12-4-derivatives",
+    "title": "Derivatives",
+    "by": "OpenStax Precalculus"
+   }
+  ]
+ },
+ "calculus": {
+  "Limits and derivatives": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/2-2-the-limit-of-a-function",
+    "title": "The Limit of a Function",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+    "title": "Defining the Derivative",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules",
+    "title": "Differentiation Rules",
+    "by": "OpenStax Calculus 1"
+   }
+  ],
+  "Using derivatives": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/4-1-related-rates",
+    "title": "Related Rates",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+    "title": "Derivatives and the Shape of a Graph",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems",
+    "title": "Applied Optimization Problems",
+    "by": "OpenStax Calculus 1"
+   }
+  ],
+  "Integrals": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral",
+    "title": "The Definite Integral",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+    "title": "The Fundamental Theorem of Calculus",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/5-5-substitution",
+    "title": "Substitution",
+    "by": "OpenStax Calculus 1"
+   }
+  ],
+  "Using integrals": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/6-1-areas-between-curves",
+    "title": "Areas between Curves",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/6-2-determining-volumes-by-slicing",
+    "title": "Determining Volumes by Slicing",
+    "by": "OpenStax Calculus 1"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-3-separable-equations",
+    "title": "Separable Equations",
+    "by": "OpenStax Calculus 2"
+   }
+  ]
+ },
+ "calculus-honors": {
+  "Limits and derivatives": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/4-8-lhopitals-rule",
+    "title": "L’Hôpital’s Rule",
+    "by": "OpenStax Calculus 1"
+   }
+  ],
+  "Integrals": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts",
+    "title": "Integration by Parts",
+    "by": "OpenStax Calculus 2"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals",
+    "title": "Improper Integrals",
+    "by": "OpenStax Calculus 2"
+   }
+  ],
+  "Using integrals": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation",
+    "title": "The Logistic Equation",
+    "by": "OpenStax Calculus 2"
+   }
+  ]
+ },
+ "statistics": {
+  "Describing data": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/2-5-measures-of-the-center-of-the-data",
+    "title": "Measures of the Center of the Data",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/2-7-measures-of-the-spread-of-the-data",
+    "title": "Measures of the Spread of the Data",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+    "title": "Histograms, Frequency Polygons, and Time Series Graphs",
+    "by": "OpenStax Statistics"
+   }
+  ],
+  "Relationships": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/12-2-the-regression-equation",
+    "title": "The Regression Equation",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/12-5-outliers",
+    "title": "Outliers",
+    "by": "OpenStax Statistics"
+   }
+  ],
+  "Probability": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/3-3-two-basic-rules-of-probability",
+    "title": "Two Basic Rules of Probability",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/3-2-independent-and-mutually-exclusive-events",
+    "title": "Independent and Mutually Exclusive Events",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/6-1-the-standard-normal-distribution",
+    "title": "The Standard Normal Distribution",
+    "by": "OpenStax Statistics"
+   }
+  ],
+  "Drawing conclusions": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+    "title": "Data, Sampling, and Variation in Data and Sampling",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/8-3-a-population-proportion",
+    "title": "A Population Proportion",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/9-1-null-and-alternative-hypotheses",
+    "title": "Null and Alternative Hypotheses",
+    "by": "OpenStax Statistics"
+   }
+  ]
+ },
+ "statistics-honors": {
+  "Probability": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/4-3-binomial-distribution-optional",
+    "title": "Binomial Distribution (Optional)",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/7-1-the-central-limit-theorem-for-sample-means-averages",
+    "title": "The Central Limit Theorem for Sample Means (Averages)",
+    "by": "OpenStax Statistics"
+   }
+  ],
+  "Drawing conclusions": [
+   {
+    "url": "https://openstax.org/books/statistics/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors",
+    "title": "Outcomes and the Type I and Type II Errors",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/11-2-goodness-of-fit-test",
+    "title": "Goodness-of-Fit Test",
+    "by": "OpenStax Statistics"
+   }
+  ]
+ },
+ "biology": {
+  "Cells": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+    "title": "Eukaryotic Cells",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+    "title": "Passive Transport",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+    "title": "Prokaryotic Cells",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Energy for life": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+    "title": "Enzymes",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+    "title": "Overview of Photosynthesis",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+    "title": "Oxidation of Pyruvate and the Citric Acid Cycle",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Genetics": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+    "title": "The Genetic Code",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+    "title": "The Cell Cycle",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+    "title": "Laws of Inheritance",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Evolution and ecology": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+    "title": "Understanding Evolution",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+    "title": "Population Genetics",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+    "title": "Energy Flow through Ecosystems",
+    "by": "OpenStax Biology"
+   }
+  ]
+ },
+ "biology-honors": {
+  "Energy for life": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+    "title": "Oxidative Phosphorylation",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Genetics": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression",
+    "title": "Regulation of Gene Expression",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+    "title": "Biotechnology",
+    "by": "OpenStax Biology"
+   }
+  ]
+ },
+ "chemistry": {
+  "Atoms and the periodic table": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+    "title": "Atomic Structure and Symbolism",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+    "title": "Electronic Structure of Atoms (Electron Configurations)",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+    "title": "The Periodic Table",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "Bonding": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+    "title": "Ionic Bonding",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+    "title": "Covalent Bonding",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+    "title": "Intermolecular Forces",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "Reactions and the mole": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+    "title": "Writing and Balancing Chemical Equations",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept",
+    "title": "Formula Mass and the Mole Concept",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+    "title": "Reaction Stoichiometry",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "Rates, acids and energy": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+    "title": "Energy Basics",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+    "title": "Factors Affecting Reaction Rates",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+    "title": "pH and pOH",
+    "by": "OpenStax Chemistry"
+   }
+  ]
+ },
+ "chemistry-honors": {
+  "Bonding": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+    "title": "Molecular Structure and Polarity",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "Reactions and the mole": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+    "title": "Reaction Yields",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+    "title": "Molarity",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "Rates, acids and energy": [
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+    "title": "Shifting Equilibria: Le Châtelier’s Principle",
+    "by": "OpenStax Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "title": "Relative Strengths of Acids and Bases",
+    "by": "OpenStax Chemistry"
+   }
+  ]
+ },
+ "physics": {
+  "Motion": [
+   {
+    "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+    "title": "Speed and Velocity",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs",
+    "title": "Velocity vs. Time Graphs",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/5-3-projectile-motion",
+    "title": "Projectile Motion",
+    "by": "OpenStax Physics"
+   }
+  ],
+  "Forces": [
+   {
+    "url": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+    "title": "Newton's First Law of Motion: Inertia",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+    "title": "Newton's Second Law of Motion",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+    "title": "Newton's Third Law of Motion",
+    "by": "OpenStax Physics"
+   }
+  ],
+  "Energy and momentum": [
+   {
+    "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+    "title": "Work, Power, and the Work–Energy Theorem",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+    "title": "Mechanical Energy and Conservation of Energy",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum",
+    "title": "Conservation of Momentum",
+    "by": "OpenStax Physics"
+   }
+  ],
+  "Waves and electricity": [
+   {
+    "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+    "title": "Wave Properties: Speed, Amplitude, Frequency, and Period",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+    "title": "Ohm's law",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/19-3-parallel-circuits",
+    "title": "Parallel Circuits",
+    "by": "OpenStax Physics"
+   }
+  ]
+ },
+ "physics-honors": {
+  "Forces": [
+   {
+    "url": "https://openstax.org/books/physics/pages/5-4-inclined-planes",
+    "title": "Inclined Planes",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/6-3-rotational-motion",
+    "title": "Rotational Motion",
+    "by": "OpenStax Physics"
+   }
+  ],
+  "Waves and electricity": [
+   {
+    "url": "https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force",
+    "title": "Magnetic Fields, Field Lines, and Force",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/16-2-refraction",
+    "title": "Refraction",
+    "by": "OpenStax Physics"
+   }
+  ]
+ },
+ "earth-science": {
+  "Rocks and minerals": [
+   {
+    "url": "https://www.nps.gov/subjects/geology/rocks-and-minerals.htm",
+    "title": "Rocks and Minerals",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rock_cycle",
+    "title": "Rock cycle",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Radiometric_dating",
+    "title": "Radiometric dating",
+    "by": "Wikipedia"
+   }
+  ],
+  "The moving Earth": [
+   {
+    "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+    "title": "This Dynamic Earth",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+    "title": "Earth’s Crust",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "title": "Plate Tectonics & Our National Parks",
+    "by": "National Park Service"
+   }
+  ],
+  "Water and land": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Water_cycle",
+    "title": "Water cycle",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Groundwater",
+    "title": "Groundwater",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html",
+    "title": "What are Tides",
+    "by": "NOAA"
+   }
+  ],
+  "Weather and climate": [
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere",
+    "title": "Earth’s Atmosphere",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Weather_front",
+    "title": "Weather front",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://science.nasa.gov/climate-change/",
+    "title": "Climate Change",
+    "by": "NASA"
+   }
+  ]
+ },
+ "environmental-science": {
+  "How ecosystems work": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems",
+    "title": "Ecology of Ecosystems",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+    "title": "Energy Flow through Ecosystems",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+    "title": "Biogeochemical Cycles",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Populations and biodiversity": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+    "title": "Environmental Limits to Population Growth",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/47-2-the-importance-of-biodiversity-to-human-life",
+    "title": "The Importance of Biodiversity to Human Life",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/47-4-preserving-biodiversity",
+    "title": "Preserving Biodiversity",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Using Earth's resources": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/31-2-the-soil",
+    "title": "The Soil",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://www.eia.gov/energyexplained/",
+    "title": "Energy Explained",
+    "by": "US Energy Information Administration"
+   },
+   {
+    "url": "https://www.epa.gov/recycle",
+    "title": "Reduce, Reuse, Recycle",
+    "by": "EPA"
+   }
+  ],
+  "Pollution and climate": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/44-5-climate-and-the-effects-of-global-climate-change",
+    "title": "Climate and the Effects of Global Climate Change",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://www.epa.gov/ground-level-ozone-pollution",
+    "title": "Ground-level Ozone Pollution",
+    "by": "EPA"
+   },
+   {
+    "url": "https://science.nasa.gov/climate-change/",
+    "title": "Climate Change",
+    "by": "NASA"
+   }
+  ]
+ },
+ "astronomy": {
+  "The sky from Earth": [
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+    "title": "The Seasons",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+    "title": "Phases and Motions of the Moon",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+    "title": "Eclipses of the Sun and Moon",
+    "by": "OpenStax Astronomy"
+   }
+  ],
+  "The solar system": [
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "title": "The Laws of Planetary Motion",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+    "title": "Overview of Our Planetary System",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system",
+    "title": "Formation of the Solar System",
+    "by": "OpenStax Astronomy"
+   }
+  ],
+  "Light and stars": [
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "title": "Spectroscopy in Astronomy",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+    "title": "Colors of Stars",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants",
+    "title": "Evolution from the Main Sequence to Red Giants",
+    "by": "OpenStax Astronomy"
+   }
+  ],
+  "Galaxies and the universe": [
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+    "title": "Types of Galaxies",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+    "title": "The Beginning of the Universe",
+    "by": "OpenStax Astronomy"
+   },
+   {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+    "title": "The Challenge of Dark Matter",
+    "by": "OpenStax Astronomy"
+   }
+  ]
+ },
+ "anatomy": {
+  "How the body is organized": [
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+    "title": "Homeostasis",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+    "title": "Layers of the Skin",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "title": "Anatomical Terminology",
+    "by": "OpenStax Anatomy and Physiology"
+   }
+  ],
+  "Support, movement and control": [
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+    "title": "Bone Structure",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+    "title": "Skeletal Muscle",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+    "title": "Basic Structure and Function of the Nervous System",
+    "by": "OpenStax Anatomy and Physiology"
+   }
+  ],
+  "Transport and defense": [
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "title": "Heart Anatomy",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+    "title": "The Process of Breathing",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "title": "Anatomy of the Lymphatic and Immune Systems",
+    "by": "OpenStax Anatomy and Physiology"
+   }
+  ],
+  "Fuel, balance and new life": [
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "title": "Overview of the Digestive System",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine",
+    "title": "Physical Characteristics of Urine",
+    "by": "OpenStax Anatomy and Physiology"
+   },
+   {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+    "title": "Fertilization",
+    "by": "OpenStax Anatomy and Physiology"
+   }
+  ]
+ },
+ "psychology": {
+  "Studying the mind": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "title": "Approaches to Research",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system",
+    "title": "Cells of the Nervous System",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord",
+    "title": "The Brain and Spinal Cord",
+    "by": "OpenStax Psychology"
+   }
+  ],
+  "Learning and memory": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+    "title": "Classical Conditioning",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+    "title": "Operant Conditioning",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "title": "How Memory Functions",
+    "by": "OpenStax Psychology"
+   }
+  ],
+  "Development and personality": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development",
+    "title": "Stages of Development",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/11-1-what-is-personality",
+    "title": "What Is Personality?",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+    "title": "Motivation",
+    "by": "OpenStax Psychology"
+   }
+  ],
+  "People together": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "title": "Conformity, Compliance, and Obedience",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+    "title": "Attitudes and Persuasion",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders",
+    "title": "What Are Psychological Disorders?",
+    "by": "OpenStax Psychology"
+   }
+  ]
+ },
+ "psychology-honors": {
+  "Studying the mind": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "title": "Analyzing Findings",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep",
+    "title": "Stages of Sleep",
+    "by": "OpenStax Psychology"
+   }
+  ],
+  "Learning and memory": [
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+    "title": "Gestalt Principles of Perception",
+    "by": "OpenStax Psychology"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving",
+    "title": "Problem Solving",
+    "by": "OpenStax Psychology"
+   }
+  ]
+ },
+ "sociology": {
+  "Seeing society": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+    "title": "What Is Sociology?",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology",
+    "title": "Theoretical Perspectives in Sociology",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+    "title": "Research Methods",
+    "by": "OpenStax Sociology"
+   }
+  ],
+  "Culture and becoming a person": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+    "title": "Elements of Culture",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-3-agents-of-socialization",
+    "title": "Agents of Socialization",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality",
+    "title": "Social Constructions of Reality",
+    "by": "OpenStax Sociology"
+   }
+  ],
+  "Groups and rules": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-1-types-of-groups",
+    "title": "Types of Groups",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
+    "title": "Formal Organizations",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/7-2-theoretical-perspectives-on-deviance-and-crime",
+    "title": "Theoretical Perspectives on Deviance and Crime",
+    "by": "OpenStax Sociology"
+   }
+  ],
+  "Inequality and change": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/9-2-social-stratification-and-mobility-in-the-united-states",
+    "title": "Social Stratification and Mobility in the United States",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/11-3-prejudice-discrimination-and-racism",
+    "title": "Prejudice, Discrimination, and Racism",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements",
+    "title": "Social Movements",
+    "by": "OpenStax Sociology"
+   }
+  ]
+ },
+ "economics": {
+  "Thinking like an economist": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+    "title": "What Is Economics, and Why Is It Important?",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "title": "How Individuals Make Choices Based on Their Budget Constraint",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+    "title": "Absolute and Comparative Advantage",
+    "by": "OpenStax Economics"
+   }
+  ],
+  "Markets": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "title": "Demand, Supply, and Equilibrium in Markets for Goods and Services",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+    "title": "Price Elasticity of Demand and Price Elasticity of Supply",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution",
+    "title": "The Economics of Pollution",
+    "by": "OpenStax Economics"
+   }
+  ],
+  "Money and the economy": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+    "title": "Measuring the Size of the Economy: Gross Domestic Product",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation",
+    "title": "Tracking Inflation",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/28-3-how-a-central-bank-executes-monetary-policy",
+    "title": "How a Central Bank Executes Monetary Policy",
+    "by": "OpenStax Economics"
+   }
+  ],
+  "Personal finance": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/17-3-how-to-accumulate-personal-wealth",
+    "title": "How to Accumulate Personal Wealth",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-5-making-a-personal-budget",
+    "title": "Making a Personal Budget",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+    "title": "Compound Interest",
+    "by": "OpenStax Contemporary Math"
+   }
+  ]
+ },
+ "economics-honors": {
+  "Thinking like an economist": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-2-the-production-possibilities-frontier-and-social-choices",
+    "title": "The Production Possibilities Frontier and Social Choices",
+    "by": "OpenStax Economics"
+   }
+  ],
+  "Markets": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency",
+    "title": "Demand, Supply, and Efficiency",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+    "title": "How a Profit-Maximizing Monopoly Chooses Output and Price",
+    "by": "OpenStax Economics"
+   }
+  ],
+  "Money and the economy": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/24-2-building-a-model-of-aggregate-demand-and-aggregate-supply",
+    "title": "Building a Model of Aggregate Demand and Aggregate Supply",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/27-4-how-banks-create-money",
+    "title": "How Banks Create Money",
+    "by": "OpenStax Economics"
+   }
+  ]
+ },
+ "government": {
+  "Foundations": [
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/1-1-what-is-government",
+    "title": "What is Government?",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/2-3-the-development-of-the-constitution",
+    "title": "The Development of the Constitution",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/3-1-the-division-of-powers",
+    "title": "The Division of Powers",
+    "by": "OpenStax American Government"
+   }
+  ],
+  "The three branches": [
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/11-1-the-institutional-design-of-congress",
+    "title": "The Institutional Design of Congress",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/12-1-the-design-and-evolution-of-the-presidency",
+    "title": "The Design and Evolution of the Presidency",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/13-4-the-supreme-court",
+    "title": "The Supreme Court",
+    "by": "OpenStax American Government"
+   }
+  ],
+  "Rights and liberties": [
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/4-2-securing-basic-freedoms",
+    "title": "Securing Basic Freedoms",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/4-3-the-rights-of-suspects",
+    "title": "The Rights of Suspects",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/5-1-what-are-civil-rights-and-how-do-we-identify-them",
+    "title": "What Are Civil Rights and How Do We Identify Them?",
+    "by": "OpenStax American Government"
+   }
+  ],
+  "Taking part": [
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/7-3-elections",
+    "title": "Elections",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/9-1-what-are-parties-and-how-did-they-form",
+    "title": "What Are Parties and How Did They Form?",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/14-5-county-and-city-government",
+    "title": "County and City Government",
+    "by": "OpenStax American Government"
+   }
+  ]
+ },
+ "us-history": {
+  "Founding a nation": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/1-1-the-americas",
+    "title": "The Americas",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/6-2-the-early-years-of-the-revolution",
+    "title": "The Early Years of the Revolution",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution",
+    "title": "The Constitutional Convention and Federal Constitution",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Expansion and Civil War": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/11-5-free-or-slave-soil-the-dilemma-of-the-west",
+    "title": "Free or Slave Soil? The Dilemma of the West",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/14-3-the-dred-scott-decision-and-sectional-strife",
+    "title": "The Dred Scott Decision and Sectional Strife",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/16-3-radical-reconstruction-1867-1872",
+    "title": "Radical Reconstruction, 1867–1872",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Industry and world wars": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/18-2-from-invention-to-industrial-growth",
+    "title": "From Invention to Industrial Growth",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/26-2-the-first-new-deal",
+    "title": "The First New Deal",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/27-3-victory-in-the-european-theater",
+    "title": "Victory in the European Theater",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Modern America": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/28-2-the-cold-war",
+    "title": "The Cold War",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/29-3-the-civil-rights-movement-marches-on",
+    "title": "The Civil Rights Movement Marches On",
+    "by": "OpenStax U.S. History"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/31-1-the-reagan-revolution",
+    "title": "The Reagan Revolution",
+    "by": "OpenStax U.S. History"
+   }
+  ]
+ },
+ "us-history-honors": {
+  "Founding a nation": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/8-1-competing-visions-federalists-and-democratic-republicans",
+    "title": "Competing Visions: Federalists and Democratic-Republicans",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Expansion and Civil War": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction",
+    "title": "The Collapse of Reconstruction",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Industry and world wars": [
+   {
+    "url": "https://openstax.org/books/us-history/pages/23-1-american-isolationism-and-the-european-origins-of-war",
+    "title": "American Isolationism and the European Origins of War",
+    "by": "OpenStax U.S. History"
+   }
+  ]
+ },
+ "world-history": {
+  "Early civilizations": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-1-early-civilizations",
+    "title": "Early Civilizations",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-5-the-age-of-augustus",
+    "title": "The Age of Augustus",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam",
+    "title": "The Rise and Message of Islam",
+    "by": "OpenStax World History 1"
+   }
+  ],
+  "A connected world": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire",
+    "title": "Chinggis Khan and the Early Mongol Empire",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic",
+    "title": "Crossing the Atlantic",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade",
+    "title": "The Atlantic Slave Trade",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "Revolutions": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-1-the-enlightenment",
+    "title": "The Enlightenment",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
+    "title": "Revolutions: America, France, and Haiti",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/6-3-capitalism-and-the-first-industrial-revolution",
+    "title": "Capitalism and the First Industrial Revolution",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "The modern age": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/9-2-motives-and-means-of-imperialism",
+    "title": "Motives and Means of Imperialism",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/11-1-alliances-expansion-and-conflict",
+    "title": "Alliances, Expansion, and Conflict",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/14-4-global-tensions-and-decolonization",
+    "title": "Global Tensions and Decolonization",
+    "by": "OpenStax World History 2"
+   }
+  ]
+ },
+ "world-history-honors": {
+  "Revolutions": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/8-1-revolution-for-whom",
+    "title": "Revolution for Whom?",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "The modern age": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/11-3-total-war",
+    "title": "Total War",
+    "by": "OpenStax World History 2"
+   }
+  ]
+ },
+ "european-history": {
+  "Renaissance and Reformation": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation",
+    "title": "The Protestant Reformation",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic",
+    "title": "Crossing the Atlantic",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_Renaissance",
+    "title": "Italian Renaissance",
+    "by": "Wikipedia"
+   }
+  ],
+  "Kings, science and Enlightenment": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-1-the-enlightenment",
+    "title": "The Enlightenment",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-2-the-exchange-of-ideas-in-the-public-sphere",
+    "title": "The Exchange of Ideas in the Public Sphere",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/5-3-the-mercantilist-economy",
+    "title": "The Mercantilist Economy",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "Revolution and industry": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
+    "title": "Revolutions: America, France, and Haiti",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-4-nationalism-liberalism-conservatism-and-the-political-order",
+    "title": "Nationalism, Liberalism, Conservatism, and the Political Order",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/10-1-inventions-innovations-and-mechanization",
+    "title": "Inventions, Innovations, and Mechanization",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "War and recovery": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/11-1-alliances-expansion-and-conflict",
+    "title": "Alliances, Expansion, and Conflict",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/13-2-theaters-of-war",
+    "title": "Theaters of War",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/14-1-the-cold-war-begins",
+    "title": "The Cold War Begins",
+    "by": "OpenStax World History 2"
+   }
+  ]
+ },
+ "human-geography": {
+  "Thinking like a geographer": [
+   {
+    "url": "https://education.nationalgeographic.org/resource/map/",
+    "title": "Map",
+    "by": "National Geographic"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Geographic_information_system",
+    "title": "Geographic information system",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Map_projection",
+    "title": "Map projection",
+    "by": "Wikipedia"
+   }
+  ],
+  "Population and migration": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/20-1-demography-and-population",
+    "title": "Demography and Population",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://ourworldindata.org/population-growth",
+    "title": "Population Growth",
+    "by": "Our World in Data"
+   },
+   {
+    "url": "https://ourworldindata.org/migration",
+    "title": "Migration",
+    "by": "Our World in Data"
+   }
+  ],
+  "Culture": [
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/3-3-the-elements-of-culture",
+    "title": "The Elements of Culture",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-1-what-is-religion",
+    "title": "What Is Religion?",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/6-3-language-community-and-culture",
+    "title": "Language, Community, and Culture",
+    "by": "OpenStax Anthropology"
+   }
+  ],
+  "Political geography": [
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/8-4-modern-nation-states",
+    "title": "Modern Nation-States",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/american-government-4e/pages/3-1-the-division-of-powers",
+    "title": "The Division of Powers",
+    "by": "OpenStax American Government"
+   },
+   {
+    "url": "https://www.un.org/en/about-us",
+    "title": "About Us",
+    "by": "United Nations"
+   }
+  ],
+  "Farming and rural land": [
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/7-2-modes-of-subsistence",
+    "title": "Modes of Subsistence",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/7-5-plant-cultivation-horticulture-and-agriculture",
+    "title": "Plant Cultivation: Horticulture and Agriculture",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://ourworldindata.org/land-use",
+    "title": "Land Use",
+    "by": "Our World in Data"
+   }
+  ],
+  "Cities": [
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/20-2-urbanization",
+    "title": "Urbanization",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://ourworldindata.org/urbanization",
+    "title": "Urbanization",
+    "by": "Our World in Data"
+   }
+  ],
+  "Industry and development": [
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/32-1-the-diversity-of-countries-and-economies-across-the-world",
+    "title": "The Diversity of Countries and Economies across the World",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/principles-economics-3e/pages/32-2-improving-countries-standards-of-living",
+    "title": "Improving Countries’ Standards of Living",
+    "by": "OpenStax Economics"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/18-2-globalization-and-the-economy",
+    "title": "Globalization and the Economy",
+    "by": "OpenStax Sociology"
+   }
+  ]
+ },
+ "computer-science": {
+  "How computers work": [
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization",
+    "title": "Computer Systems Organization",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+    "title": "Machine-Level Information Representation",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/6-1-what-is-an-operating-system",
+    "title": "What Is an Operating System?",
+    "by": "OpenStax Computer Science"
+   }
+  ],
+  "Algorithms": [
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/3-1-introduction-to-data-structures-and-algorithms",
+    "title": "Introduction to Data Structures and Algorithms",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/3-2-algorithm-design-and-discovery",
+    "title": "Algorithm Design and Discovery",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem",
+    "title": "Sample Algorithms by Problem",
+    "by": "OpenStax Computer Science"
+   }
+  ],
+  "Networks and security": [
+   {
+    "url": "https://openstax.org/books/workplace-software-skills/pages/1-3-the-internet-cloud-computing-and-the-internet-of-things",
+    "title": "The Internet, Cloud Computing, and the Internet of Things",
+    "by": "OpenStax Workplace Software"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/14-2-cybersecurity-deep-dive",
+    "title": "Cybersecurity Deep Dive",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+    "title": "How does the Internet work? - Learn web development",
+    "by": "MDN"
+   }
+  ],
+  "Computing and society": [
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/1-3-computer-science-and-the-future-of-society",
+    "title": "Computer Science and the Future of Society",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/workplace-software-skills/pages/1-4-safety-security-privacy-and-the-ethical-use-of-technology",
+    "title": "Safety, Security, Privacy, and the Ethical Use of Technology",
+    "by": "OpenStax Workplace Software"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/6-1-what-is-machine-learning",
+    "title": "What Is Machine Learning?",
+    "by": "OpenStax Data Science"
+   }
+  ]
+ },
+ "artificial-intelligence": {
+  "What AI is": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/6-1-what-is-machine-learning",
+    "title": "What Is Machine Learning?",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+    "title": "Computational Thinking",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+    "title": "Artificial Intelligence (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   }
+  ],
+  "How machines learn": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/6-2-classification-using-machine-learning",
+    "title": "Classification Using Machine Learning",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/10-2-validating-your-model",
+    "title": "Validating Your Model",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/7-1-introduction-to-neural-networks",
+    "title": "Introduction to Neural Networks",
+    "by": "OpenStax Data Science"
+   }
+  ],
+  "Language and images": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/7-5-natural-language-processing",
+    "title": "Natural Language Processing",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/7-4-convolutional-neural-networks",
+    "title": "Convolutional Neural Networks",
+    "by": "OpenStax Data Science"
+   }
+  ],
+  "AI and people": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/8-2-ethics-in-data-analysis-and-modeling",
+    "title": "Ethics in Data Analysis and Modeling",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/1-3-computer-science-and-the-future-of-society",
+    "title": "Computer Science and the Future of Society",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "title": "SI Risk Management Framework",
+    "by": "NIST"
+   }
+  ]
+ },
+ "cybersecurity": {
+  "Security basics": [
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/14-2-cybersecurity-deep-dive",
+    "title": "Cybersecurity Deep Dive",
+    "by": "OpenStax Computer Science"
+   },
+   {
+    "url": "https://openstax.org/books/workplace-software-skills/pages/1-4-safety-security-privacy-and-the-ethical-use-of-technology",
+    "title": "Safety, Security, Privacy, and the Ethical Use of Technology",
+    "by": "OpenStax Workplace Software"
+   },
+   {
+    "url": "https://www.cisa.gov/topics/cybersecurity-best-practices",
+    "title": "Cybersecurity Best Practices",
+    "by": "CISA"
+   }
+  ],
+  "Protecting accounts": [
+   {
+    "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+    "title": "Use strong passwords",
+    "by": "CISA"
+   },
+   {
+    "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+    "title": "Know how to spot phishing",
+    "by": "CISA"
+   },
+   {
+    "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams",
+    "title": "How To Recognize and Avoid Phishing Scams",
+    "by": "FTC"
+   }
+  ],
+  "Networks and secrets": [
+   {
+    "url": "https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks",
+    "title": "Computer Hardware and Networks",
+    "by": "OpenStax Workplace Software"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+    "title": "Transport Layer Security (TLS) - Security",
+    "by": "MDN"
+   },
+   {
+    "url": "https://www.cisa.gov/stopransomware",
+    "title": "Stop Ransomware",
+    "by": "CISA"
+   }
+  ],
+  "Thinking like a defender": [
+   {
+    "url": "https://owasp.org/www-project-top-ten/",
+    "title": "OWASP Top 10",
+    "by": "OWASP"
+   },
+   {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "title": "SQL Injection Prevention",
+    "by": "OWASP"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-computer-science/pages/14-3-governing-the-use-of-cyber-resources",
+    "title": "Governing the Use of Cyber Resources",
+    "by": "OpenStax Computer Science"
+   }
+  ]
+ },
+ "python": {
+  "First steps": [
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/1-2-input-output",
+    "title": "Input/output",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/1-3-variables",
+    "title": "Variables",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://docs.python.org/3/tutorial/introduction.html",
+    "title": "3. An Informal Introduction to Python",
+    "by": "Python"
+   }
+  ],
+  "Decisions and loops": [
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/4-2-if-else-statements",
+    "title": "If-else statements",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/5-2-for-loop",
+    "title": "For loop",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/5-1-while-loop",
+    "title": "While loop",
+    "by": "OpenStax Python Programming"
+   }
+  ],
+  "Collections and functions": [
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/9-1-modifying-and-iterating-lists",
+    "title": "Modifying and iterating lists",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/10-1-dictionary-basics",
+    "title": "Dictionary basics",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/6-1-defining-functions",
+    "title": "Defining functions",
+    "by": "OpenStax Python Programming"
+   }
+  ],
+  "Building real programs": [
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/7-1-module-basics",
+    "title": "Module basics",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/14-4-handling-exceptions",
+    "title": "Handling exceptions",
+    "by": "OpenStax Python Programming"
+   },
+   {
+    "url": "https://docs.python.org/3/library/random.html",
+    "title": "random — Generate pseudo-random numbers",
+    "by": "Python"
+   }
+  ]
+ },
+ "java": {
+  "Getting started": [
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/variables.html",
+    "title": "Variables",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/data/strings.html",
+    "title": "Strings",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html",
+    "title": "Assignment, Arithmetic, and Unary Operators",
+    "by": "Oracle"
+   }
+  ],
+  "Decisions and loops": [
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html",
+    "title": "The if-then and if-then-else Statements",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html",
+    "title": "The for Statement",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/while.html",
+    "title": "The while and do-while Statements",
+    "by": "Oracle"
+   }
+  ],
+  "Objects": [
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/classes.html",
+    "title": "Classes",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/constructors.html",
+    "title": "Providing Constructors for Your Classes",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html",
+    "title": "Inheritance",
+    "by": "Oracle"
+   }
+  ],
+  "Collections and algorithms": [
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html",
+    "title": "Arrays",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html",
+    "title": "The List Interface",
+    "by": "Oracle"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-python-programming/pages/12-1-recursion-basics",
+    "title": "Recursion basics",
+    "by": "OpenStax Python Programming"
+   }
+  ]
+ },
+ "web-development": {
+  "Pages with HTML": [
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+    "title": "Structuring content with HTML - Learn web development",
+    "by": "MDN"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements",
+    "title": "HTML elements reference - HTML",
+    "by": "MDN"
+   }
+  ],
+  "Style with CSS": [
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+    "title": "CSS styling basics - Learn web development",
+    "by": "MDN"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+    "title": "Flexbox - Learn web development",
+    "by": "MDN"
+   }
+  ],
+  "Behavior with JavaScript": [
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting",
+    "title": "Dynamic scripting with JavaScript - Learn web development",
+    "by": "MDN"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+    "title": "Introduction to events - Learn web development",
+    "by": "MDN"
+   }
+  ],
+  "Building something real": [
+   {
+    "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "title": "Introduction to Web Accessibility",
+    "by": "W3C"
+   },
+   {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website",
+    "title": "Publishing your website - Learn web development",
+    "by": "MDN"
+   }
+  ]
+ },
+ "data-science": {
+  "Working with data": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/1-1-what-is-data-science",
+    "title": "What Is Data Science?",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/1-5-data-science-with-python",
+    "title": "Data Science with Python",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/2-4-data-cleaning-and-preprocessing",
+    "title": "Data Cleaning and Preprocessing",
+    "by": "OpenStax Data Science"
+   }
+  ],
+  "Seeing patterns": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/3-1-measures-of-center",
+    "title": "Measures of Center",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/9-1-encoding-univariate-data",
+    "title": "Encoding Univariate Data",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/8-3-ethics-in-visualization-and-reporting",
+    "title": "Ethics in Visualization and Reporting",
+    "by": "OpenStax Data Science"
+   }
+  ],
+  "Drawing conclusions": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/4-3-correlation-and-linear-regression-analysis",
+    "title": "Correlation and Linear Regression Analysis",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/4-1-statistical-inference-and-confidence-intervals",
+    "title": "Statistical Inference and Confidence Intervals",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/6-3-machine-learning-in-regression-analysis",
+    "title": "Machine Learning in Regression Analysis",
+    "by": "OpenStax Data Science"
+   }
+  ],
+  "Data and people": [
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/8-1-ethics-in-data-collection",
+    "title": "Ethics in Data Collection",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/8-2-ethics-in-data-analysis-and-modeling",
+    "title": "Ethics in Data Analysis and Modeling",
+    "by": "OpenStax Data Science"
+   },
+   {
+    "url": "https://openstax.org/books/principles-data-science/pages/10-1-writing-an-informative-report",
+    "title": "Writing an Informative Report",
+    "by": "OpenStax Data Science"
+   }
+  ]
+ },
+ "writing": {
+  "Sentences that work": [
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/3-6-editing-focus-sentence-structure",
+    "title": "Editing Focus: Sentence Structure",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/6-6-editing-focus-subject-verb-agreement",
+    "title": "Editing Focus: Subject-Verb Agreement",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html",
+    "title": "Commas: Quick Rules",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Style": [
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/9-6-editing-focus-mixed-sentence-constructions",
+    "title": "Editing Focus: Mixed Sentence Constructions",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
+    "title": "Concision",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Building an essay": [
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/10-3-glance-at-genre-thesis-reasoning-and-evidence",
+    "title": "Glance at Genre: Thesis, Reasoning, and Evidence",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/10-6-editing-focus-paragraphs-and-transitions",
+    "title": "Editing Focus: Paragraphs and Transitions",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+    "title": "Creating a Thesis Statement, Thesis Statement Tips",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Research and revision": [
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/13-1-the-research-process-where-to-look-for-existing-sources",
+    "title": "The Research Process: Where to Look for Existing Sources",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/12-6-editing-focus-integrating-sources-and-quotations",
+    "title": "Editing Focus: Integrating Sources and Quotations",
+    "by": "OpenStax Writing Guide"
+   },
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/index.html",
+    "title": "Beginning Proofreading",
+    "by": "Purdue OWL"
+   }
+  ]
+ },
+ "literature": {
+  "How stories are built": [
+   {
+    "url": "https://www.gutenberg.org/ebooks/1064",
+    "title": "The Masque of the Red Death",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/1342",
+    "title": "Pride and Prejudice",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/2148",
+    "title": "The Works of Edgar Allan Poe — Volume 2",
+    "by": "Project Gutenberg"
+   }
+  ],
+  "Meaning": [
+   {
+    "url": "https://www.gutenberg.org/ebooks/84",
+    "title": "Frankenstein; or, The modern Prometheus",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/1952",
+    "title": "The Yellow Wallpaper",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/16-3-glance-at-genre-print-or-textual-analysis",
+    "title": "Glance at Genre: Print or Textual Analysis",
+    "by": "OpenStax Writing Guide"
+   }
+  ],
+  "Poetry": [
+   {
+    "url": "https://www.gutenberg.org/ebooks/12242",
+    "title": "Poems by Emily Dickinson, Three Series, Complete",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/1041",
+    "title": "Shakespeare's Sonnets",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Iambic_pentameter",
+    "title": "Iambic pentameter",
+    "by": "Wikipedia"
+   }
+  ],
+  "Drama and writing about books": [
+   {
+    "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/",
+    "title": "Romeo and Juliet - Entire Play",
+    "by": "Folger Shakespeare Library"
+   },
+   {
+    "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/read/",
+    "title": "Macbeth - Entire Play",
+    "by": "Folger Shakespeare Library"
+   },
+   {
+    "url": "https://openstax.org/books/writing-guide/pages/16-5-writing-process-thinking-critically-about-text",
+    "title": "Writing Process: Thinking Critically About Text",
+    "by": "OpenStax Writing Guide"
+   }
+  ]
+ },
+ "spanish": {
+  "First words": [
+   {
+    "url": "https://en.wikibooks.org/wiki/Spanish/Lesson_1",
+    "title": "Spanish/Lesson 1",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_orthography",
+    "title": "Spanish orthography",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/22065",
+    "title": "An Elementary Spanish Reader",
+    "by": "Project Gutenberg"
+   }
+  ],
+  "Describing your world": [
+   {
+    "url": "https://en.wikibooks.org/wiki/Spanish/Adjectives",
+    "title": "Spanish/Adjectives",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/Spanish/Lesson_2",
+    "title": "Spanish/Lesson 2",
+    "by": "Wikibooks"
+   }
+  ],
+  "Doing things": [
+   {
+    "url": "https://en.wikibooks.org/wiki/Spanish/Verbs",
+    "title": "Spanish/Verbs",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_verbs",
+    "title": "Spanish verbs",
+    "by": "Wikipedia"
+   }
+  ],
+  "Talking about yesterday, and getting around": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_conjugation",
+    "title": "Spanish conjugation",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+    "title": "Spanish phrasebook",
+    "by": "Wikivoyage"
+   }
+  ]
+ },
+ "personal-finance": {
+  "Earning and spending": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-13-income-tax",
+    "title": "Income Tax",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-5-making-a-personal-budget",
+    "title": "Making a Personal Budget",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/",
+    "title": "Youth financial education",
+    "by": "CFPB"
+   }
+  ],
+  "Banking and saving": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/10-3-banking-and-emergency-funds",
+    "title": "Banking and Emergency Funds",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+    "title": "Compound Interest",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://www.fdic.gov/resources/deposit-insurance/",
+    "title": "Deposit Insurance",
+    "by": "FDIC"
+   }
+  ],
+  "Borrowing": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-10-credit-cards",
+    "title": "Credit Cards",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-9-understanding-student-loans",
+    "title": "Understanding Student Loans",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/",
+    "title": "Credit reports and scores",
+    "by": "CFPB"
+   }
+  ],
+  "Growing and protecting": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/6-7-investments",
+    "title": "Investments",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://www.investor.gov/introduction-investing",
+    "title": "Introduction to Investing",
+    "by": "Investor.gov"
+   },
+   {
+    "url": "https://consumer.ftc.gov/scams",
+    "title": "Scams",
+    "by": "FTC"
+   }
+  ]
+ },
+ "how-to-study": {
+  "How learning works": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/6-1-memory",
+    "title": "Memory",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/7-6-metacognition",
+    "title": "Metacognition",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+    "title": "Ways to Enhance Memory",
+    "by": "OpenStax Psychology"
+   }
+  ],
+  "Better notes and reading": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/5-3-taking-notes",
+    "title": "Taking Notes",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/5-2-effective-reading-strategies",
+    "title": "Effective Reading Strategies",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Managing time and attention": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/3-4-how-to-manage-time",
+    "title": "How to Manage Time",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/3-3-procrastination-the-enemy-within",
+    "title": "Procrastination: The Enemy Within",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/3-5-prioritization-self-management-of-what-you-do-and-when-you-do-it",
+    "title": "Prioritization: Self-Management of What You Do and When You Do It",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Tests and staying well": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/6-3-test-taking",
+    "title": "Test Taking",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/11-2-sleep",
+    "title": "Sleep",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/11-1-taking-care-of-your-physical-health",
+    "title": "Taking Care of Your Physical Health",
+    "by": "OpenStax College Success"
+   }
+  ]
+ },
+ "art-history": {
+  "Learning to look": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elements_of_art",
+    "title": "Elements of art",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+    "title": "Composition (visual arts)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fresco",
+    "title": "Fresco",
+    "by": "Wikipedia"
+   }
+  ],
+  "The ancient world": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lascaux",
+    "title": "Lascaux",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
+    "title": "Art of ancient Egypt",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ancient_Greek_art",
+    "title": "Ancient Greek art",
+    "by": "Wikipedia"
+   }
+  ],
+  "Faith and rebirth": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gothic_architecture",
+    "title": "Gothic architecture",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns",
+    "title": "Islamic geometric patterns",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Renaissance_art",
+    "title": "Renaissance art",
+    "by": "Wikipedia"
+   }
+  ],
+  "The modern world": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Impressionism",
+    "title": "Impressionism",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cubism",
+    "title": "Cubism",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.artic.edu/collection",
+    "title": "Discover Art & Artists",
+    "by": "Art Institute of Chicago"
+   }
+  ]
+ },
+ "music-theory": {
+  "Reading music": [
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/notation-of-notes-clefs-and-ledger-lines/",
+    "title": "Notation of Notes, Clefs, and Ledger Lines",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter/",
+    "title": "Simple Meter and Time Signatures",
+    "by": "Open Music Theory"
+   }
+  ],
+  "Scales and keys": [
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/major-scales/",
+    "title": "Major Scales, Scale Degrees, and Key Signatures",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/minor-scales/",
+    "title": "Minor Scales, Scale Degrees, and Key Signatures",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Circle_of_fifths",
+    "title": "Circle of fifths",
+    "by": "Wikipedia"
+   }
+  ],
+  "Harmony": [
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intervals/",
+    "title": "Intervals",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/triads/",
+    "title": "Triads",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/",
+    "title": "Seventh Chords",
+    "by": "Open Music Theory"
+   }
+  ],
+  "Making music": [
+   {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/",
+    "title": "Introduction to Harmony, Cadences, and Phrase Endings",
+    "by": "Open Music Theory"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cadence",
+    "title": "Cadence",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "french": {
+  "First words": [
+   {
+    "url": "https://en.wikibooks.org/wiki/French/Lessons/Alphabet",
+    "title": "French › Introductory lessons › The alphabet",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/French/Lessons/Greetings",
+    "title": "French › Introductory lessons › Greetings",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/French_orthography",
+    "title": "French orthography",
+    "by": "Wikipedia"
+   }
+  ],
+  "Describing your world": [
+   {
+    "url": "https://en.wikibooks.org/wiki/French/Lessons/Family",
+    "title": "French › Level one lessons › The family",
+    "by": "Wikibooks"
+   }
+  ],
+  "Doing things": [
+   {
+    "url": "https://en.wikipedia.org/wiki/French_verbs",
+    "title": "French verbs",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/French_conjugation",
+    "title": "French conjugation",
+    "by": "Wikipedia"
+   }
+  ],
+  "Talking about yesterday, and getting around": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pass%C3%A9_compos%C3%A9",
+    "title": "Passé composé",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+    "title": "French phrasebook",
+    "by": "Wikivoyage"
+   }
+  ]
+ },
+ "health": {
+  "Taking care of your body": [
+   {
+    "url": "https://medlineplus.gov/nutrition.html",
+    "title": "Nutrition: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/exerciseforchildren.html",
+    "title": "Exercise for Children: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/healthysleep.html",
+    "title": "Healthy Sleep",
+    "by": "MedlinePlus"
+   }
+  ],
+  "Mind and feelings": [
+   {
+    "url": "https://988lifeline.org/",
+    "title": "988 Lifeline",
+    "by": "988 Lifeline"
+   },
+   {
+    "url": "https://medlineplus.gov/teenmentalhealth.html",
+    "title": "Teen Mental Health: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/stress.html",
+    "title": "Stress: MedlinePlus",
+    "by": "MedlinePlus"
+   }
+  ],
+  "Avoiding harm": [
+   {
+    "url": "https://medlineplus.gov/vaccines.html",
+    "title": "Vaccines",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/firstaid.html",
+    "title": "First Aid: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/cpr.html",
+    "title": "CPR",
+    "by": "MedlinePlus"
+   }
+  ],
+  "Making good choices": [
+   {
+    "url": "https://medlineplus.gov/evaluatinghealthinformation.html",
+    "title": "Evaluating Health Information: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/talkingwithyourdoctor.html",
+    "title": "Talking With Your Doctor: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://ourworldindata.org/life-expectancy",
+    "title": "Life Expectancy",
+    "by": "Our World in Data"
+   }
+  ]
+ },
+ "philosophy": {
+  "Thinking clearly": [
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/1-1-what-is-philosophy",
+    "title": "What Is Philosophy?",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-3-arguments",
+    "title": "Arguments",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
+    "title": "Informal Fallacies",
+    "by": "OpenStax Philosophy"
+   }
+  ],
+  "Knowledge and reality": [
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+    "title": "Knowledge",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+    "title": "Skepticism",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+    "title": "Self and Identity",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+    "title": "Descartes’ Epistemology (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   }
+  ],
+  "Right and wrong": [
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+    "title": "Consequentialism",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+    "title": "Deontology",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/9-4-virtue-ethics",
+    "title": "Virtue Ethics",
+    "by": "OpenStax Philosophy"
+   }
+  ],
+  "Living together": [
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+    "title": "Free Will",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/10-3-business-ethics-and-emerging-technology",
+    "title": "Business Ethics and Emerging Technology",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/original-position/",
+    "title": "Original Position (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/34901",
+    "title": "On Liberty",
+    "by": "Project Gutenberg"
+   }
+  ]
+ },
+ "test-prep": {
+  "How big tests work": [
+   {
+    "url": "https://satsuite.collegeboard.org/sat",
+    "title": "The SAT – SAT Suite",
+    "by": "College Board"
+   },
+   {
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act.html",
+    "title": "The ACT Test for Students: Dates, Registration & Prep",
+    "by": "ACT"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/6-1-memory",
+    "title": "Memory",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Reading and writing questions": [
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html",
+    "title": "Independent and Dependent Clauses",
+    "by": "Purdue OWL"
+   },
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+    "title": "Subject/Verb Agreement",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Math questions": [
+   {
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-1-use-a-problem-solving-strategy",
+    "title": "Use a Problem-Solving Strategy",
+    "by": "OpenStax Elementary Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-2-use-a-problem-solving-strategy",
+    "title": "Use a Problem Solving Strategy",
+    "by": "OpenStax Intermediate Algebra"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry",
+    "title": "Right Triangle Trigonometry",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Test day and beyond": [
+   {
+    "url": "https://openstax.org/books/college-success/pages/6-3-test-taking",
+    "title": "Test Taking",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://studentaid.gov/",
+    "title": "Federal Student Aid",
+    "by": "Federal Student Aid"
+   }
+  ]
+ },
+ "marine-biology": {
+  "The living ocean": [
+   {
+    "url": "https://oceanservice.noaa.gov/facts/exploration.html",
+    "title": "How much of the ocean has been explored?",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://oceanservice.noaa.gov/education/tutorial_tides/",
+    "title": "Tides and Water Levels",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://oceanservice.noaa.gov/education/tutorial_currents/",
+    "title": "Currents",
+    "by": "NOAA"
+   }
+  ],
+  "From plankton to whales": [
+   {
+    "url": "https://oceanservice.noaa.gov/facts/plankton.html",
+    "title": "What are plankton?",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria",
+    "title": "Phylum Cnidaria",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+    "title": "Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes",
+    "title": "Fishes",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Places full of life": [
+   {
+    "url": "https://oceanservice.noaa.gov/education/tutorial_corals/",
+    "title": "Corals",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/",
+    "title": "Estuaries",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes",
+    "title": "Aquatic Biomes",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "People and the ocean": [
+   {
+    "url": "https://oceanservice.noaa.gov/facts/acidification.html",
+    "title": "What is Ocean Acidification?",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://www.fisheries.noaa.gov/insight/understanding-fisheries-management-united-states",
+    "title": "Understanding Fisheries Management in the United States",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/47-3-threats-to-biodiversity",
+    "title": "Threats to Biodiversity",
+    "by": "OpenStax Biology"
+   }
+  ]
+ },
+ "world-religions": {
+  "Studying religion": [
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-1-what-is-religion",
+    "title": "What Is Religion?",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-2-symbolic-and-sacred-space",
+    "title": "Symbolic and Sacred Space",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity",
+    "title": "Rituals of Transition and Conformity",
+    "by": "OpenStax Anthropology"
+   },
+   {
+    "url": "https://www.bbc.co.uk/religion/religions/",
+    "title": "Guides to many religions",
+    "by": "BBC"
+   }
+  ],
+  "Traditions from India": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+    "title": "Vedic India to the Fall of the Maurya Empire",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://education.nationalgeographic.org/resource/buddhism/",
+    "title": "Buddhism",
+    "by": "National Geographic"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sikhism",
+    "title": "Sikhism",
+    "by": "Wikipedia"
+   }
+  ],
+  "Three faiths of Abraham": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/4-4-the-hebrews",
+    "title": "The Hebrews",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam",
+    "title": "The Rise and Message of Islam",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Christianity",
+    "title": "Christianity",
+    "by": "Wikipedia"
+   }
+  ],
+  "Religion in the world": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+    "title": "Ancient China",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions",
+    "title": "World Religions",
+    "by": "OpenStax Sociology"
+   },
+   {
+    "url": "https://www.pewresearch.org/religion/",
+    "title": "Research on religion today",
+    "by": "Pew Research Center"
+   }
+  ]
+ },
+ "public-speaking": {
+  "Getting ready": [
+   {
+    "url": "https://www.toastmasters.org/resources/public-speaking-tips",
+    "title": "Public Speaking Tips",
+    "by": "Toastmasters"
+   }
+  ],
+  "Building the talk": [
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+    "title": "Creating a Thesis Statement, Thesis Statement Tips",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Giving the talk": [
+   {
+    "url": "https://www.americanrhetoric.com/",
+    "title": "Famous speeches, with text and sound",
+    "by": "American Rhetoric"
+   },
+   {
+    "url": "https://www.toastmasters.org/resources/public-speaking-tips",
+    "title": "Public Speaking Tips",
+    "by": "Toastmasters"
+   }
+  ],
+  "Kinds of speaking": [
+   {
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/aristotles_rhetorical_situation.html",
+    "title": "Aristotle's Rhetorical Situation",
+    "by": "Purdue OWL"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
+    "title": "Informal Fallacies",
+    "by": "OpenStax Philosophy"
+   },
+   {
+    "url": "https://www.americanrhetoric.com/",
+    "title": "Famous speeches, with text and sound",
+    "by": "American Rhetoric"
+   }
+  ]
+ },
+ "forensic-science": {
+  "At the scene": [
+   {
+    "url": "https://nij.ojp.gov/topics/forensics",
+    "title": "Forensic and Investigative Sciences",
+    "by": "National Institute of Justice"
+   },
+   {
+    "url": "https://www.nist.gov/forensic-science",
+    "title": "Forensic science",
+    "by": "NIST"
+   }
+  ],
+  "Traces of people": [
+   {
+    "url": "https://www.genome.gov/genetics-glossary/DNA-Fingerprinting",
+    "title": "DNA Fingerprinting",
+    "by": "National Human Genome Research Institute"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+    "title": "Biotechnology",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "In the lab": [
+   {
+    "url": "https://www.nist.gov/spo/forensic-science-program",
+    "title": "Forensic Science Program",
+    "by": "NIST"
+   },
+   {
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-1-chemistry-in-context",
+    "title": "Chemistry in Context",
+    "by": "OpenStax Chemistry"
+   }
+  ],
+  "From evidence to justice": [
+   {
+    "url": "https://innocenceproject.org/",
+    "title": "The Innocence Project",
+    "by": "Innocence Project"
+   },
+   {
+    "url": "https://openstax.org/books/statistics/pages/3-1-terminology",
+    "title": "Terminology",
+    "by": "OpenStax Statistics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Prosecutor%27s_fallacy",
+    "title": "Prosecutor’s fallacy",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "business": {
+  "What a business does": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/1-1-entrepreneurship-today",
+    "title": "Entrepreneurship Today",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/5-1-entrepreneurial-opportunity",
+    "title": "Entrepreneurial Opportunity",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/5-2-researching-potential-business-opportunities",
+    "title": "Researching Potential Business Opportunities",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup",
+    "title": "Launching the Imperfect Business: Lean Startup",
+    "by": "OpenStax Entrepreneurship"
+   }
+  ],
+  "Selling": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/8-1-entrepreneurial-marketing-and-the-marketing-mix",
+    "title": "Entrepreneurial Marketing and the Marketing Mix",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/8-2-market-research-market-opportunity-recognition-and-target-market",
+    "title": "Market Research, Market Opportunity Recognition, and Target Market",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/11-9-pricing-strategies-and-future-trends",
+    "title": "Pricing Strategies and Future Trends",
+    "by": "OpenStax Introduction to Business"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/12-5-promotion-strategy",
+    "title": "Promotion Strategy",
+    "by": "OpenStax Introduction to Business"
+   }
+  ],
+  "Money": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/9-1-overview-of-entrepreneurial-finance-and-accounting-strategies",
+    "title": "Overview of Entrepreneurial Finance and Accounting Strategies",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/9-3-accounting-basics-for-entrepreneurs",
+    "title": "Accounting Basics for Entrepreneurs",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/14-4-the-balance-sheet",
+    "title": "The Balance Sheet",
+    "by": "OpenStax Introduction to Business"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/14-5-the-income-statement",
+    "title": "The Income Statement",
+    "by": "OpenStax Introduction to Business"
+   },
+   {
+    "url": "https://www.sba.gov/business-guide",
+    "title": "Guide to starting a business",
+    "by": "US Small Business Administration"
+   }
+  ],
+  "Running it right": [
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/4-1-going-it-alone-sole-proprietorships",
+    "title": "Going It Alone: Sole Proprietorships",
+    "by": "OpenStax Introduction to Business"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/13-1-business-structures-overview-of-legal-and-tax-considerations",
+    "title": "Business Structures: Overview of Legal and Tax Considerations",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-business/pages/6-4-leading-guiding-and-motivating-others",
+    "title": "Leading, Guiding, and Motivating Others",
+    "by": "OpenStax Introduction to Business"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/13-7-mitigating-and-managing-risks",
+    "title": "Mitigating and Managing Risks",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+    "title": "What is a trademark?",
+    "by": "US Patent and Trademark Office"
+   }
+  ]
+ },
+ "linear-algebra": {
+  "Vectors and equations": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/8-8-vectors",
+    "title": "Vectors",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/9-1-systems-of-linear-equations-two-variables",
+    "title": "Systems of Linear Equations: Two Variables",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://immersivemath.com/ila/index.html",
+    "title": "Immersive Linear Algebra",
+    "by": "Immersive Math"
+   }
+  ],
+  "Matrices": [
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations",
+    "title": "Matrices and Matrix Operations",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/9-6-solving-systems-with-gaussian-elimination",
+    "title": "Solving Systems with Gaussian Elimination",
+    "by": "OpenStax Precalculus"
+   },
+   {
+    "url": "https://openstax.org/books/precalculus-2e/pages/9-7-solving-systems-with-inverses",
+    "title": "Solving Systems with Inverses",
+    "by": "OpenStax Precalculus"
+   }
+  ],
+  "Spaces": [
+   {
+    "url": "https://textbooks.math.gatech.edu/ila/",
+    "title": "Interactive Linear Algebra",
+    "by": "Georgia Tech"
+   },
+   {
+    "url": "https://hefferon.net/linearalgebra/",
+    "title": "Linear Algebra, a free textbook",
+    "by": "Jim Hefferon"
+   }
+  ],
+  "Big ideas and uses": [
+   {
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "title": "Linear Algebra course by Gilbert Strang",
+    "by": "MIT OpenCourseWare"
+   },
+   {
+    "url": "https://textbooks.math.gatech.edu/ila/",
+    "title": "Interactive Linear Algebra",
+    "by": "Georgia Tech"
+   }
+  ]
+ },
+ "german": {
+  "First words": [
+   {
+    "url": "https://learngerman.dw.com/en/learn-german/s-9528",
+    "title": "LEARN GERMAN",
+    "by": "Deutsche Welle"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/German/Lesson_1",
+    "title": "German/Lesson 1",
+    "by": "Wikibooks"
+   }
+  ],
+  "Building sentences": [
+   {
+    "url": "https://en.wikibooks.org/wiki/German/Grammar",
+    "title": "German/Grammar",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/German/Grammar/Nouns",
+    "title": "German/Grammar/Nouns",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/German/Grammar/Verbs",
+    "title": "German/Grammar/Verbs",
+    "by": "Wikibooks"
+   }
+  ],
+  "Daily life": [
+   {
+    "url": "https://en.wikibooks.org/wiki/German/Level_I",
+    "title": "German/Level I",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
+    "title": "German phrasebook",
+    "by": "Wikivoyage"
+   }
+  ],
+  "Out and about": [
+   {
+    "url": "https://en.wikipedia.org/wiki/German_language",
+    "title": "German language",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikivoyage.org/wiki/Germany",
+    "title": "Germany",
+    "by": "Wikivoyage"
+   }
+  ]
+ },
+ "latin": {
+  "How Latin works": [
+   {
+    "url": "https://en.wikibooks.org/wiki/Latin/Lesson_1-Nominative",
+    "title": "Latin/Lesson 1-Nominative",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Latin_declension",
+    "title": "Latin declension",
+    "by": "Wikipedia"
+   }
+  ],
+  "Verbs and more nouns": [
+   {
+    "url": "https://en.wikibooks.org/wiki/Latin",
+    "title": "Latin",
+    "by": "Wikibooks"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Latin_conjugation",
+    "title": "Latin conjugation",
+    "by": "Wikipedia"
+   }
+  ],
+  "Romans at home and at war": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/7-1-the-daily-life-of-a-roman-family",
+    "title": "The Daily Life of a Roman Family",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+    "title": "The Roman Republic",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Domus",
+    "title": "Domus",
+    "by": "Wikipedia"
+   }
+  ],
+  "Latin after Rome": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Latin_phrases_(full)",
+    "title": "List of Latin phrases (full)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Romance_languages",
+    "title": "Romance languages",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "mythology": {
+  "What myths do": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+    "title": "Comparative mythology",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hero's_journey",
+    "title": "Hero's journey",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+    "title": "Epic of Gilgamesh",
+    "by": "Wikipedia"
+   }
+  ],
+  "Greece and Rome": [
+   {
+    "url": "https://www.theoi.com/greek-mythology/olympian-gods.html",
+    "title": "Olympian Gods & Goddesses",
+    "by": "Theoi"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/1727",
+    "title": "The Odyssey",
+    "by": "Project Gutenberg"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/2199",
+    "title": "The Iliad",
+    "by": "Project Gutenberg"
+   }
+  ],
+  "Egypt and the North": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Osiris_myth",
+    "title": "Osiris myth",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://norse-mythology.org/gods-and-creatures/",
+    "title": "Gods and Creatures",
+    "by": "Norse Mythology for Smart People"
+   },
+   {
+    "url": "https://norse-mythology.org/tales/ragnarok/",
+    "title": "Ragnarok",
+    "by": "Norse Mythology for Smart People"
+   }
+  ],
+  "Around the world": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Popol_Vuh",
+    "title": "Popol Vuh",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Anansi",
+    "title": "Anansi",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramayana",
+    "title": "Ramayana",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "genetics": {
+  "Mendel's rules": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+    "title": "Mendel’s Experiments and the Laws of Probability",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+    "title": "Characteristics and Traits",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+    "title": "Laws of Inheritance",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://learn.genetics.utah.edu/content/basics/",
+    "title": "Basic Genetics",
+    "by": "University of Utah"
+   }
+  ],
+  "DNA at work": [
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+    "title": "DNA Structure and Sequencing",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+    "title": "Basics of DNA Replication",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+    "title": "The Genetic Code",
+    "by": "OpenStax Biology"
+   },
+   {
+    "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+    "title": "Ribosomes and Protein Synthesis",
+    "by": "OpenStax Biology"
+   }
+  ],
+  "Changes and health": [
+   {
+    "url": "https://medlineplus.gov/genetics/understanding/inheritance/",
+    "title": "Inheriting Genetic Conditions: MedlinePlus Genetics",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/",
+    "title": "Variants and Health: MedlinePlus Genetics",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://www.genome.gov/genetics-glossary/Pedigree",
+    "title": "Pedigree",
+    "by": "National Human Genome Research Institute"
+   }
+  ],
+  "Genetics today": [
+   {
+    "url": "https://learn.genetics.utah.edu/content/labs/pcr/",
+    "title": "All About PCR",
+    "by": "University of Utah"
+   },
+   {
+    "url": "https://learn.genetics.utah.edu/content/labs/gel/",
+    "title": "Gel Electrophoresis",
+    "by": "University of Utah"
+   },
+   {
+    "url": "https://medlineplus.gov/genetics/understanding/genomicresearch/genomeediting/",
+    "title": "What are genome editing and CRISPR-Cas9?: MedlinePlus Genetics",
+    "by": "MedlinePlus"
+   }
+  ]
+ },
+ "engineering": {
+  "Thinking like an engineer": [
+   {
+    "url": "https://www.teachengineering.org/design/designprocess",
+    "title": "Engineering Design Process - Popular Topic",
+    "by": "TeachEngineering"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Decision-matrix_method",
+    "title": "Decision-matrix method",
+    "by": "Wikipedia"
+   }
+  ],
+  "Drawing and measuring": [
+   {
+    "url": "https://science.nasa.gov/mission/mars-climate-orbiter/",
+    "title": "Mars Climate Orbiter",
+    "by": "NASA"
+   },
+   {
+    "url": "https://www.nist.gov/pml/owm/metric-si",
+    "title": "Metric (SI) Program",
+    "by": "NIST"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orthographic_projection",
+    "title": "Orthographic projection",
+    "by": "Wikipedia"
+   }
+  ],
+  "Forces, materials and machines": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Structural_load",
+    "title": "Structural load",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "title": "Simple Machines",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Truss",
+    "title": "Truss",
+    "by": "Wikipedia"
+   }
+  ],
+  "Build, test, improve": [
+   {
+    "url": "https://www.nspe.org/career-growth/ethics/code-ethics",
+    "title": "NSPE Code of Ethics for Engineers",
+    "by": "National Society of Professional Engineers"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse",
+    "title": "Hyatt Regency walkway collapse",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "african-american-history": {
+  "Africa and slavery": [
+   {
+    "url": "https://www.slavevoyages.org/voyage/about",
+    "title": "SlaveVoyages",
+    "by": "SlaveVoyages"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/15-1-culture-and-society-in-medieval-africa",
+    "title": "Culture and Society in Medieval Africa",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/3-3-english-settlements-in-america",
+    "title": "English Settlements in America",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Freedom and its limits": [
+   {
+    "url": "https://www.nps.gov/subjects/undergroundrailroad/what-is-the-underground-railroad.htm",
+    "title": "What is the Underground Railroad?",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+    "title": "13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://www.loc.gov/exhibits/african-american-odyssey/reconstruction.html",
+    "title": "Reconstruction and Its Aftermath - The African American Odyssey: A Quest for Full Citizenship",
+    "by": "Library of Congress"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction",
+    "title": "The Collapse of Reconstruction",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Migration and movement": [
+   {
+    "url": "https://www.archives.gov/research/african-americans/migrations/great-migration",
+    "title": "The Great Migration (1910-1970)",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://guides.loc.gov/harlem-renaissance",
+    "title": "Introduction - Harlem Renaissance",
+    "by": "Library of Congress"
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    "title": "Brown v. Board of Education (1954)",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/voting-rights-act",
+    "title": "Voting Rights Act (1965)",
+    "by": "US National Archives"
+   }
+  ],
+  "From Black Power to today": [
+   {
+    "url": "https://www.archives.gov/research/african-americans/black-power",
+    "title": "Black Power",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+    "title": "Katherine Johnson Biography",
+    "by": "NASA"
+   },
+   {
+    "url": "https://history.house.gov/Exhibitions-and-Publications/BAIC/Black-Americans-in-Congress/",
+    "title": "Black Americans in Congress",
+    "by": "US House of Representatives"
+   }
+  ]
+ },
+ "spanish-2": {
+  "Telling what happened": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_verbs",
+    "title": "Spanish verbs",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikibooks.org/wiki/Spanish",
+    "title": "Spanish",
+    "by": "Wikibooks"
+   }
+  ],
+  "Daily life in detail": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_pronouns",
+    "title": "Pronouns in Spanish",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_object_pronouns",
+    "title": "Object pronouns in Spanish",
+    "by": "Wikipedia"
+   }
+  ],
+  "Plans, wishes and advice": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Subjunctive_mood_in_Spanish",
+    "title": "Subjunctive mood in Spanish",
+    "by": "Wikipedia"
+   }
+  ],
+  "The Spanish-speaking world": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_dialects_and_varieties",
+    "title": "Spanish dialects and varieties",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arabic_language_influence_on_the_Spanish_language",
+    "title": "Influence of Arabic on Spanish",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/996",
+    "title": "Don Quixote",
+    "by": "Project Gutenberg"
+   }
+  ]
+ },
+ "native-american-history": {
+  "Before 1492": [
+   {
+    "url": "https://www.nps.gov/chcu/index.htm",
+    "title": "Chaco Culture National Historical Park (U.S. National Park Service)",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm",
+    "title": "Fossilized Footprints",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/1-1-the-americas",
+    "title": "The Americas",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Contact and conflict": [
+   {
+    "url": "https://www.archives.gov/research/native-americans/treaties",
+    "title": "American Indian Treaties",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+    "title": "Pueblo Revolt",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/2-3-challenges-to-spains-supremacy",
+    "title": "Challenges to Spain’s Supremacy",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Removal and resistance": [
+   {
+    "url": "https://www.nps.gov/trte/index.htm",
+    "title": "Trail Of Tears National Historic Trail (U.S. National Park Service)",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/dawes-act",
+    "title": "Dawes Act (1887)",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://www.archives.gov/education/lessons/fed-indian-policy",
+    "title": "Maps of Indian Territory, the Dawes Act, and Will Rogers' Enrollment Case File",
+    "by": "US National Archives"
+   },
+   {
+    "url": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture",
+    "title": "The Assault on American Indian Life and Culture",
+    "by": "OpenStax U.S. History"
+   }
+  ],
+  "Nations today": [
+   {
+    "url": "https://www.ncai.org/",
+    "title": "About tribal nations today",
+    "by": "National Congress of American Indians"
+   },
+   {
+    "url": "https://www.nps.gov/alca/index.htm",
+    "title": "Alcatraz Island (U.S. National Park Service)",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/McGirt_v._Oklahoma",
+    "title": "McGirt v. Oklahoma",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "media-literacy": {
+  "Who made this, and why?": [
+   {
+    "url": "https://medialiteracynow.org/",
+    "title": "Media Literacy Now",
+    "by": "Media Literacy Now"
+   },
+   {
+    "url": "https://newslit.org/",
+    "title": "The News Literacy Project",
+    "by": "News Literacy Project"
+   },
+   {
+    "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "title": "Disclosures 101 for Social Media Influencers",
+    "by": "FTC"
+   }
+  ],
+  "Checking facts": [
+   {
+    "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+    "title": "SIFT (The Four Moves)",
+    "by": "Mike Caulfield"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fact-checking",
+    "title": "Fact-checking",
+    "by": "Wikipedia"
+   }
+  ],
+  "Numbers and persuasion": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Misleading_graph",
+    "title": "Misleading graph",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Propaganda_techniques",
+    "title": "Propaganda techniques",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+    "title": "Confirmation bias",
+    "by": "Wikipedia"
+   }
+  ],
+  "Taking part": [
+   {
+    "url": "https://creativecommons.org/share-your-work/cclicenses/",
+    "title": "Sharing Openly, Sharing Globally",
+    "by": "Creative Commons"
+   },
+   {
+    "url": "https://www.copyright.gov/fair-use/",
+    "title": "U.S. Copyright Office Fair Use Index",
+    "by": "US Copyright Office"
+   },
+   {
+    "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+    "title": "Know how to spot phishing",
+    "by": "CISA"
+   }
+  ]
+ },
+ "discrete-math": {
+  "Logic and sets": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+    "title": "Statements and Quantifiers",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/2-4-truth-tables-for-the-conditional-and-biconditional",
+    "title": "Truth Tables for the Conditional and Biconditional",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+    "title": "Set Operations with Two Sets",
+    "by": "OpenStax Contemporary Math"
+   }
+  ],
+  "Counting": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting",
+    "title": "The Multiplication Rule for Counting",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+    "title": "Permutations",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+    "title": "Combinations",
+    "by": "OpenStax Contemporary Math"
+   }
+  ],
+  "Patterns and proof": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mathematical_proof",
+    "title": "Mathematical proof",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "title": "Fibonacci sequence",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mathematical_induction",
+    "title": "Mathematical induction",
+    "by": "Wikipedia"
+   }
+  ],
+  "Graphs and numbers": [
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/12-1-graph-basics",
+    "title": "Graph Basics",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/12-2-graph-structures",
+    "title": "Graph Structures",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits",
+    "title": "Euler Circuits",
+    "by": "OpenStax Contemporary Math"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_Königsberg",
+    "title": "Seven Bridges of Königsberg",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "nutrition": {
+  "What food is made of": [
+   {
+    "url": "https://medlineplus.gov/nutrition.html",
+    "title": "Nutrition: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://www.nutrition.gov/",
+    "title": "Nutrition.gov",
+    "by": "Nutrition.gov"
+   }
+  ],
+  "Eating well": [
+   {
+    "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "title": "How to Understand and Use the Nutrition Facts Label",
+    "by": "FDA"
+   },
+   {
+    "url": "https://medlineplus.gov/dietaryfiber.html",
+    "title": "Dietary Fiber: MedlinePlus",
+    "by": "MedlinePlus"
+   }
+  ],
+  "In the kitchen": [
+   {
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+    "title": "Safe Food Handling",
+    "by": "FDA"
+   },
+   {
+    "url": "https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program",
+    "title": "Supplemental Nutrition Assistance Program (SNAP)",
+    "by": "US Department of Agriculture"
+   }
+  ],
+  "Food, body and mind": [
+   {
+    "url": "https://medlineplus.gov/eatingdisorders.html",
+    "title": "Eating Disorders",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://medlineplus.gov/dietarysupplements.html",
+    "title": "Dietary Supplements: MedlinePlus",
+    "by": "MedlinePlus"
+   },
+   {
+    "url": "https://988lifeline.org/",
+    "title": "988 Lifeline",
+    "by": "988 Lifeline"
+   }
+  ]
+ },
+ "film-studies": {
+  "The language of the shot": [
+   {
+    "url": "https://filmanalysis.yale.edu/",
+    "title": "Film Analysis",
+    "by": "Yale University"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+    "title": "Shot (filmmaking)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+    "title": "Rule of thirds",
+    "by": "Wikipedia"
+   }
+  ],
+  "Putting shots together": [
+   {
+    "url": "https://en.wikipedia.org/wiki/180-degree_rule",
+    "title": "180-degree rule",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
+    "title": "Kuleshov effect",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
+    "title": "Foley (sound design)",
+    "by": "Wikipedia"
+   }
+  ],
+  "A short history of film": [
+   {
+    "url": "https://en.wikipedia.org/wiki/History_of_film",
+    "title": "History of film",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/French_New_Wave",
+    "title": "French New Wave",
+    "by": "Wikipedia"
+   }
+  ],
+  "Making and judging": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Three-act_structure",
+    "title": "Three-act structure",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Storyboard",
+    "title": "Storyboard",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "multivariable-calculus": {
+  "Space and curves": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product",
+    "title": "The Dot Product",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/2-4-the-cross-product",
+    "title": "The Cross Product",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/3-3-arc-length-and-curvature",
+    "title": "Arc Length and Curvature",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-1-functions-of-several-variables",
+    "title": "Functions of Several Variables",
+    "by": "OpenStax Calculus 3"
+   }
+  ],
+  "Derivatives": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives",
+    "title": "Partial Derivatives",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-6-directional-derivatives-and-the-gradient",
+    "title": "Directional Derivatives and the Gradient",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems",
+    "title": "Maxima/Minima Problems",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-8-lagrange-multipliers",
+    "title": "Lagrange Multipliers",
+    "by": "OpenStax Calculus 3"
+   }
+  ],
+  "Multiple integrals": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-2-double-integrals-over-general-regions",
+    "title": "Double Integrals over General Regions",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-3-double-integrals-in-polar-coordinates",
+    "title": "Double Integrals in Polar Coordinates",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-4-triple-integrals",
+    "title": "Triple Integrals",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-6-calculating-centers-of-mass-and-moments-of-inertia",
+    "title": "Calculating Centers of Mass and Moments of Inertia",
+    "by": "OpenStax Calculus 3"
+   }
+  ],
+  "Vector fields": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-2-line-integrals",
+    "title": "Line Integrals",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-4-greens-theorem",
+    "title": "Green’s Theorem",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl",
+    "title": "Divergence and Curl",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-8-the-divergence-theorem",
+    "title": "The Divergence Theorem",
+    "by": "OpenStax Calculus 3"
+   }
+  ]
+ },
+ "organic-chemistry": {
+  "Carbon and structure": [
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/1-6-sp3-hybrid-orbitals-and-the-structure-of-methane",
+    "title": "sp3 Hybrid Orbitals and the Structure of Methane",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/1-12-drawing-chemical-structures",
+    "title": "Drawing Chemical Structures",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/3-1-functional-groups",
+    "title": "Functional Groups",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/3-4-naming-alkanes",
+    "title": "Naming Alkanes",
+    "by": "OpenStax Organic Chemistry"
+   }
+  ],
+  "Shape and electrons": [
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon",
+    "title": "Enantiomers and the Tetrahedral Carbon",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/2-4-resonance",
+    "title": "Resonance",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/2-9-predicting-acid-base-reactions-from-pka-values",
+    "title": "Predicting Acid–Base Reactions from pKa Values",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/6-5-using-curved-arrows-in-polar-reaction-mechanisms",
+    "title": "Using Curved Arrows in Polar Reaction Mechanisms",
+    "by": "OpenStax Organic Chemistry"
+   }
+  ],
+  "Core reactions": [
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction",
+    "title": "The SN2 Reaction",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+    "title": "The SN1 Reaction",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-7-elimination-reactions-zaitsevs-rule",
+    "title": "Elimination Reactions: Zaitsev’s Rule",
+    "by": "OpenStax Organic Chemistry"
+   }
+  ],
+  "Rings, carbonyls and life": [
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/15-2-structure-and-stability-of-benzene",
+    "title": "Structure and Stability of Benzene",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/15-3-aromaticity-and-the-huckel-4n-2-rule",
+    "title": "Aromaticity and the Hückel 4n + 2 Rule",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/19-4-nucleophilic-addition-reactions-of-aldehydes-and-ketones",
+    "title": "Nucleophilic Addition Reactions of Aldehydes and Ketones",
+    "by": "OpenStax Organic Chemistry"
+   },
+   {
+    "url": "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters",
+    "title": "Chemistry of Esters",
+    "by": "OpenStax Organic Chemistry"
+   }
+  ]
+ },
+ "neuroscience": {
+  "Signals": [
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-1-building-a-nervous-system",
+    "title": "Building a Nervous System",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-4-mechanisms-of-neural-signaling",
+    "title": "Mechanisms of Neural Signaling",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/3-1-general-neurochemistry-principles",
+    "title": "General Neurochemistry Principles",
+    "by": "OpenStax Behavioral Neuroscience"
+   }
+  ],
+  "A map of the brain": [
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-4-the-brain-structure-and-function",
+    "title": "The Brain: Structure and Function",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-1-an-overview-of-the-visual-system",
+    "title": "An Overview of the Visual System",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems",
+    "title": "Our Brain Gets Involved – Responsibilities of Upper Motor Systems",
+    "by": "OpenStax Behavioral Neuroscience"
+   }
+  ],
+  "The changing brain": [
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-1-memory-is-classified-based-on-time-course-and-type-of-information-stored",
+    "title": "Memory is Classified Based on Time Course and Type of Information Stored",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/15-3-regulation-of-sleep",
+    "title": "Regulation of Sleep",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-4-experience-dependent-plasticity",
+    "title": "Experience Dependent Plasticity",
+    "by": "OpenStax Behavioral Neuroscience"
+   }
+  ],
+  "Trouble and tools": [
+   {
+    "url": "https://www.brainfacts.org/",
+    "title": "BrainFacts",
+    "by": "BrainFacts"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/14-4-neurobiology-of-addiction",
+    "title": "Neurobiology of Addiction",
+    "by": "OpenStax Behavioral Neuroscience"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging",
+    "title": "Functional magnetic resonance imaging",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "latin-american-history": {
+  "Before 1500": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/8-2-early-cultures-and-civilizations-in-the-americas",
+    "title": "Early Cultures and Civilizations in the Americas",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas",
+    "title": "The Age of Empires in the Americas",
+    "by": "OpenStax World History 1"
+   }
+  ],
+  "Conquest and colony": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/6-1-european-colonization-in-the-americas",
+    "title": "European Colonization in the Americas",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/8-3-spanish-south-america",
+    "title": "Spanish South America",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/8-4-portuguese-south-america",
+    "title": "Portuguese South America",
+    "by": "OpenStax World History 2"
+   }
+  ],
+  "Independence and after": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
+    "title": "Revolutions: America, France, and Haiti",
+    "by": "OpenStax World History 2"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence",
+    "title": "Spanish American wars of independence",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/monroe-doctrine",
+    "title": "Monroe Doctrine (1823)",
+    "by": "US National Archives"
+   }
+  ],
+  "Revolution to today": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+    "title": "Mexican Revolution",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mothers_of_the_Plaza_de_Mayo",
+    "title": "Mothers of Plaza de Mayo",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+    "title": "Cuban Revolution",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "creative-writing": {
+  "Getting started": [
+   {
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/creative_writing/index.html",
+    "title": "Creative Writing Introduction",
+    "by": "Purdue OWL"
+   }
+  ],
+  "Fiction": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dramatic_structure",
+    "title": "Story structure",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Subtext",
+    "title": "Subtext",
+    "by": "Wikipedia"
+   }
+  ],
+  "Poetry": [
+   {
+    "url": "https://poets.org/glossary",
+    "title": "Glossary of Poetic Terms",
+    "by": "Academy of American Poets"
+   }
+  ],
+  "Finishing": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Creative_nonfiction",
+    "title": "Creative nonfiction",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "college-and-careers": {
+  "Finding a direction": [
+   {
+    "url": "https://www.mynextmove.org/explore/ip",
+    "title": "O*NET Interest Profiler",
+    "by": "US Department of Labor"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/12-1-why-worry-about-a-career-while-im-in-college",
+    "title": "Why Worry about a Career While I'm in College?",
+    "by": "OpenStax College Success"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/4-1-defining-values-and-setting-goals",
+    "title": "Defining Values and Setting Goals",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Applying to college": [
+   {
+    "url": "https://collegescorecard.ed.gov/",
+    "title": "College Scorecard",
+    "by": "US Department of Education"
+   },
+   {
+    "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+    "title": "Fill in the FAFSA form",
+    "by": "Federal Student Aid"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/10-5-education-debt-paying-for-college",
+    "title": "Education Debt: Paying for College",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Getting a job": [
+   {
+    "url": "https://www.usa.gov/job-search",
+    "title": "How to find jobs and free training",
+    "by": "USA.gov"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/12-2-your-map-to-success-the-career-planning-cycle",
+    "title": "Your Map to Success: The Career Planning Cycle",
+    "by": "OpenStax College Success"
+   }
+  ],
+  "Doing well at work": [
+   {
+    "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+    "title": "Tax Withholding Estimator",
+    "by": "IRS"
+   },
+   {
+    "url": "https://openstax.org/books/college-success/pages/10-1-personal-financial-planning",
+    "title": "Personal Financial Planning",
+    "by": "OpenStax College Success"
+   }
+  ]
+ },
+ "geology": {
+  "Minerals and rocks": [
+   {
+    "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral",
+    "title": "What is the difference between a rock and a mineral?",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rock_cycle",
+    "title": "Rock cycle",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.nps.gov/subjects/geology/rocks-and-minerals.htm",
+    "title": "Rocks and Minerals",
+    "by": "National Park Service"
+   }
+  ],
+  "A restless planet": [
+   {
+    "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+    "title": "This Dynamic Earth",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://earthquake.usgs.gov/earthquakes/map/",
+    "title": "Latest Earthquakes",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://www.usgs.gov/programs/VHP",
+    "title": "Volcano Hazards Program",
+    "by": "US Geological Survey"
+   }
+  ],
+  "Deep time": [
+   {
+    "url": "https://www.nps.gov/subjects/geology/time-scale.htm",
+    "title": "Geologic Time Scale",
+    "by": "National Park Service"
+   },
+   {
+    "url": "https://pubs.usgs.gov/gip/geotime/",
+    "title": "Geologic Time",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://ucmp.berkeley.edu/help/timeform.php",
+    "title": "Geologic time scale",
+    "by": "UC Berkeley"
+   }
+  ],
+  "Shaping the surface": [
+   {
+    "url": "https://www.usgs.gov/special-topics/water-science-school",
+    "title": "Water Science School",
+    "by": "US Geological Survey"
+   },
+   {
+    "url": "https://www.usgs.gov/programs/landslide-hazards",
+    "title": "Landslide Hazards Program",
+    "by": "US Geological Survey"
+   }
+  ]
+ },
+ "microbiology": {
+  "Meet the microbes": [
+   {
+    "url": "https://openstax.org/books/microbiology/pages/1-1-what-our-ancestors-knew",
+    "title": "What Our Ancestors Knew",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms",
+    "title": "Types of Microorganisms",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+    "title": "Staining Microscopic Specimens",
+    "by": "OpenStax Microbiology"
+   }
+  ],
+  "How bacteria live": [
+   {
+    "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+    "title": "Unique Characteristics of Prokaryotic Cells",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+    "title": "How Microbes Grow",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+    "title": "Drug Resistance",
+    "by": "OpenStax Microbiology"
+   }
+  ],
+  "Viruses and other agents": [
+   {
+    "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+    "title": "Viruses",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/6-4-viroids-virusoids-and-prions",
+    "title": "Viroids, Virusoids, and Prions",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/5-1-unicellular-eukaryotic-parasites",
+    "title": "Unicellular Eukaryotic Parasites",
+    "by": "OpenStax Microbiology"
+   }
+  ],
+  "Microbes and us": [
+   {
+    "url": "https://openstax.org/books/microbiology/pages/17-1-physical-defenses",
+    "title": "Physical Defenses",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+    "title": "Controlling Microbial Growth",
+    "by": "OpenStax Microbiology"
+   },
+   {
+    "url": "https://openstax.org/books/microbiology/pages/4-1-prokaryote-habitats-relationships-and-microbiomes",
+    "title": "Prokaryote Habitats, Relationships, and Microbiomes",
+    "by": "OpenStax Microbiology"
+   }
+  ]
+ },
+ "ancient-history": {
+  "The first cities": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+    "title": "The Neolithic Revolution",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia",
+    "title": "Ancient Mesopotamia",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-3-ancient-egypt",
+    "title": "Ancient Egypt",
+    "by": "OpenStax World History 1"
+   }
+  ],
+  "China, India and Persia": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+    "title": "Ancient China",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+    "title": "Vedic India to the Fall of the Maurya Empire",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+    "title": "The Persian Empire",
+    "by": "OpenStax World History 1"
+   }
+  ],
+  "Greece": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+    "title": "Ancient Greece",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-3-the-hellenistic-era",
+    "title": "The Hellenistic Era",
+    "by": "OpenStax World History 1"
+   }
+  ],
+  "Rome and beyond": [
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic",
+    "title": "The Roman Republic",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/6-5-the-age-of-augustus",
+    "title": "The Age of Augustus",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/7-1-the-daily-life-of-a-roman-family",
+    "title": "The Daily Life of a Roman Family",
+    "by": "OpenStax World History 1"
+   },
+   {
+    "url": "https://openstax.org/books/world-history-volume-1/pages/7-4-religion-in-the-roman-empire",
+    "title": "Religion in the Roman Empire",
+    "by": "OpenStax World History 1"
+   }
+  ]
+ },
+ "journalism": {
+  "What news is": [
+   {
+    "url": "https://www.spj.org/spj-code-of-ethics/",
+    "title": "SPJ’s Code of Ethics",
+    "by": "Society of Professional Journalists"
+   },
+   {
+    "url": "https://splc.org/",
+    "title": "Student Press Law Center",
+    "by": "Student Press Law Center"
+   },
+   {
+    "url": "https://www.uscourts.gov/about-federal-courts/educational-resources",
+    "title": "Federal courts: educational resources",
+    "by": "US Courts"
+   }
+  ],
+  "Reporting": [
+   {
+    "url": "https://www.foia.gov/",
+    "title": "FOIA.gov",
+    "by": "US Department of Justice"
+   },
+   {
+    "url": "https://www.rcfp.org/open-government-guide/",
+    "title": "Open Government Guide",
+    "by": "Reporters Committee"
+   },
+   {
+    "url": "https://newslit.org/",
+    "title": "The News Literacy Project",
+    "by": "News Literacy Project"
+   }
+  ],
+  "Writing the story": [
+   {
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/index.html",
+    "title": "Journalistic Writing",
+    "by": "Purdue OWL"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)",
+    "title": "Inverted pyramid (journalism)",
+    "by": "Wikipedia"
+   }
+  ],
+  "Doing it right": [
+   {
+    "url": "https://www.spj.org/spj-code-of-ethics/",
+    "title": "SPJ’s Code of Ethics",
+    "by": "Society of Professional Journalists"
+   },
+   {
+    "url": "https://ethics.npr.org/",
+    "title": "NPR ethics handbook",
+    "by": "NPR"
+   }
+  ]
+ },
+ "theater": {
+  "What theater is": [
+   {
+    "url": "https://en.wikipedia.org/wiki/History_of_theatre",
+    "title": "History of theatre",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.folger.edu/explore/shakespeares-works/",
+    "title": "Shakespeare's works",
+    "by": "Folger Shakespeare Library"
+   }
+  ],
+  "Acting": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Stanislavski%27s_system",
+    "title": "Stanislavski's system",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Improvisational_theatre",
+    "title": "Improvisational theatre",
+    "by": "Wikipedia"
+   }
+  ],
+  "Behind the scenes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Stage_management",
+    "title": "Stage management",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Blocking_(stage)",
+    "title": "Blocking (stage)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stage_lighting",
+    "title": "Stage lighting",
+    "by": "Wikipedia"
+   }
+  ],
+  "Making your own": [
+   {
+    "url": "https://www.folger.edu/explore/shakespeares-works/",
+    "title": "Shakespeare's works",
+    "by": "Folger Shakespeare Library"
+   },
+   {
+    "url": "https://www.copyright.gov/what-is-copyright/",
+    "title": "What is Copyright?",
+    "by": "US Copyright Office"
+   }
+  ]
+ },
+ "game-design": {
+  "What makes a game": [
+   {
+    "url": "https://en.wikipedia.org/wiki/MDA_framework",
+    "title": "MDA framework",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+    "title": "Flow (psychology)",
+    "by": "Wikipedia"
+   }
+  ],
+  "Designing": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Game_balance",
+    "title": "Game balance",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Level_(video_games)",
+    "title": "Level (video games)",
+    "by": "Wikipedia"
+   }
+  ],
+  "Building": [
+   {
+    "url": "https://scratch.mit.edu/",
+    "title": "Scratch",
+    "by": "MIT Scratch"
+   },
+   {
+    "url": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html",
+    "title": "Introduction to Godot",
+    "by": "Godot"
+   },
+   {
+    "url": "https://gameprogrammingpatterns.com/game-loop.html",
+    "title": "Game Loop",
+    "by": "Robert Nystrom"
+   }
+  ],
+  "Testing and sharing": [
+   {
+    "url": "https://gameaccessibilityguidelines.com/",
+    "title": "Game Accessibility Guidelines",
+    "by": "Game Accessibility Guidelines"
+   },
+   {
+    "url": "https://itch.io/",
+    "title": "itch.io, home of small games",
+    "by": "itch.io"
+   }
+  ]
+ },
+ "meteorology": {
+  "The air above us": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "title": "Atmosphere of Earth",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Coriolis_force",
+    "title": "Coriolis force",
+    "by": "Wikipedia"
+   }
+  ],
+  "Water in the sky": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+    "title": "List of cloud types",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Weather_front",
+    "title": "Weather front",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.weather.gov/arx/why_dewpoint_vs_humidity",
+    "title": "Dew Point vs Humidity",
+    "by": "National Weather Service"
+   }
+  ],
+  "Storms": [
+   {
+    "url": "https://www.weather.gov/safety/lightning",
+    "title": "Lightning Safety Tips and Resources",
+    "by": "National Weather Service"
+   },
+   {
+    "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+    "title": "Severe Weather 101: Tornado Basics",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://www.nhc.noaa.gov/aboutsshws.php",
+    "title": "Saffir-Simpson Hurricane Wind Scale",
+    "by": "NOAA"
+   }
+  ],
+  "Forecast and climate": [
+   {
+    "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+    "title": "What are El Nino and La Nina?",
+    "by": "NOAA"
+   },
+   {
+    "url": "https://science.nasa.gov/climate-change/evidence/",
+    "title": "Evidence",
+    "by": "NASA"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ensemble_forecasting",
+    "title": "Ensemble forecasting",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "differential-equations": {
+  "First steps": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations",
+    "title": "Basics of Differential Equations",
+    "by": "OpenStax Calculus 2"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods",
+    "title": "Direction Fields and Numerical Methods",
+    "by": "OpenStax Calculus 2"
+   },
+   {
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+    "title": "Differential Equations",
+    "by": "Lamar University"
+   }
+  ],
+  "First-order equations": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-3-separable-equations",
+    "title": "Separable Equations",
+    "by": "OpenStax Calculus 2"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation",
+    "title": "The Logistic Equation",
+    "by": "OpenStax Calculus 2"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-2/pages/4-5-first-order-linear-equations",
+    "title": "First-Order Linear Equations",
+    "by": "OpenStax Calculus 2"
+   }
+  ],
+  "Second-order equations": [
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/7-1-second-order-linear-equations",
+    "title": "Second-Order Linear Equations",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/7-2-nonhomogeneous-linear-equations",
+    "title": "Nonhomogeneous Linear Equations",
+    "by": "OpenStax Calculus 3"
+   },
+   {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/7-3-applications",
+    "title": "Applications",
+    "by": "OpenStax Calculus 3"
+   }
+  ],
+  "Systems and transforms": [
+   {
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/LaplaceIntro.aspx",
+    "title": "Differential Equations",
+    "by": "Lamar University"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations",
+    "title": "Lotka–Volterra equations",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Phase_plane",
+    "title": "Phase plane",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "african-history": {
+  "Beginnings and old kingdoms": [
+   {
+    "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "title": "Homo sapiens",
+    "by": "Smithsonian"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+    "title": "Kingdom of Aksum",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+    "title": "Kingdom of Kush",
+    "by": "Wikipedia"
+   }
+  ],
+  "Gold, books and ports": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "title": "Mali Empire",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+    "title": "Great Zimbabwe",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Swahili_coast",
+    "title": "Swahili coast",
+    "by": "Wikipedia"
+   }
+  ],
+  "Slavery and conquest": [
+   {
+    "url": "https://www.slavevoyages.org/",
+    "title": "SlaveVoyages",
+    "by": "SlaveVoyages"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+    "title": "Battle of Adwa",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
+    "title": "Berlin Conference",
+    "by": "Wikipedia"
+   }
+  ],
+  "Freedom and today": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Decolonisation_of_Africa",
+    "title": "Decolonisation of Africa",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apartheid",
+    "title": "Apartheid",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://ourworldindata.org/child-mortality",
+    "title": "Child and Infant Mortality",
+    "by": "Our World in Data"
+   }
+  ]
+ },
+ "everyday-law": {
+  "How law works": [
+   {
+    "url": "https://www.uscourts.gov/about-federal-courts/types-cases",
+    "title": "Types of Cases",
+    "by": "US Courts"
+   },
+   {
+    "url": "https://www.law.cornell.edu/wex/burden_of_proof",
+    "title": "burden of proof",
+    "by": "Cornell Law School"
+   }
+  ],
+  "Promises and money": [
+   {
+    "url": "https://www.law.cornell.edu/wex/contract",
+    "title": "contract",
+    "by": "Cornell Law School"
+   },
+   {
+    "url": "https://consumer.ftc.gov/articles/debt-collection-faqs",
+    "title": "Debt Collection FAQs",
+    "by": "FTC"
+   },
+   {
+    "url": "https://www.identitytheft.gov/",
+    "title": "IdentityTheft.gov",
+    "by": "FTC"
+   }
+  ],
+  "Work, home and the road": [
+   {
+    "url": "https://www.dol.gov/general/topic/youthlabor",
+    "title": "Youth & Young Worker Employment",
+    "by": "US Department of Labor"
+   },
+   {
+    "url": "https://www.eeoc.gov/youth",
+    "title": "Rights at Work for Young People",
+    "by": "EEOC"
+   },
+   {
+    "url": "https://www.law.cornell.edu/wex/landlord-tenant_law",
+    "title": "landlord-tenant law",
+    "by": "Cornell Law School"
+   }
+  ],
+  "Police, privacy and help": [
+   {
+    "url": "https://www.law.cornell.edu/wex/miranda_warning",
+    "title": "Miranda warning",
+    "by": "Cornell Law School"
+   },
+   {
+    "url": "https://www.lawhelp.org/",
+    "title": "LawHelp.org",
+    "by": "LawHelp"
+   },
+   {
+    "url": "https://takeitdown.ncmec.org/",
+    "title": "Take It Down",
+    "by": "NCMEC"
+   }
+  ]
+ },
+ "photography": {
+  "Seeing": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+    "title": "Rule of thirds",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+    "title": "Golden hour (photography)",
+    "by": "Wikipedia"
+   }
+  ],
+  "The camera": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Exposure_(photography)",
+    "title": "Exposure (photography)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Depth_of_field",
+    "title": "Depth of field",
+    "by": "Wikipedia"
+   }
+  ],
+  "Subjects": [
+   {
+    "url": "https://www.loc.gov/rr/print/list/128_migm.html",
+    "title": "Introduction - Dorothea Lange's \"Migrant Mother\" Photographs in the Farm Security Administration Collection",
+    "by": "Library of Congress"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Portrait_photography",
+    "title": "Portrait photography",
+    "by": "Wikipedia"
+   }
+  ],
+  "After the click": [
+   {
+    "url": "https://en.wikipedia.org/wiki/History_of_photography",
+    "title": "History of photography",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://creativecommons.org/share-your-work/cclicenses/",
+    "title": "Sharing Openly, Sharing Globally",
+    "by": "Creative Commons"
+   },
+   {
+    "url": "https://www.copyright.gov/engage/photographers/",
+    "title": "What Photographers Should Know about Copyright",
+    "by": "US Copyright Office"
+   }
+  ]
+ },
+ "asian-history": {
+  "Early India and China": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "title": "Indus Valley Civilisation",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ashoka",
+    "title": "Ashoka",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Qin_dynasty",
+    "title": "Qin dynasty",
+    "by": "Wikipedia"
+   }
+  ],
+  "Roads, faiths and golden ages": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Song_dynasty",
+    "title": "Song dynasty",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Silk_Road",
+    "title": "Silk Road",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hangul",
+    "title": "Hangul",
+    "by": "Wikipedia"
+   }
+  ],
+  "Great empires": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "title": "Mongol Empire",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "title": "Mughal Empire",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Edo_period",
+    "title": "Edo period",
+    "by": "Wikipedia"
+   }
+  ],
+  "The modern age": [
+   {
+    "url": "https://history.state.gov/milestones/1830-1860/opening-to-japan",
+    "title": "Milestones in the History of U.S. Foreign Relations",
+    "by": "history.state.gov"
+   },
+   {
+    "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+    "title": "Milestones in the History of U.S. Foreign Relations",
+    "by": "history.state.gov"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+    "title": "Partition of India",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "critical-thinking": {
+  "Arguments": [
+   {
+    "url": "https://plato.stanford.edu/entries/argument/",
+    "title": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://iep.utm.edu/val-snd/",
+    "title": "Validity and Soundness",
+    "by": "Internet Encyclopedia of Philosophy"
+   }
+  ],
+  "The tools of logic": [
+   {
+    "url": "https://en.wikipedia.org/wiki/De_Morgan%27s_laws",
+    "title": "De Morgan's laws",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Contraposition",
+    "title": "Contraposition",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Necessity_and_sufficiency",
+    "title": "Necessity and sufficiency",
+    "by": "Wikipedia"
+   }
+  ],
+  "Bad reasoning": [
+   {
+    "url": "https://iep.utm.edu/fallacy/",
+    "title": "Fallacies",
+    "by": "Internet Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/fallacies/",
+    "title": "Fallacies (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cognitive_bias",
+    "title": "Cognitive bias",
+    "by": "Wikipedia"
+   }
+  ],
+  "Thinking well in life": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation",
+    "title": "Correlation does not imply causation",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+    "title": "Base rate fallacy",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pre-mortem",
+    "title": "Pre-mortem",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "modern-physics": {
+  "Relativity": [
+   {
+    "url": "https://openstax.org/books/physics/pages/10-1-postulates-of-special-relativity",
+    "title": "Postulates of Special Relativity",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Time_dilation",
+    "title": "Time dilation",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.ligo.caltech.edu/page/what-are-gw",
+    "title": "What are Gravitational Waves?",
+    "by": "LIGO"
+   }
+  ],
+  "Quanta": [
+   {
+    "url": "https://openstax.org/books/physics/pages/21-2-einstein-and-the-photoelectric-effect",
+    "title": "Einstein and the Photoelectric Effect",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Photoelectric_effect",
+    "title": "Photoelectric effect",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+    "title": "Double-slit experiment",
+    "by": "Wikipedia"
+   }
+  ],
+  "The nucleus": [
+   {
+    "url": "https://openstax.org/books/physics/pages/22-4-nuclear-fission-and-fusion",
+    "title": "Nuclear Fission and Fusion",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://www.energy.gov/science/doe-explainsfusion-energy-science",
+    "title": "DOE Explains...Fusion Energy Science",
+    "by": "US Department of Energy"
+   },
+   {
+    "url": "https://www.epa.gov/radiation/radiation-basics",
+    "title": "Radiation Basics",
+    "by": "EPA"
+   }
+  ],
+  "Particles and open questions": [
+   {
+    "url": "https://openstax.org/books/physics/pages/23-2-quarks",
+    "title": "Quarks",
+    "by": "OpenStax Physics"
+   },
+   {
+    "url": "https://home.cern/science/physics/standard-model",
+    "title": "The Standard Model",
+    "by": "CERN"
+   },
+   {
+    "url": "https://home.cern/science/physics/antimatter",
+    "title": "Antimatter",
+    "by": "CERN"
+   },
+   {
+    "url": "https://science.nasa.gov/dark-matter/",
+    "title": "Dark Matter",
+    "by": "NASA"
+   }
+  ]
+ },
+ "graphic-design": {
+  "Seeing like a designer": [
+   {
+    "url": "https://edu.gcfglobal.org/en/beginning-graphic-design/fundamentals-of-design/1/",
+    "title": "Beginning Graphic Design",
+    "by": "GCFGlobal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Visual_hierarchy",
+    "title": "Visual hierarchy",
+    "by": "Wikipedia"
+   }
+  ],
+  "Type": [
+   {
+    "url": "https://edu.gcfglobal.org/en/beginning-graphic-design/typography/1/",
+    "title": "Beginning Graphic Design",
+    "by": "GCFGlobal"
+   },
+   {
+    "url": "https://practicaltypography.com/typography-in-ten-minutes.html",
+    "title": "Typography in ten minutes",
+    "by": "Practical Typography"
+   }
+  ],
+  "Color and space": [
+   {
+    "url": "https://edu.gcfglobal.org/en/beginning-graphic-design/color/1/",
+    "title": "Beginning Graphic Design",
+    "by": "GCFGlobal"
+   },
+   {
+    "url": "https://webaim.org/resources/contrastchecker/",
+    "title": "WebAIM: Contrast Checker",
+    "by": "WebAIM"
+   },
+   {
+    "url": "https://edu.gcfglobal.org/en/beginning-graphic-design/layout-and-composition/1/",
+    "title": "Beginning Graphic Design",
+    "by": "GCFGlobal"
+   }
+  ],
+  "Making real things": [
+   {
+    "url": "https://edu.gcfglobal.org/en/beginning-graphic-design/branding-and-identity/1/",
+    "title": "Beginning Graphic Design",
+    "by": "GCFGlobal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Swoosh",
+    "title": "Swoosh",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "italian": {
+  "First words": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_orthography",
+    "title": "Italian orthography",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wiktionary.org/wiki/Appendix:Italian_pronunciation",
+    "title": "Appendix:Italian pronunciation",
+    "by": "en.wiktionary.org"
+   }
+  ],
+  "People and things": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_grammar",
+    "title": "Italian grammar",
+    "by": "Wikipedia"
+   }
+  ],
+  "Every day": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_conjugation",
+    "title": "Italian conjugation",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_meal_structure",
+    "title": "Italian meal structure",
+    "by": "Wikipedia"
+   }
+  ],
+  "Out and about": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Italian_language",
+    "title": "Italian language",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Languages_of_Italy",
+    "title": "Languages of Italy",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "entrepreneurship": {
+  "Finding an idea": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/4-1-tools-for-creativity-and-innovation",
+    "title": "Tools for Creativity and Innovation",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/6-1-problem-solving-to-find-entrepreneurial-solutions",
+    "title": "Problem Solving to Find Entrepreneurial Solutions",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis",
+    "title": "How to start a small business",
+    "by": "US Small Business Administration"
+   }
+  ],
+  "Testing it": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup",
+    "title": "Launching the Imperfect Business: Lean Startup",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Minimum_viable_product",
+    "title": "Minimum viable product",
+    "by": "Wikipedia"
+   }
+  ],
+  "The money": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/9-1-overview-of-entrepreneurial-finance-and-accounting-strategies",
+    "title": "Overview of Entrepreneurial Finance and Accounting Strategies",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+    "title": "How to start a small business",
+    "by": "US Small Business Administration"
+   },
+   {
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+    "title": "Self-employed individuals tax center",
+    "by": "IRS"
+   }
+  ],
+  "Running it": [
+   {
+    "url": "https://openstax.org/books/entrepreneurship/pages/8-1-entrepreneurial-marketing-and-the-marketing-mix",
+    "title": "Entrepreneurial Marketing and the Marketing Mix",
+    "by": "OpenStax Entrepreneurship"
+   },
+   {
+    "url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+    "title": "Launch your small business",
+    "by": "US Small Business Administration"
+   },
+   {
+    "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+    "title": "What is a trademark?",
+    "by": "US Patent and Trademark Office"
+   }
+  ]
+ },
+ "public-health": {
+  "The health of everyone": [
+   {
+    "url": "https://www.cdcfoundation.org/what-public-health",
+    "title": "What Is Public Health?",
+    "by": "www.cdcfoundation.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "title": "1854 Broad Street cholera outbreak",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.who.int/health-topics/social-determinants-of-health",
+    "title": "Social determinants of health",
+    "by": "www.who.int"
+   }
+  ],
+  "Outbreaks": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Outbreak",
+    "title": "Disease outbreak",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+    "title": "How do vaccines work?",
+    "by": "www.who.int"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Herd_immunity",
+    "title": "Herd immunity",
+    "by": "Wikipedia"
+   }
+  ],
+  "Finding out": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sensitivity_and_specificity",
+    "title": "Sensitivity and specificity",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cohort_study",
+    "title": "Cohort study",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Prevalence",
+    "title": "Prevalence",
+    "by": "Wikipedia"
+   }
+  ],
+  "Better odds": [
+   {
+    "url": "https://988lifeline.org/",
+    "title": "988 Lifeline",
+    "by": "988 Lifeline"
+   },
+   {
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "title": "Antimicrobial resistance",
+    "by": "www.who.int"
+   },
+   {
+    "url": "https://www.nimh.nih.gov/health/statistics/mental-illness",
+    "title": "Mental Illness",
+    "by": "www.nimh.nih.gov"
+   }
+  ]
+ },
+ "architecture": {
+  "Reading a building": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vitruvius",
+    "title": "Vitruvius",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Architectural_drawing",
+    "title": "Architectural drawing",
+    "by": "Wikipedia"
+   }
+  ],
+  "How buildings stand": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Arch",
+    "title": "Arch",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reinforced_concrete",
+    "title": "Reinforced concrete",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vernacular_architecture",
+    "title": "Vernacular architecture",
+    "by": "Wikipedia"
+   }
+  ],
+  "A short history": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+    "title": "Pantheon, Rome",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gothic_architecture",
+    "title": "Gothic architecture",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bauhaus",
+    "title": "Bauhaus",
+    "by": "Wikipedia"
+   }
+  ],
+  "Designing your own": [
+   {
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "title": "2010 ADA Standards for Accessible Design",
+    "by": "www.ada.gov"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Passive_solar_building_design",
+    "title": "Passive solar building design",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "linguistics": {
+  "The science of language": [
+   {
+    "url": "https://www.linguisticsociety.org/what-linguistics",
+    "title": "LSA",
+    "by": "www.linguisticsociety.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Language_acquisition",
+    "title": "Language acquisition",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/american-sign-language",
+    "title": "What Is American Sign Language (ASL)?",
+    "by": "www.nidcd.nih.gov"
+   }
+  ],
+  "Sounds": [
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Phonetic_Alphabet",
+    "title": "International Phonetic Alphabet",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Phoneme",
+    "title": "Phoneme",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.ipachart.com/",
+    "title": "Interactive IPA Chart: hear the sounds of the International Phonetic Alphabet",
+    "by": "www.ipachart.com"
+   }
+  ],
+  "Words and sentences": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Morpheme",
+    "title": "Morpheme",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/pragmatics/",
+    "title": "Pragmatics (Stanford Encyclopedia of Philosophy)",
+    "by": "Stanford Encyclopedia of Philosophy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Syntax",
+    "title": "Syntax",
+    "by": "Wikipedia"
+   }
+  ],
+  "Language in the world": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Endangered_language",
+    "title": "Endangered language",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+    "title": "Great Vowel Shift",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Indo-European_languages",
+    "title": "Indo-European languages",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "anthropology": {
+  "Seeing people": [
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/1-introduction",
+    "title": "Ch. 1 Introduction - Introduction to Anthropology",
+    "by": "openstax.org"
+   },
+   {
+    "url": "https://openstax.org/books/introduction-anthropology/pages/2-4-participant-observation-and-interviewing",
+    "title": "2.4 Participant Observation and Interviewing - Introduction to Anthropology",
+    "by": "openstax.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Body_Ritual_among_the_Nacirema",
+    "title": "Nacirema",
+    "by": "Wikipedia"
+   }
+  ],
+  "Where we came from": [
+   {
+    "url": "https://humanorigins.si.edu/evidence/human-fossils/species",
+    "title": "Species",
+    "by": "Smithsonian"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lucy_(Australopithecus)",
+    "title": "Lucy (hominid)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jane_Goodall",
+    "title": "Jane Goodall",
+    "by": "Wikipedia"
+   }
+  ],
+  "Reading the ground": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating",
+    "title": "Radiocarbon dating",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Archaeology",
+    "title": "Archaeology",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+    "title": "Göbekli Tepe",
+    "by": "Wikipedia"
+   }
+  ],
+  "Ways of living": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kula_ring",
+    "title": "Kula ring",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Potlatch",
+    "title": "Potlatch",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rite_of_passage",
+    "title": "Rite of passage",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "middle-eastern-history": {
+  "Old lands": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fertile_Crescent",
+    "title": "Fertile Crescent",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "title": "Achaemenid Empire",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Early_Muslim_conquests",
+    "title": "Early Muslim conquests",
+    "by": "Wikipedia"
+   }
+  ],
+  "Learning and power": [
+   {
+    "url": "https://en.wikipedia.org/wiki/House_of_Wisdom",
+    "title": "House of Wisdom",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
+    "title": "Battle of Ain Jalut",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "title": "Ottoman Empire",
+    "by": "Wikipedia"
+   }
+  ],
+  "New borders": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tanzimat",
+    "title": "Tanzimat",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+    "title": "Armenian genocide",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+    "title": "The Avalon Project : Balfour Declaration November 2, 1917",
+    "by": "Yale University"
+   }
+  ],
+  "Our times": [
+   {
+    "url": "https://history.state.gov/milestones/1945-1952/arab-israeli-war",
+    "title": "Milestones in the History of U.S. Foreign Relations",
+    "by": "history.state.gov"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat",
+    "title": "1953 Iranian coup d'état",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arab_Spring",
+    "title": "Arab Spring",
+    "by": "Wikipedia"
+   }
+  ]
+ },
+ "electronics": {
+  "Current in a loop": [
+   {
+    "url": "https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law",
+    "title": "Voltage, Current, Resistance, and Ohm's Law",
+    "by": "learn.sparkfun.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits",
+    "title": "Series and parallel circuits",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+    "title": "Circuit Construction Kit: DC",
+    "by": "phet.colorado.edu"
+   }
+  ],
+  "Parts on the bench": [
+   {
+    "url": "https://learn.sparkfun.com/tutorials/resistors",
+    "title": "Resistors",
+    "by": "learn.sparkfun.com"
+   },
+   {
+    "url": "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+    "title": "Light-Emitting Diodes (LEDs)",
+    "by": "learn.sparkfun.com"
+   },
+   {
+    "url": "https://learn.sparkfun.com/tutorials/transistors",
+    "title": "Transistors",
+    "by": "learn.sparkfun.com"
+   }
+  ],
+  "Yes and no": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Logic_gate",
+    "title": "Logic gate",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)",
+    "title": "Flip-flop (electronics)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://learn.sparkfun.com/tutorials/analog-to-digital-conversion",
+    "title": "Analog to Digital Conversion",
+    "by": "learn.sparkfun.com"
+   }
+  ],
+  "Build things": [
+   {
+    "url": "https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard",
+    "title": "How to Use a Breadboard",
+    "by": "learn.sparkfun.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arduino",
+    "title": "Arduino",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter",
+    "title": "How to Use a Multimeter",
+    "by": "learn.sparkfun.com"
+   }
+  ]
+ },
+ "databases": {
+  "Tables and questions": [
+   {
+    "url": "https://sqlbolt.com/",
+    "title": "SQLBolt - Learn SQL",
+    "by": "sqlbolt.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Relational_database",
+    "title": "Relational database",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://www.sqlite.org/lang_select.html",
+    "title": "SELECT",
+    "by": "www.sqlite.org"
+   }
+  ],
+  "Counting and grouping": [
+   {
+    "url": "https://sqlbolt.com/lesson/select_queries_with_aggregates",
+    "title": "SQLBolt - Learn SQL",
+    "by": "sqlbolt.com"
+   },
+   {
+    "url": "https://www.w3schools.com/sql/sql_groupby.asp",
+    "title": "SQL GROUP BY Statement",
+    "by": "www.w3schools.com"
+   },
+   {
+    "url": "https://www.sqlite.org/lang_aggfunc.html",
+    "title": "Built-in Aggregate Functions",
+    "by": "www.sqlite.org"
+   }
+  ],
+  "Joining tables": [
+   {
+    "url": "https://sqlbolt.com/lesson/select_queries_with_joins",
+    "title": "SQLBolt - Learn SQL - SQL Lesson 6: Multi-table queries with JOINs",
+    "by": "sqlbolt.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Join_(SQL)",
+    "title": "Join (SQL)",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Foreign_key",
+    "title": "Foreign key",
+    "by": "Wikipedia"
+   }
+  ],
+  "Design and care": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "title": "Database normalization",
+    "by": "Wikipedia"
+   },
+   {
+    "url": "https://owasp.org/www-community/attacks/SQL_Injection",
+    "title": "SQL Injection",
+    "by": "OWASP"
+   },
+   {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "title": "SQL Injection Prevention",
+    "by": "OWASP"
+   }
+  ]
+ }
+}

@@ -1,0 +1,4042 @@
+{
+ "biology": {
+  "Cells": [
+   {
+    "id": "8IlzKri08kk",
+    "title": "Introduction to Cells: The Grand Cell Tour",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "Pxujitlv8wc",
+    "title": "Prokaryotic vs. Eukaryotic Cells (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "Ptmlvtei8hw",
+    "title": "Cell Transport",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Energy for life": [
+   {
+    "id": "qgVFkRn8f10",
+    "title": "Enzymes (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "CMiPYHNNg28",
+    "title": "Photosynthesis (UPDATED)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "eJ9Zjc-jdys",
+    "title": "Cellular Respiration (UPDATED)",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Genetics": [
+   {
+    "id": "oefAI2x2CQM",
+    "title": "Protein Synthesis: Transcription and Translation (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "ShEzlXZPpPM",
+    "title": "Mitosis (UPDATED 2026)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "I-sucvMV0Ng",
+    "title": "Meiosis (UPDATED 2026)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "i-0rSv6oxSY",
+    "title": "Monohybrids and the Punnett Square Guinea Pigs",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Evolution and ecology": [
+   {
+    "id": "7VM9YxmULuo",
+    "title": "Natural Selection",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "fI7IV3x-dGI",
+    "title": "Evolution",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "-oVavgmveyY",
+    "title": "Food Webs and Energy Pyramids: Bedrocks of Biodiversity",
+    "by": "Amoeba Sisters"
+   }
+  ]
+ },
+ "biology-honors": {
+  "Cells": [
+   {
+    "id": "L-osEc07vMs",
+    "title": "Osmosis and Water Potential (Updated)",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Energy for life": [
+   {
+    "id": "23ZzI6WZS28",
+    "title": "What is ATP?",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Genetics": [
+   {
+    "id": "qIGXTJLrLf8",
+    "title": "Dihybrid and Two-Trait Crosses",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "dN9SZHO6Wjg",
+    "title": "Punnett Squares and Sex-Linked Traits (UPDATED)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "YJHGfbW55l0",
+    "title": "Incomplete Dominance, Codominance, Polygenic Traits, and Epistasis!",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Evolution and ecology": [
+   {
+    "id": "7S4WMwesMts",
+    "title": "Hardy-Weinberg Equilibrium",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Gene regulation and biotechnology": [
+   {
+    "id": "h_1QLdtF8d0",
+    "title": "Gene Regulation and the Operon",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "a5jmdh9AnS4",
+    "title": "PCR (Polymerase Chain Reaction)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "ZDZUAleWX78",
+    "title": "Gel Electrophoresis",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "CDw4WPng2iE",
+    "title": "Genetic Engineering",
+    "by": "Amoeba Sisters"
+   }
+  ]
+ },
+ "chemistry": {
+  "Atoms and the periodic table": [
+   {
+    "id": "FSyAehMdpyI",
+    "title": "The Nucleus: Crash Course Chemistry #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "0RRVV4Diomg",
+    "title": "The Periodic Table: Crash Course Chemistry #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "rcKilE9CdaA",
+    "title": "The Electron: Crash Course Chemistry #5",
+    "by": "CrashCourse"
+   }
+  ],
+  "Bonding": [
+   {
+    "id": "QXT4OVM4vXI",
+    "title": "Atomic Hook-Ups - Types of Chemical Bonds: Crash Course Chemistry #22",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "PVL24HAesnc",
+    "title": "Polar & Non-Polar Molecules: Crash Course Chemistry #23",
+    "by": "CrashCourse"
+   }
+  ],
+  "Reactions and the mole": [
+   {
+    "id": "UL1jmJaUkaQ",
+    "title": "Stoichiometry - Chemistry for Massive Creatures: Crash Course Chemistry #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Rates, acids and energy": [
+   {
+    "id": "GqtUWyDR1fg",
+    "title": "Energy & Chemistry: Crash Course Chemistry #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "7qOFtL3VEBc",
+    "title": "Kinetics: Chemistry's Demolition Derby - Crash Course Chemistry #32",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "ANi709MYnWg",
+    "title": "Acid-Base Reactions in Solution: Crash Course Chemistry #8",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "chemistry-honors": {
+  "Atoms and the periodic table": [
+   {
+    "id": "cPDptc0wUYI",
+    "title": "Orbitals: Crash Course Chemistry #25",
+    "by": "CrashCourse"
+   }
+  ],
+  "Bonding": [
+   {
+    "id": "a8LF7JEb0IA",
+    "title": "Bonding Models and Lewis Structures: Crash Course Chemistry #24",
+    "by": "CrashCourse"
+   }
+  ],
+  "Rates, acids and energy": [
+   {
+    "id": "g5wNg_dKsYY",
+    "title": "Equilibrium: Crash Course Chemistry #28",
+    "by": "CrashCourse"
+   }
+  ],
+  "Gases and solutions": [
+   {
+    "id": "BxUS1K7xu30",
+    "title": "The Ideal Gas Law: Crash Course Chemistry #12",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "9h2f1Bjr0p4",
+    "title": "Solutions: Crash Course Chemistry #27",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "LS67vS10O5Y",
+    "title": "pH and pOH: Crash Course Chemistry #30",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "physics": {
+  "Motion": [
+   {
+    "id": "ZM8ECpBuQYE",
+    "title": "Motion in a Straight Line: Crash Course Physics #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "w3BhzYI6zXU",
+    "title": "Vectors and 2D Motion: Crash Course Physics #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "Forces": [
+   {
+    "id": "kKKM8Y-u7ds",
+    "title": "Newton's Laws: Crash Course Physics #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "fo_pmp5rtzo",
+    "title": "Friction: Crash Course Physics #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bpFK2VCRHUs",
+    "title": "Uniform Circular Motion: Crash Course Physics #7",
+    "by": "CrashCourse"
+   }
+  ],
+  "Energy and momentum": [
+   {
+    "id": "w4QFJb9a8vo",
+    "title": "Work, Energy, and Power: Crash Course Physics #9",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Y-QOfc2XqOk",
+    "title": "Collisions: Crash Course Physics #10",
+    "by": "CrashCourse"
+   }
+  ],
+  "Waves and electricity": [
+   {
+    "id": "TfYCnOvNnFU",
+    "title": "Traveling Waves: Crash Course Physics #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "HXOok3mfMLM",
+    "title": "Electric Current: Crash Course Physics #28",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "g-wjP1otQWI",
+    "title": "DC Resistors & Batteries: Crash Course Physics #29",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "physics-honors": {
+  "Energy and momentum": [
+   {
+    "id": "b-HZ1SZPaQw",
+    "title": "Torque: Crash Course Physics #12",
+    "by": "CrashCourse"
+   }
+  ],
+  "Waves and electricity": [
+   {
+    "id": "mdulzEfQXDE",
+    "title": "Electric Fields: Crash Course Physics #26",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "s94suB5uLWw",
+    "title": "Magnetism: Crash Course Physics #32",
+    "by": "CrashCourse"
+   }
+  ],
+  "Heat and light": [
+   {
+    "id": "tuSC0ObB-qY",
+    "title": "The Physics of Heat: Crash Course Physics #22",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "4i1MUWJoI0U",
+    "title": "Thermodynamics: Crash Course Physics #23",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Oh4m8Ees-3Q",
+    "title": "Geometric Optics: Crash Course Physics #38",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "IRBfpBPELmE",
+    "title": "Light Is Waves: Crash Course Physics #39",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "algebra": {
+  "Expressions and equations": [
+   {
+    "id": "7DPWeBszNSM",
+    "title": "How To Solve Linear Equations In Algebra",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Lines and systems": [
+   {
+    "id": "Ft2_QtXAnh8",
+    "title": "Linear Equations - Algebra",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "oKqtgz2eo-Y",
+    "title": "Solving Systems of Equations By Elimination & Substitution With 2 Variables",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Exponents and polynomials": [
+   {
+    "id": "kAOuvdxv7Wg",
+    "title": "Exponent Rules - Formulas and Equations",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "9MUDAr1PnlE",
+    "title": "Factoring Trinomials & Polynomials, Basic Introduction - Algebra",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Quadratics and growth": [
+   {
+    "id": "qwpxeaz2GBI",
+    "title": "Solving Quadratic Equations Using The Quadratic Formula & By Factoring - Algebra 2",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "algebra-honors": {
+  "Logarithms and sequences": [
+   {
+    "id": "Jtv9Lnf7Zw8",
+    "title": "Properties of Logarithms",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "fnhFneOz6n8",
+    "title": "Solving Logarithmic Equations",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "geometry": {
+  "Foundations": [
+   {
+    "id": "oeO8f0taQDA",
+    "title": "Lines, Rays, Line Segments, Points, Angles, Union & Intersection - Geometry Basic Introduction",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "e4o7X6LyX-I",
+    "title": "Parallel and Perpendicular Lines, Transversals, Alternate Interior Angles, Alternate Exterior Angles",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "kXcG6oYh3i8",
+    "title": "Geometry, Two Column Proofs of Angles - Addition, Substitution & Transitive Property",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Triangles": [
+   {
+    "id": "VXlFEilh-cw",
+    "title": "Triangle Similarity - AA SSS SAS & AAA Postulates, Proving Similar Triangles, Two Column Proofs",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "PUB0TaZ7bhA",
+    "title": "Trigonometry For Beginners!",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Circles and polygons": [
+   {
+    "id": "Fzaof9cX-PM",
+    "title": "Circles In Geometry, Basic Introduction - Circumference, Area, Arc Length, Inscribed Angles & Chords",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "OEzEo4XqzJQ",
+    "title": "How To Calculate The Interior Angles and Exterior Angles of a Regular Polygon",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Coordinates and solids": [
+   {
+    "id": "YDvUy5VYm9E",
+    "title": "Distance Formula",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "aEpkAtf2L54",
+    "title": "Volume of a Cylinder and Surface Area of a Cylinder",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "JN3LhO0YXw8",
+    "title": "Volume and Surface Area of a Cone & Lateral Area Formula- Basic Geometry",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "geometry-honors": {
+  "Circles and polygons": [
+   {
+    "id": "nd46bA9DKE0",
+    "title": "Circles, Angle Measures, Arcs, Central & Inscribed Angles, Tangents, Secants & Chords - Geometry",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "statistics": {
+  "Describing data": [
+   {
+    "id": "kn83BA7cRNM",
+    "title": "Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "R4yfNi_8Kqw",
+    "title": "Measures of Spread: Crash Course Statistics #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "hEWY6kkBdpo",
+    "title": "Charts Are Like Pasta - Data Visualization Part 1: Crash Course Statistics #5",
+    "by": "CrashCourse"
+   }
+  ],
+  "Relationships": [
+   {
+    "id": "GtV-VYdNt_g",
+    "title": "Correlation Doesn't Equal Causation: Crash Course Statistics #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "WWqE7YHR4Jc",
+    "title": "Regression: Crash Course Statistics #32",
+    "by": "CrashCourse"
+   }
+  ],
+  "Probability": [
+   {
+    "id": "OyddY7DlV58",
+    "title": "Probability Part 1: Rules and Patterns: Crash Course Statistics #13",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "rBjft49MAO8",
+    "title": "The Normal Distribution: Crash Course Statistics #19",
+    "by": "CrashCourse"
+   }
+  ],
+  "Drawing conclusions": [
+   {
+    "id": "Rf-fIpB4D50",
+    "title": "Sampling Methods and Bias with Surveys: Crash Course Statistics #10",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "yDEvXB6ApWc",
+    "title": "Confidence Intervals: Crash Course Statistics #20",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bf3egy7TQ2Q",
+    "title": "How P-Values Help Us Test Hypotheses: Crash Course Statistics #21",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "us-history": {
+  "Founding a nation": [
+   {
+    "id": "3EiSymRrKI4",
+    "title": "Who Won the American Revolution?: Crash Course US History #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bO7FQsCcbD8",
+    "title": "The Constitution, the Articles, and Federalism: Crash Course US History #8",
+    "by": "CrashCourse"
+   }
+  ],
+  "Expansion and Civil War": [
+   {
+    "id": "tkdF8pOFUfI",
+    "title": "War & Expansion: Crash Course US History #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "rY9zHNOjGrs",
+    "title": "The Civil War, Part I: Crash Course US History #20",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "GzTrKccmj_I",
+    "title": "The Civil War Part 2: Crash Course US History #21",
+    "by": "CrashCourse"
+   }
+  ],
+  "Industry and world wars": [
+   {
+    "id": "i0Q4zPR4G7M",
+    "title": "The Progressive Era: Crash Course US History #27",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "6bMq9Ek6jnA",
+    "title": "The New Deal: Crash Course US History #34",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Objoad6rG6U",
+    "title": "World War II Part 1: Crash Course US History #35",
+    "by": "CrashCourse"
+   }
+  ],
+  "Modern America": [
+   {
+    "id": "9C72ISMF_D0",
+    "title": "The Cold War: Crash Course US History #37",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "S64zRnnn4Po",
+    "title": "Civil Rights and the 1950s: Crash Course US History #39",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "2h4DkpFP_aw",
+    "title": "The Reagan Revolution: Crash Course US History #43",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "us-history-honors": {
+  "Industry and world wars": [
+   {
+    "id": "HofnGQwPgqs",
+    "title": "World War II Part 2 - The Homefront: Crash Course US History #36",
+    "by": "CrashCourse"
+   }
+  ],
+  "Modern America": [
+   {
+    "id": "Y2IcmLkuhG0",
+    "title": "The Cold War in Asia: Crash Course US History #38",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "world-history": {
+  "Early civilizations": [
+   {
+    "id": "Yocja_N5s1I",
+    "title": "The Agricultural Revolution: Crash Course World History #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "oPf27gAup9U",
+    "title": "The Roman Empire. Or Republic. Or...Which Was It?: Crash Course World History #10",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "8Nn5uqE3C9w",
+    "title": "Buddha and Ashoka: Crash Course World History #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "A connected world": [
+   {
+    "id": "vfe-eNq-Qyg",
+    "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "szxPar0BcMo",
+    "title": "Wait For It...The Mongols!: Crash Course World History #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "HQPA5oNpfM4",
+    "title": "The Columbian Exchange: Crash Course World History #23",
+    "by": "CrashCourse"
+   }
+  ],
+  "Revolutions": [
+   {
+    "id": "lTTvKwCylFY",
+    "title": "The French Revolution: Crash Course World History #29",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "zhL5DCizj5c",
+    "title": "Coal, Steam, and The Industrial Revolution: Crash Course World History #32",
+    "by": "CrashCourse"
+   }
+  ],
+  "The modern age": [
+   {
+    "id": "alJaltUmrGo",
+    "title": "Imperialism: Crash Course World History #35",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "_XPZQ0LAlR4",
+    "title": "Archdukes, Cynicism, and World War I: Crash Course World History #36",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "T_sGTspaF4Y",
+    "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "world-history-honors": {
+  "Revolutions": [
+   {
+    "id": "5A_o-nU5s2U",
+    "title": "Haitian Revolutions: Crash Course World History #30",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "economics": {
+  "Thinking like an economist": [
+   {
+    "id": "3ez10ADR_gM",
+    "title": "Intro to Economics: Crash Course Econ #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "NI9TLDIPVcs",
+    "title": "Specialization and Trade: Crash Course Economics #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "Markets": [
+   {
+    "id": "g9aDizJpd_s",
+    "title": "Supply and Demand: Crash Course Economics #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "3midaQqm7NM",
+    "title": "Marginal Analysis, Roller Coasters, Elasticity, and Van Gogh: Crash Course Economics #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "13JOGWzY8kE",
+    "title": "Market Failures, Taxes, and Subsidies: Crash Course Economics #21",
+    "by": "CrashCourse"
+   }
+  ],
+  "Money and the economy": [
+   {
+    "id": "d8uTB5XorBw",
+    "title": "Macroeconomics: Crash Course Economics #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "T8-85cZRI9o",
+    "title": "Inflation and Bubbles and Tulips: Crash Course Economics #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "1dq7mMort9o",
+    "title": "What's all the Yellen About? Monetary Policy and the Federal Reserve: Crash Course Economics #10",
+    "by": "CrashCourse"
+   }
+  ],
+  "Personal finance": [
+   {
+    "id": "Dugn51K_6WA",
+    "title": "Money and Finance: Crash Course Economics #11",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "psychology": {
+  "Studying the mind": [
+   {
+    "id": "hFV71QPvX2I",
+    "title": "Psychological Research: Crash Course Psychology #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "W4N-7AlzK7s",
+    "title": "The Chemical Mind: Crash Course Psychology #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "vHrmiy4W9C0",
+    "title": "Meet Your Master - Getting to Know Your Brain: Crash Course Psychology #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "Learning and memory": [
+   {
+    "id": "qG2SwE_6uVM",
+    "title": "How to Train a Brain: Crash Course Psychology #11",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bSycdIx-C48",
+    "title": "How We Make Memories: Crash Course Psychology #13",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "HVWbrNls-Kw",
+    "title": "Remembering and Forgetting: Crash Course Psychology #14",
+    "by": "CrashCourse"
+   }
+  ],
+  "Development and personality": [
+   {
+    "id": "8nz2dtv--ok",
+    "title": "The Growth of Knowledge: Crash Course Psychology #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "sUrV6oZ3zsk",
+    "title": "Measuring Personality: Crash Course Psychology #22",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "9hdSLiHaJz8",
+    "title": "The Power of Motivation: Crash Course Psychology #17",
+    "by": "CrashCourse"
+   }
+  ],
+  "People together": [
+   {
+    "id": "UGxGDdQnC1Y",
+    "title": "Social Influence: Crash Course Psychology #38",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "h6HLDV0T5Q8",
+    "title": "Social Thinking: Crash Course Psychology #37",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "wuhJ-GkRRQc",
+    "title": "Psychological Disorders: Crash Course Psychology #28",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "computer-science": {
+  "How computers work": [
+   {
+    "id": "1GSjbWt0c9M",
+    "title": "Representing Numbers and Letters with Binary: Crash Course Computer Science #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "FZGugFqdr60",
+    "title": "The Central Processing Unit (CPU): Crash Course Computer Science #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "zltgXvg6r3k",
+    "title": "Instructions & Programs: Crash Course Computer Science #8",
+    "by": "CrashCourse"
+   }
+  ],
+  "Algorithms": [
+   {
+    "id": "rL8X2mlNHPM",
+    "title": "Intro to Algorithms: Crash Course Computer Science #13",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "DuDz6B4cqVc",
+    "title": "Data Structures: Crash Course Computer Science #14",
+    "by": "CrashCourse"
+   }
+  ],
+  "Networks and security": [
+   {
+    "id": "AEaKrq3SpW8",
+    "title": "The Internet: Crash Course Computer Science #29",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bPVaOlJ6ln0",
+    "title": "Cybersecurity: Crash Course Computer Science #31",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "jhXCTbFnK8o",
+    "title": "Cryptography: Crash Course Computer Science #33",
+    "by": "CrashCourse"
+   }
+  ],
+  "Computing and society": [
+   {
+    "id": "z-EtmaFJieY",
+    "title": "Machine Learning & Artificial Intelligence: Crash Course Computer Science #34",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "python": {
+  "First steps": [
+   {
+    "id": "k9TUPpGqYTo",
+    "title": "Python Tutorial for Beginners 2: Strings - Working with Textual Data",
+    "by": "Corey Schafer"
+   },
+   {
+    "id": "khKv-8q7YmY",
+    "title": "Python Tutorial for Beginners 3: Integers and Floats - Working with Numeric Data",
+    "by": "Corey Schafer"
+   }
+  ],
+  "Decisions and loops": [
+   {
+    "id": "DZwmZ8Usvnk",
+    "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+    "by": "Corey Schafer"
+   },
+   {
+    "id": "6iF8Xb7Z3wQ",
+    "title": "Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops",
+    "by": "Corey Schafer"
+   }
+  ],
+  "Collections and functions": [
+   {
+    "id": "W8KRzm-HUcc",
+    "title": "Python Tutorial for Beginners 4: Lists, Tuples, and Sets",
+    "by": "Corey Schafer"
+   },
+   {
+    "id": "9Os0o3wzS_I",
+    "title": "Python Tutorial for Beginners 8: Functions",
+    "by": "Corey Schafer"
+   }
+  ],
+  "Building real programs": [
+   {
+    "id": "NIWwJbo-9_8",
+    "title": "Python Tutorial: Using Try/Except Blocks for Error Handling",
+    "by": "Corey Schafer"
+   }
+  ]
+ },
+ "algebra-2": {
+  "Functions and quadratics": [
+   {
+    "id": "bNQY0z76M5A",
+    "title": "Solving quadratic equations by completing the square | Algebra II | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "vRJqPo_zcnQ",
+    "title": "Imaginary Numbers - Basic Introduction",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Polynomials and rational functions": [
+   {
+    "id": "a5x4lwnvHM0",
+    "title": "How To Graph Polynomial Functions Using End Behavior, Multiplicity & Zeros",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "0gicD4STzpg",
+    "title": "Solving Radical Equations",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Exponentials and logarithms": [
+   {
+    "id": "mQTWzLpCcW0",
+    "title": "Introduction to Logarithms",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "e5nwJKUc3bA",
+    "title": "Exponential Growth and Decay Word Problems & Functions - Algebra & Precalculus",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Sequences and probability": [
+   {
+    "id": "XZJdyPkCxuE",
+    "title": "Arithmetic Sequences and Arithmetic Series - Basic Introduction",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "XJnIdRXUi7A",
+    "title": "Permutations and Combinations Tutorial",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "algebra-2-honors": {
+  "Sequences and probability": [
+   {
+    "id": "v9Evg2tBdRk",
+    "title": "Pascal's triangle for binomial expansion | Algebra II | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ],
+  "Matrices and conics": [
+   {
+    "id": "2spTnAiQg4M",
+    "title": "How To Multiply Matrices - Quick & Easy!",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "0A7RR0oy2ho",
+    "title": "Introduction to conic sections | Conic sections | Algebra II | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ]
+ },
+ "precalculus": {
+  "Trigonometric functions": [
+   {
+    "id": "1m9p9iubMLU",
+    "title": "Introduction to the unit circle | Trigonometry | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "Vw-RwPBWS8g",
+    "title": "Graphing Sine and Cosine Trig Functions With Transformations, Phase Shifts, Period - Domain & Range",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Trigonometric identities and triangles": [
+   {
+    "id": "m1OitPmkydY",
+    "title": "Trig Identities",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "9CGY0s-uCUE",
+    "title": "Law of Cosines, Finding Angles & Sides, SSS & SAS Triangles - Trigonometry",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Vectors and polar coordinates": [
+   {
+    "id": "WNuIhXo39_k",
+    "title": "Vector dot product and vector length | Vectors and spaces | Linear Algebra | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "aSdaT62ndYE",
+    "title": "Polar Coordinates Basic Introduction, Conversion to Rectangular, How to Plot Points, Negative R Valu",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Toward calculus": [
+   {
+    "id": "riXcZT2ICjA",
+    "title": "Introduction to limits | Limits | Differential Calculus | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ]
+ },
+ "precalculus-honors": {
+  "Trigonometric identities and triangles": [
+   {
+    "id": "VMAMARmmDac",
+    "title": "Solving Trigonometric Equations Using Identities, Multiple Angles, By Factoring, General Solution",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Vectors and polar coordinates": [
+   {
+    "id": "QaN_3TytT_U",
+    "title": "Parametric Equations",
+    "by": "Professor Dave Explains"
+   }
+  ],
+  "Toward calculus": [
+   {
+    "id": "wblW_M_HVQ8",
+    "title": "Proof by induction | Sequences, series and induction | Precalculus | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ]
+ },
+ "calculus": {
+  "Limits and derivatives": [
+   {
+    "id": "WUvTyaaNkzM",
+    "title": "The essence of calculus",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "9vKqVkMQHKk",
+    "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "YG15m2VwSjA",
+    "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Using derivatives": [
+   {
+    "id": "qb40J4N1fa4",
+    "title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "q1U6AmIa_uQ",
+    "title": "Optimization Problems in Calculus",
+    "by": "Professor Dave Explains"
+   }
+  ],
+  "Integrals": [
+   {
+    "id": "rfG8ce4nNh0",
+    "title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "sdYdnpYn-1o",
+    "title": "How To Integrate Using U-Substitution",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ],
+  "Using integrals": [
+   {
+    "id": "SAHSVg7Jw_A",
+    "title": "Disk & Washer Method - Calculus",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "C7nuJcJriWM",
+    "title": "Separable First Order Differential Equations - Basic Introduction",
+    "by": "The Organic Chemistry Tutor"
+   }
+  ]
+ },
+ "statistics-honors": {
+  "Going further with inference": [
+   {
+    "id": "WR0nMTr6uOo",
+    "title": "The Binomial Distribution: Crash Course Statistics #15",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "rBjft49MAO8",
+    "title": "The Normal Distribution: Crash Course Statistics #19",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "7_cs1YlZoug",
+    "title": "Chi-Square Tests: Crash Course Statistics #29",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "human-geography": {
+  "Thinking like a geographer": [
+   {
+    "id": "kIID5FDi2JQ",
+    "title": "Why all world maps are wrong",
+    "by": "Vox"
+   }
+  ],
+  "Population and migration": [
+   {
+    "id": "JpAiBg0hrfQ",
+    "title": "How Populations Grow and Change: Crash Course Geography #33",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5Z55k7CqZ0c",
+    "title": "Where and Why Do People Move? Crash Course Geography #32",
+    "by": "CrashCourse"
+   }
+  ],
+  "Culture": [
+   {
+    "id": "QJmF8E_UQUQ",
+    "title": "How Does Language Move? Crash Course Geography #30",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "4SWe3bFYcOA",
+    "title": "How Did Religion Spread Along the Silk Road? Crash Course Geography #31",
+    "by": "CrashCourse"
+   }
+  ],
+  "Political geography": [
+   {
+    "id": "CgaZGbzFK1s",
+    "title": "What are the Patterns of Border Conflicts? Crash Course Geography #37",
+    "by": "CrashCourse"
+   }
+  ],
+  "Farming and rural land": [
+   {
+    "id": "xx_Cu7Le3ZY",
+    "title": "How Do We Produce Food? Crash Course Geography #43",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "dRd9CloivY8",
+    "title": "Why is There Uneven Access to Food? Crash Course Geography #42",
+    "by": "CrashCourse"
+   }
+  ],
+  "Cities": [
+   {
+    "id": "hDaW8KIeTNw",
+    "title": "How Are Cities Organized? Crash Course Geography #46",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "iFPokf8mwPk",
+    "title": "What is Urban Planning? Crash Course Geography #47",
+    "by": "CrashCourse"
+   }
+  ],
+  "Industry and development": [
+   {
+    "id": "gzYzmbQYTI4",
+    "title": "What is a \"Developed\" Country? Crash Course Geography #40",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "government": {
+  "Foundations": [
+   {
+    "id": "0bf3CwYCxXw",
+    "title": "Separation of Powers and Checks and Balances: Crash Course Government and Politics #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "J0gosGXSgsI",
+    "title": "Federalism: Crash Course Government and Politics #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "The three branches": [
+   {
+    "id": "66f4-NKEYz4",
+    "title": "How a Bill Becomes a Law: Crash Course Government and Politics #9",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5vnuFJSMYkY",
+    "title": "How Presidents Govern: Crash Course Government and Politics #14",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "7sualy8OiKk",
+    "title": "Supreme Court of the United States Procedures: Crash Course Government and Politics #20",
+    "by": "CrashCourse"
+   }
+  ],
+  "Rights and liberties": [
+   {
+    "id": "Zeeq0qaEaLw",
+    "title": "Freedom of Speech: Crash Course Government and Politics #25",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "qKK5KVI9_Q8",
+    "title": "Equal Protection: Crash Course Government and Politics #29",
+    "by": "CrashCourse"
+   }
+  ],
+  "Taking part": [
+   {
+    "id": "W9H3gvnN468",
+    "title": "Does your vote count? The Electoral College explained - Christina Greer",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "VEmOUHxessE",
+    "title": "Political Parties: Crash Course Government and Politics #40",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "bOvBA7oIIgc",
+    "title": "Interest Groups: Crash Course Government and Politics #42",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "european-history": {
+  "Renaissance and Reformation": [
+   {
+    "id": "tecocKSclwc",
+    "title": "Florence and the Renaissance: Crash Course European History #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "1o8oIELbNxE",
+    "title": "Luther and the Protestant Reformation: Crash Course World History #218",
+    "by": "CrashCourse"
+   }
+  ],
+  "Kings, science and Enlightenment": [
+   {
+    "id": "NnoFj2cMRLY",
+    "title": "The Enlightenment: Crash Course European History #18",
+    "by": "CrashCourse"
+   }
+  ],
+  "Revolution and industry": [
+   {
+    "id": "5fJl_ZX91l0",
+    "title": "The French Revolution: Crash Course European History #21",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "zjK7PWmRRyg",
+    "title": "The Industrial Revolution: Crash Course European History #24",
+    "by": "CrashCourse"
+   }
+  ],
+  "War and recovery": [
+   {
+    "id": "KGlmlSTn-eM",
+    "title": "The Roads to World War I: Crash Course European History #32",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Hs_JMydrxZM",
+    "title": "World War II: Crash Course European History #38",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "-rkIqtV07HE",
+    "title": "Post-War Rebuilding and the Cold War: Crash Course European History #41",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "web-development": {
+  "Pages with HTML": [
+   {
+    "id": "ok-plXXHlWw",
+    "title": "HTML in 100 Seconds",
+    "by": "Fireship"
+   },
+   {
+    "id": "BvJYXl2ywUE",
+    "title": "Introduction to HTML || Your First Web Page || Part 1",
+    "by": "Web Dev Simplified"
+   }
+  ],
+  "Style with CSS": [
+   {
+    "id": "OEV8gMkCHXQ",
+    "title": "CSS in 100 Seconds",
+    "by": "Fireship"
+   },
+   {
+    "id": "fYq5PXgSsbE",
+    "title": "Learn Flexbox in 15 Minutes",
+    "by": "Web Dev Simplified"
+   }
+  ],
+  "Behavior with JavaScript": [
+   {
+    "id": "DHjqpvDnNGE",
+    "title": "JavaScript in 100 Seconds",
+    "by": "Fireship"
+   },
+   {
+    "id": "y17RuWkWdn8",
+    "title": "Learn DOM Manipulation In 18 Minutes",
+    "by": "Web Dev Simplified"
+   }
+  ],
+  "Building something real": [
+   {
+    "id": "cuEtnrL9-H0",
+    "title": "Learn Fetch API In 6 Minutes",
+    "by": "Web Dev Simplified"
+   },
+   {
+    "id": "guvsH5OFizE",
+    "title": "The World Wide Web: Crash Course Computer Science #30",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "cybersecurity": {
+  "Security basics": [
+   {
+    "id": "bPVaOlJ6ln0",
+    "title": "Cybersecurity: Crash Course Computer Science #31",
+    "by": "CrashCourse"
+   }
+  ],
+  "Protecting accounts": [
+   {
+    "id": "_GzE99AmAQU",
+    "title": "Hackers & Cyber Attacks: Crash Course Computer Science #32",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "8ZtInClXe1Q",
+    "title": "How NOT to Store Passwords! - Computerphile",
+    "by": "Computerphile"
+   }
+  ],
+  "Networks and secrets": [
+   {
+    "id": "jhXCTbFnK8o",
+    "title": "Cryptography: Crash Course Computer Science #33",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "GSIDS_lvRv4",
+    "title": "Public Key Cryptography - Computerphile",
+    "by": "Computerphile"
+   }
+  ],
+  "Thinking like a defender": [
+   {
+    "id": "ciNHn38EyRc",
+    "title": "Running an SQL Injection Attack - Computerphile",
+    "by": "Computerphile"
+   }
+  ]
+ },
+ "artificial-intelligence": {
+  "What AI is": [
+   {
+    "id": "a0_lo_GDcFw",
+    "title": "What Is Artificial Intelligence? Crash Course AI #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "How machines learn": [
+   {
+    "id": "4qVRBYAdLAo",
+    "title": "Supervised Learning: Crash Course AI #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "aircAruvnKk",
+    "title": "But what is a neural network? | Deep learning chapter 1",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Language and images": [
+   {
+    "id": "LPZh9BOjkQs",
+    "title": "Large Language Models explained briefly",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "oi0JXuL19TA",
+    "title": "Natural Language Processing: Crash Course AI #7",
+    "by": "CrashCourse"
+   }
+  ],
+  "AI and people": [
+   {
+    "id": "gV0_raKR2UQ",
+    "title": "Algorithmic Bias and Fairness: Crash Course AI #18",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "earth-science": {
+  "Rocks and minerals": [
+   {
+    "id": "lT_QAkL6lj0",
+    "title": "The Rock Episode: Crash Course Geology #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "ZLc9udbCaeI",
+    "title": "The Mystery Behind Earth’s Missing Rocks: Crash Course Geology #16",
+    "by": "CrashCourse"
+   }
+  ],
+  "The moving Earth": [
+   {
+    "id": "krXXSCb_P9Y",
+    "title": "What is Plate Tectonics: Crash Course Geology #10",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "XnMKKwOHngM",
+    "title": "Earth's interior, plate tectonics and the rock cycle",
+    "by": "Aida Awad"
+   }
+  ],
+  "Water and land": [
+   {
+    "id": "xDll-p5g2EQ",
+    "title": "How Water Shapes the Land: Crash Course Geology #9",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "pmF41T52nJs",
+    "title": "What is Weathering? Crash Course Geography #22",
+    "by": "CrashCourse"
+   }
+  ],
+  "Weather and climate": [
+   {
+    "id": "11ZI9aqurfA",
+    "title": "What Does the Atmosphere Do? Crash Course Geography #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "tMwFNMfjFuU",
+    "title": "What is Climate Change? Crash Course Geography #14",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "environmental-science": {
+  "How ecosystems work": [
+   {
+    "id": "v6ubvEJ3KGM",
+    "title": "Ecosystem Ecology: Links in the Chain - Crash Course Ecology #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "leHy-Y_8nRs",
+    "title": "Nitrogen & Phosphorus Cycles: Always Recycle! Part 2 - Crash Course Ecology #9",
+    "by": "CrashCourse"
+   }
+  ],
+  "Populations and biodiversity": [
+   {
+    "id": "RBOsqmBQBQk",
+    "title": "Population Ecology: The Texas Mosquito Mystery - Crash Course Ecology #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Kaeyr5-O2eU",
+    "title": "Conservation and Restoration Ecology: Crash Course Ecology #12",
+    "by": "CrashCourse"
+   }
+  ],
+  "Using Earth's resources": [
+   {
+    "id": "9PFhrpyWV-w",
+    "title": "What is Climate Change?: Crash Course Climate & Energy #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "Pollution and climate": [
+   {
+    "id": "kdDSRRCKMiI",
+    "title": "Pollution: Crash Course Ecology #11",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Y1mPWVzaGQY",
+    "title": "What is Climate Change?: Crash Course Biology #8",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "astronomy": {
+  "The sky from Earth": [
+   {
+    "id": "AQ5vty8f9Xc",
+    "title": "Moon Phases: Crash Course Astronomy #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "0rHUDWjR5gg",
+    "title": "Introduction to Astronomy: Crash Course Astronomy #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "The solar system": [
+   {
+    "id": "mCzchPx3yF8",
+    "title": "The Moon: Crash Course Astronomy #12",
+    "by": "CrashCourse"
+   }
+  ],
+  "Galaxies and the universe": [
+   {
+    "id": "9W3RsaWuCuE",
+    "title": "Dark Matter: Crash Course Astronomy #41",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "jDF-N3A60DE",
+    "title": "Deep Time: Crash Course Astronomy #45",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "anatomy": {
+  "How the body is organized": [
+   {
+    "id": "uBGl2BujkPQ",
+    "title": "Introduction to Anatomy & Physiology: Crash Course Anatomy & Physiology #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "i5tR3csCWYo",
+    "title": "Tissues, Part 1: Crash Course Anatomy & Physiology #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "Support, movement and control": [
+   {
+    "id": "Ktv-CaOt6UQ",
+    "title": "Muscles, Part 1 - Muscle Cells: Crash Course Anatomy & Physiology #21",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "I80Xx7pA9hQ",
+    "title": "Muscles, Part 2 - Organismal Level: Crash Course Anatomy & Physiology #22",
+    "by": "CrashCourse"
+   }
+  ],
+  "Transport and defense": [
+   {
+    "id": "X9ZZ6tcxArI",
+    "title": "The Heart, Part 1 - Under Pressure: Crash Course Anatomy & Physiology #25",
+    "by": "CrashCourse"
+   }
+  ],
+  "Fuel, balance and new life": [
+   {
+    "id": "yIoTRGfcMqM",
+    "title": "Digestive System, Part 1: Crash Course Anatomy & Physiology #33",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "pqgcEIaXGME",
+    "title": "Digestive System, Part 2: Crash Course Anatomy & Physiology #34",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "writing": {
+  "Sentences that work": [
+   {
+    "id": "nYc0rzqiQQE",
+    "title": "Run-On Sentences and How To Fix Them | English Writing Essentials and Grammar",
+    "by": "Sparkle English"
+   },
+   {
+    "id": "mQfJdhyeQfU",
+    "title": "Run-On Sentences and Comma Splices",
+    "by": "Sprk: Free English Exercises"
+   }
+  ],
+  "Building an essay": [
+   {
+    "id": "m5jYOR3IccA",
+    "title": "Tutorial: How to Write a Thesis Statement",
+    "by": "Catlin Tucker"
+   },
+   {
+    "id": "TotaRoYh60Y",
+    "title": "How To Write An Essay: Thesis Statements",
+    "by": "Ariel Bissett"
+   }
+  ],
+  "Research and revision": [
+   {
+    "id": "_MwAHsgABHk",
+    "title": "How to Paraphrase",
+    "by": "Write to the Top"
+   }
+  ]
+ },
+ "literature": {
+  "How stories are built": [
+   {
+    "id": "MSYw502dJNY",
+    "title": "How and Why We Read: Crash Course English Literature #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "Meaning": [
+   {
+    "id": "SyyrwoCec1k",
+    "title": "Don't Reanimate Corpses! Frankenstein Part 1: Crash Course Literature 205",
+    "by": "CrashCourse"
+   }
+  ],
+  "Poetry": [
+   {
+    "id": "R4WwhOdk_Eg",
+    "title": "Before I Got My Eye Put Out - The Poetry of Emily Dickinson: Crash Course English Literature #8",
+    "by": "CrashCourse"
+   }
+  ],
+  "Drama and writing about books": [
+   {
+    "id": "I4kz-C7GryY",
+    "title": "Of Pentameter & Bear Baiting - Romeo & Juliet Part 1: Crash Course English Literature #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "9J4hoAatGRQ",
+    "title": "Love or Lust? Romeo and Juliet Part 2: Crash Course English Literature #3",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "spanish": {
+  "Describing your world": [
+   {
+    "id": "zsmo4wpqUQ0",
+    "title": "Ser vs Estar: The Complete Guide",
+    "by": "The Language Tutor - Spanish"
+   },
+   {
+    "id": "0e1rrs2ofvI",
+    "title": "Ser vs Estar vs Tener: All the Ways to Say “I am” in Spanish |  Spanish Basics Series",
+    "by": "Spanish Academy TV"
+   }
+  ],
+  "Doing things": [
+   {
+    "id": "gBuls8iWev4",
+    "title": "Learn how to Conjugate Regular Spanish verbs in the present, past, and future tenses!",
+    "by": "7 Minute Language School"
+   }
+  ],
+  "Talking about yesterday, and getting around": [
+   {
+    "id": "khZEDEhl3AI",
+    "title": "Spanish Preterite Tense | Basic Spanish 101",
+    "by": "Abbie Venables"
+   },
+   {
+    "id": "0NagrK6KlmY",
+    "title": "Preterite Tense w/ AR Verbs | Spanish for Beginners",
+    "by": "AIB"
+   }
+  ]
+ },
+ "personal-finance": {
+  "Earning and spending": [
+   {
+    "id": "3HTa9FKSurs",
+    "title": "Introduction to Budgeting - Why Budgets Matter",
+    "by": "Miacademy & MiaPrep Learning Channel"
+   }
+  ]
+ },
+ "how-to-study": {
+  "Better notes and reading": [
+   {
+    "id": "E7CwqNHn_Ns",
+    "title": "Taking Notes: Crash Course Study Skills #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Qz0nsfNO1gI",
+    "title": "Reading Assignments: Study Skills Crash Course Summary Series 2 of 9",
+    "by": "Dr Hugo Lau"
+   }
+  ],
+  "Tests and staying well": [
+   {
+    "id": "t-9cqaRJMP4",
+    "title": "Test Anxiety: Crash Course Study Skills #8",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "art-history": {
+  "Learning to look": [
+   {
+    "id": "YHcX_nuyQPc",
+    "title": "How to Look at Art: Crash Course Art History #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "t6Wc7OMks4U",
+    "title": "Why We Study Art: Crash Course Art History #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "The ancient world": [
+   {
+    "id": "mg_nWfowndc",
+    "title": "Mummies and Sarcophagi - SMART ART HISTORY #3",
+    "by": "Muse Kits"
+   }
+  ],
+  "Faith and rebirth": [
+   {
+    "id": "_4b6f0lr-SA",
+    "title": "Art History Terms: Linear Perspective || Art Technique",
+    "by": "Accessible Art History"
+   }
+  ],
+  "The modern world": [
+   {
+    "id": "DQLwVtb8kDo",
+    "title": "Impressionism Crash Course",
+    "by": "Rteacha"
+   }
+  ]
+ },
+ "music-theory": {
+  "Reading music": [
+   {
+    "id": "JFaKNR7eeJk",
+    "title": "How To Read Music - For Beginners",
+    "by": "Piano Keyboard Guide"
+   },
+   {
+    "id": "a7K2JozRlFs",
+    "title": "Learning to Read Music: Treble Clef Lines and Spaces",
+    "by": "Music with Ms. Watson"
+   }
+  ],
+  "Scales and keys": [
+   {
+    "id": "itXflZ3DqOo",
+    "title": "Major Scales (Using the Circle of 5ths) - Music Theory",
+    "by": "AI Theory Guy"
+   },
+   {
+    "id": "AJuUmJfzTgE",
+    "title": "Music Theory Lesson - Major Keys, Key Signatures & Scales in Circle of Fifths Order",
+    "by": "Piano Keyboard Guide"
+   }
+  ],
+  "Harmony": [
+   {
+    "id": "5L2cd8xVg4M",
+    "title": "14. Circle of Fifths for Triads",
+    "by": "Jason Zac - Nathaniel School of Music"
+   }
+  ]
+ },
+ "sociology": {
+  "Culture and becoming a person": [
+   {
+    "id": "K-RvJQxqVQc",
+    "title": "Socialization: Crash Course Sociology #14",
+    "by": "CrashCourse"
+   }
+  ],
+  "Groups and rules": [
+   {
+    "id": "BGq9zW9w3Fw",
+    "title": "Deviance: Crash Course Sociology #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "06IS_X7hWWI",
+    "title": "Theory & Deviance: Crash Course Sociology #19",
+    "by": "CrashCourse"
+   }
+  ],
+  "Inequality and change": [
+   {
+    "id": "SlkIKCMt-Fs",
+    "title": "Social Stratification: Crash Course Sociology #21",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Yb1_4FPtzrI",
+    "title": "Gender Stratification: Crash Course Sociology #32",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "java": {
+  "Getting started": [
+   {
+    "id": "xNwpuQu8ers",
+    "title": "Learn Java in 16 Minutes: A beginners guide to programming",
+    "by": "Ominous Dev"
+   }
+  ],
+  "Decisions and loops": [
+   {
+    "id": "GcsFMrXXGmI",
+    "title": "Java Tutorial: Variables, Operators, If-Statements, Loops, Arrays",
+    "by": "CodingNomads"
+   },
+   {
+    "id": "t6gmQaTMTtM",
+    "title": "Java while loop 🔄",
+    "by": "Bro Code"
+   }
+  ],
+  "Collections and algorithms": [
+   {
+    "id": "wsTSREgCE5E",
+    "title": "Learn Java arraylists in 9 minutes! 📃",
+    "by": "Bro Code"
+   },
+   {
+    "id": "ubMYBnwvTwk",
+    "title": "Java Tutorial #17: Recursion",
+    "by": "Professor Hank Stalica"
+   }
+  ]
+ },
+ "data-science": {
+  "Working with data": [
+   {
+    "id": "gv21CnLhEsE",
+    "title": "Python Pandas in 3 Hours - Core Foundations & Data Analysis Full Course",
+    "by": "Alpha Brains Courses"
+   }
+  ],
+  "Seeing patterns": [
+   {
+    "id": "E91bGT9BjYk",
+    "title": "How to spot a misleading graph - Lea Gaslowitz",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "sxYrzzy3cq8",
+    "title": "How statistics can be misleading - Mark Liddell",
+    "by": "TED-Ed"
+   }
+  ],
+  "Drawing conclusions": [
+   {
+    "id": "BCGFul1FEAQ",
+    "title": "Correlation vs Causation | Data Science Interview Questions and Answers | Statistics",
+    "by": "Grab N Go Info"
+   },
+   {
+    "id": "emb6EoIDcnw",
+    "title": "Data Ready Part 6: Correlation, Causation & Misleading Data",
+    "by": "Georgia State University Library"
+   }
+  ]
+ },
+ "french": {
+  "Talking about yesterday, and getting around": [
+   {
+    "id": "Eu9LgpItHR0",
+    "title": "How to build the PASSÉ COMPOSÉ // French conjugation Course // Lesson 20",
+    "by": "The perfect French with Dylane"
+   },
+   {
+    "id": "iUBHlOT48w0",
+    "title": "How to build the PASSÉ COMPOSÉ with ÊTRE // French conjugation course // Lesson 22",
+    "by": "The perfect French with Dylane"
+   }
+  ]
+ },
+ "health": {
+  "Mind and feelings": [
+   {
+    "id": "v-t1Z5-oPtU",
+    "title": "How stress affects your body - Sharon Horesh Bergquist",
+    "by": "TED-Ed"
+   }
+  ],
+  "Avoiding harm": [
+   {
+    "id": "4qktejtk1Xc",
+    "title": "Tracking the journey of vaccines | Catharine Young",
+    "by": "TED Archive"
+   },
+   {
+    "id": "j1ExB8yCxc8",
+    "title": "Hands-Only CPR  Video",
+    "by": "OfficialGoRed4Women"
+   }
+  ],
+  "Taking care of your body": [
+   {
+    "id": "G0Zj_InJ4BQ",
+    "title": "Sleepy teens: A public health epidemic | Wendy Troxel | TEDxManhattanBeach",
+    "by": "TEDx Talks"
+   }
+  ]
+ },
+ "philosophy": {
+  "Thinking clearly": [
+   {
+    "id": "1A_CAkYt3GY",
+    "title": "What is Philosophy?: Crash Course Philosophy #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "NKEhdsnKKHs",
+    "title": "How to Argue - Philosophical Reasoning: Crash Course Philosophy #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "Knowledge and reality": [
+   {
+    "id": "MLKrmw906TM",
+    "title": "Cartesian Skepticism - Neo, Meet Rene: Crash Course Philosophy #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5C-s4JrymKM",
+    "title": "Locke, Berkeley, & Empiricism: Crash Course Philosophy #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "3SJROTXnmus",
+    "title": "Where Does Your Mind Reside?: Crash Course Philosophy #22",
+    "by": "CrashCourse"
+   }
+  ],
+  "Right and wrong": [
+   {
+    "id": "-a739VjqdSI",
+    "title": "Utilitarianism: Crash Course Philosophy #36",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "8bIys6JoEDw",
+    "title": "Kant & Categorical Imperatives: Crash Course Philosophy #35",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "PrvtOWEXDIQ",
+    "title": "Aristotle & Virtue Theory: Crash Course Philosophy #38",
+    "by": "CrashCourse"
+   }
+  ],
+  "Living together": [
+   {
+    "id": "H0CTHVCkm90",
+    "title": "What Is Justice?: Crash Course Philosophy #40",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "vCGtkDzELAI",
+    "title": "Determinism vs Free Will: Crash Course Philosophy #24",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "D5sknLy7Smo",
+    "title": "Poverty & Our Response to It: Crash Course Philosophy #44",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "marine-biology": {
+  "The living ocean": [
+   {
+    "id": "QUW_Zv_jJb8",
+    "title": "How big is the ocean? - Scott Gass",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "p4pWafuvdrY",
+    "title": "How do ocean currents work? - Jennifer Verduin",
+    "by": "TED-Ed"
+   }
+  ],
+  "From plankton to whales": [
+   {
+    "id": "xFQ_fO2D7f0",
+    "title": "The Secret Life of Plankton",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "svlEfxTyJQE",
+    "title": "Why are sharks so awesome? - Tierney Thys",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "cpJlQo_65Ko",
+    "title": "How squids outsmart their predators - Carly Anne York",
+    "by": "TED-Ed"
+   }
+  ],
+  "Places full of life": [
+   {
+    "id": "rI9yUJl00Ik",
+    "title": "The big-beaked, rock-munching fish that protect coral reefs - Mike Gil",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "5jPCAlE0z7I",
+    "title": "The magical forest realm hiding at the bottom of the ocean - Luka Seamus Wright and Salomé Buglass",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "U69LIr0OrNc",
+    "title": "The otherworldly creatures in the ocean's deepest depths - Lidia Lins",
+    "by": "TED-Ed"
+   }
+  ],
+  "People and the ocean": [
+   {
+    "id": "WNdR808jMSA",
+    "title": "Will the ocean ever run out of fish? - Ayana Elizabeth Johnson and Jennifer Jacquet",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "TPmlD6demPk",
+    "title": "Conserving our spectacular, vulnerable coral reefs - Joshua Drew",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "world-religions": {
+  "Studying religion": [
+   {
+    "id": "2RVSmLxyDpM",
+    "title": "What Even IS a Religion?: Crash Course Religions #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "kQ5gjVX4mS0",
+    "title": "What Does Ritual Have to Do with Religion?: Crash Course Religions #15",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "52dfLZFY_sY",
+    "title": "Can a River Be A Person? | Indigenous Traditions: Crash Course Religions #7",
+    "by": "CrashCourse"
+   }
+  ],
+  "Traditions from India": [
+   {
+    "id": "Yw-1HeEIf5M",
+    "title": "The Infinite Stories of Hinduism: Crash Course Religions #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "e8FLcGEXsO0",
+    "title": "Life, the Universe, and the Buddha: Crash Course Religions #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Three faiths of Abraham": [
+   {
+    "id": "g9b48p9NaYc",
+    "title": "What Does it Mean to Be Jewish: Crash Course Religions #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "y8xyZbbSWWg",
+    "title": "Sacrifice, Redemption, and Miracles: The Story of Christianity: Crash Course Religions #9",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "vpQyrDs0Tmo",
+    "title": "The History and Practice of Islam on Earth and Beyond: Crash Course Religions #10",
+    "by": "CrashCourse"
+   }
+  ],
+  "Religion in the world": [
+   {
+    "id": "JJ7fTJb6RHc",
+    "title": "Confucianism, Buddhism, and Daoism: Chinese Popular Religion",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "3ttJmCQG57A",
+    "title": "What Does Religious Freedom Mean?: Crash Course Religions #23",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "GxGe4oIiPcE",
+    "title": "How Many Religions Are There?: Crash Course Religions #2",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "public-speaking": {
+  "Getting ready": [
+   {
+    "id": "K93fMnFKwfI",
+    "title": "The science of stage fright (and how to overcome it) - Mikael Cho",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "XIXvKKEQQJo",
+    "title": "Speaking Up Without Freaking Out  | Matt Abrahams | TEDxPaloAlto",
+    "by": "TEDx Talks"
+   }
+  ],
+  "Building the talk": [
+   {
+    "id": "HAnw168huqA",
+    "title": "Think Fast, Talk Smart: Communication Techniques",
+    "by": "Stanford Graduate School of Business"
+   }
+  ],
+  "Giving the talk": [
+   {
+    "id": "eIho2S0ZahI",
+    "title": "How to Speak So That People Want to Listen | Julian Treasure | TED",
+    "by": "TED"
+   },
+   {
+    "id": "FsMWbVrjucg",
+    "title": "Why do we, like, hesitate when we, um, speak? - Lorenzo García-Amaya",
+    "by": "TED-Ed"
+   }
+  ],
+  "Kinds of speaking": [
+   {
+    "id": "3klMM9BkW5o",
+    "title": "How to use rhetoric to get what you want - Camille A. Langston",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "O2dEuMFR8kw",
+    "title": "What Aristotle and Joshua Bell can teach us about persuasion - Conor Neill",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "cSohjlYQI2A",
+    "title": "5 ways to listen better | Julian Treasure | TED",
+    "by": "TED"
+   }
+  ]
+ },
+ "forensic-science": {
+  "At the scene": [
+   {
+    "id": "h3-Pj-zbEq8",
+    "title": "An Intro to Forensics: The Science of Crime",
+    "by": "SciShow"
+   },
+   {
+    "id": "P8OEz3PvWZQ",
+    "title": "How to find hidden clues at crime scenes - Theodore E. Yeshion",
+    "by": "TED-Ed"
+   }
+  ],
+  "Traces of people": [
+   {
+    "id": "__nlupHISg0",
+    "title": "How did detectives solve the case of the bloody fingerprints? - Theodore E. Yeshion",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "DbR9xMXuK7c",
+    "title": "DNA Fingerprinting",
+    "by": "Bozeman Science"
+   },
+   {
+    "id": "T24hdchCVIg",
+    "title": "What can you learn from ancient skeletons? - Farnaz Khatibi",
+    "by": "TED-Ed"
+   }
+  ],
+  "In the lab": [
+   {
+    "id": "ORpeZP0jiCk",
+    "title": "Early forensics and crime-solving chemists - Deborah Blum",
+    "by": "TED-Ed"
+   }
+  ],
+  "From evidence to justice": [
+   {
+    "id": "xclg8ikPAvI",
+    "title": "The dangers of misinterpreted forensic evidence | Ruth Morgan",
+    "by": "TED Archive"
+   }
+  ]
+ },
+ "business": {
+  "What a business does": [
+   {
+    "id": "aozlwC3XwfY",
+    "title": "Who Even Is An Entrepreneur?: Crash Course Business - Entrepreneurship #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "iywvlUk2Wfg",
+    "title": "How to Develop a Business Idea: Crash Course Business - Entrepreneurship #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "m2IPvT920XM",
+    "title": "Value Proposition and Customer Segments: Crash Course Business - Entrepreneurship #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Selling": [
+   {
+    "id": "n7-wsGLc1js",
+    "title": "How to Sell Anything: Crash Course Entrepreneurship #12",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5hL66Xl6W6M",
+    "title": "What Can You Learn from Your Competition?: Crash Course Business Entrepreneurship #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Vhz9fGYkYLg",
+    "title": "Revenue Streams: Crash Course Entrepreneurship #13",
+    "by": "CrashCourse"
+   }
+  ],
+  "Money": [
+   {
+    "id": "iXbz1lMNd7I",
+    "title": "Expenses & Costs - How to Spend Money Wisely: Crash Course Entrepreneurship #14",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "_HK5gpg39pY",
+    "title": "Understanding Financial Statements and Accounting: Crash Course Entrepreneurship #15",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "MYVL1XHeB74",
+    "title": "Financing Options for Small Businesses: Crash Course Entrepreneurship #16",
+    "by": "CrashCourse"
+   }
+  ],
+  "Running it right": [
+   {
+    "id": "1-xiSOvgNvw",
+    "title": "Legal Basics and Business Entity Formation: Crash Course Business Entrepreneurship #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "pqPvwTvvnaY",
+    "title": "Is Growth Right For You?: Crash Course Entrepreneurship #17",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "linear-algebra": {
+  "Vectors and equations": [
+   {
+    "id": "fNk_zzaMoSs",
+    "title": "Vectors | Chapter 1, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "LyGKycYT2v0",
+    "title": "Dot products and duality | Chapter 9, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Matrices": [
+   {
+    "id": "kYB8IZa5AuE",
+    "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "XkY2DOUCWMU",
+    "title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "Ip3X9LOh2dk",
+    "title": "The determinant | Chapter 6, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Spaces": [
+   {
+    "id": "k7RM-ot2NWY",
+    "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   },
+   {
+    "id": "uQhTuRlWMxw",
+    "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Big ideas and uses": [
+   {
+    "id": "PFDu9oVAE-g",
+    "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+    "by": "3Blue1Brown"
+   }
+  ]
+ },
+ "german": {
+  "First words": [
+   {
+    "id": "nyUU3s73hn4",
+    "title": "Easy German Basic Phrases - Greetings",
+    "by": "Easy Languages"
+   },
+   {
+    "id": "Yaelm87PTvg",
+    "title": "Introduce yourself in German (for absolute beginners)",
+    "by": "Easy German"
+   }
+  ],
+  "Building sentences": [
+   {
+    "id": "IFsEX4ZY6bc",
+    "title": "Der Die Das? | German Genders Explained | Tips, Tricks and Hacks",
+    "by": "YourGermanTeacher"
+   },
+   {
+    "id": "BI39UgKTeD4",
+    "title": "German Word Order Explained: Verb in Second Position",
+    "by": "SATZ - Learn German"
+   }
+  ],
+  "Daily life": [
+   {
+    "id": "QCGdeH4hYdo",
+    "title": "Counting in German from 1 - 100 (German Numbers for Beginners)",
+    "by": "Easy German"
+   },
+   {
+    "id": "fPKH95g_9cs",
+    "title": "Was ist Akkusativ? | German accusative explained | YourGermanTeacher",
+    "by": "YourGermanTeacher"
+   },
+   {
+    "id": "OFSHdj_2FQA",
+    "title": "Ordering in a Restaurant in Slow German (for German Beginners)",
+    "by": "Easy German"
+   }
+  ],
+  "Out and about": [
+   {
+    "id": "5vG9ofF0EHk",
+    "title": "German Perfect Tense | SEIN or HABEN? Explained!",
+    "by": "YourGermanTeacher"
+   }
+  ]
+ },
+ "latin": {
+  "How Latin works": [
+   {
+    "id": "8QhpM9hG-TI",
+    "title": "Basics of Declension",
+    "by": "latintutorial"
+   },
+   {
+    "id": "9kUxUV7R3vc",
+    "title": "The First Declension",
+    "by": "latintutorial"
+   }
+  ],
+  "Verbs and more nouns": [
+   {
+    "id": "VTl7H0WFwbE",
+    "title": "The Present Tense",
+    "by": "latintutorial"
+   },
+   {
+    "id": "6fP-jHYayk0",
+    "title": "Irregular Verbs: sum, esse",
+    "by": "latintutorial"
+   },
+   {
+    "id": "X41UMTwE3fY",
+    "title": "The Second Declension",
+    "by": "latintutorial"
+   }
+  ],
+  "Romans at home and at war": [
+   {
+    "id": "juWYhMoDTN0",
+    "title": "A glimpse of teenage life in ancient Rome - Ray Laurence",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "3-OLocTTe50",
+    "title": "The Imperfect Tense",
+    "by": "latintutorial"
+   },
+   {
+    "id": "C_ntbuGdvAg",
+    "title": "The Perfect Tense",
+    "by": "latintutorial"
+   }
+  ],
+  "Latin after Rome": [
+   {
+    "id": "fiaPqgwJFo4",
+    "title": "Latin and Greek roots and affixes | Reading | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "iWDKsHm6gTA",
+    "title": "How languages evolve - Alex Gendler",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "qAXh9DHOm48",
+    "title": "A brief history of Spanish - Ilan Stavans",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "mythology": {
+  "What myths do": [
+   {
+    "id": "HeX6CX5LEj0",
+    "title": "What Is Myth? Crash Course World Mythology #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "4eVFgfQ2694",
+    "title": "Creation from the Void: Crash Course World Mythology #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "blFaiB5kj6I",
+    "title": "Theories of Myth: Crash Course World Mythology #12",
+    "by": "CrashCourse"
+   }
+  ],
+  "Greece and Rome": [
+   {
+    "id": "EcQ-6Zd1638",
+    "title": "Pantheons of the Ancient Mediterranean: Crash Course World Mythology #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "R0qkSTvRQa8",
+    "title": "Herakles. Or Hercules. A Problematic Hero: Crash Course World Mythology #30",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "8Z9FQxcCAZ0",
+    "title": "Everything you need to know to read Homer's \"Odyssey\" - Jill Dash",
+    "by": "TED-Ed"
+   }
+  ],
+  "Egypt and the North": [
+   {
+    "id": "O5dXz1Tq_Yg",
+    "title": "The Egyptian myth of the death of Osiris - Alex Gendler",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "cg_NLOQxFuo",
+    "title": "The myth of Loki’s monstrous children - Iseult Gillespie",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "Qytj-DbXMKQ",
+    "title": "How Thor got his hammer - Scott A. Mellor",
+    "by": "TED-Ed"
+   }
+  ],
+  "Around the world": [
+   {
+    "id": "6nWba9Ii5Lo",
+    "title": "The myth of Anansi, the trickster spider - Emily Zobel Marshall",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "J2se_zimj40",
+    "title": "African Pantheons and the Orishas: Crash Course World Mythology #11",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "genetics": {
+  "Mendel's rules": [
+   {
+    "id": "i-0rSv6oxSY",
+    "title": "Monohybrids and the Punnett Square Guinea Pigs",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "YJHGfbW55l0",
+    "title": "Incomplete Dominance, Codominance, Polygenic Traits, and Epistasis!",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "qIGXTJLrLf8",
+    "title": "Dihybrid and Two-Trait Crosses",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "DNA at work": [
+   {
+    "id": "Qqe4thU-os8",
+    "title": "DNA Replication (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "oefAI2x2CQM",
+    "title": "Protein Synthesis: Transcription and Translation (Updated)",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Changes and health": [
+   {
+    "id": "vl6Vlf2thvI",
+    "title": "Mutations (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "Gd09V2AkZv4",
+    "title": "Pedigrees",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "dN9SZHO6Wjg",
+    "title": "Punnett Squares and Sex-Linked Traits (UPDATED)",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "Genetics today": [
+   {
+    "id": "1BXYSGepx7Q",
+    "title": "What you need to know about CRISPR | Ellen Jorgensen",
+    "by": "TED"
+   },
+   {
+    "id": "FY_ZUEKWhBc",
+    "title": "Changing the Blueprints of Life - Genetic Engineering: Crash Course Engineering #38",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "engineering": {
+  "Thinking like an engineer": [
+   {
+    "id": "btGYcizV0iI",
+    "title": "What is Engineering?: Crash Course Engineering #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "A1V-QQ5wFU4",
+    "title": "Mechanical Engineering: Crash Course Engineering #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Drawing and measuring": [
+   {
+    "id": "SdLegfoMXNA",
+    "title": "Orthographic Drawing - Simplified",
+    "by": "Paxton Patterson Labs  │  College & Career Ready"
+   },
+   {
+    "id": "m9n3f2peZJc",
+    "title": "Beginner's Guide to Orthographic Projection: Multi-View Drawing with Horizontal and Vertical Faces",
+    "by": "Brian Bernard"
+   }
+  ],
+  "Forces, materials and machines": [
+   {
+    "id": "GpiBSFMFe-w",
+    "title": "Reaching Breaking Point: Materials, Stresses, & Toughness: Crash Course Engineering #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "NOK1nMiiTWU",
+    "title": "Metals & Ceramics: Crash Course Engineering #19",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "JnYVz1TSmBQ",
+    "title": "How Levers, Pulleys and Gears Work",
+    "by": "The Efficient Engineer"
+   }
+  ],
+  "Build, test, improve": [
+   {
+    "id": "uNfUAJBuZ0s",
+    "title": "How Engineering Robots Works: Crash Course Engineering #33",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5KZx81crb48",
+    "title": "Engineering Ethics: Crash Course Engineering #27",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "WavEcAsI2AY",
+    "title": "Flirting With Disaster - The Importance of Safety: Crash Course Engineering #28",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "african-american-history": {
+  "Africa and slavery": [
+   {
+    "id": "S72vvfBTQws",
+    "title": "The Transatlantic Slave Trade: Crash Course Black American History #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "G4syEkyOzmY",
+    "title": "Slavery in the American Colonies: Crash Course Black American History #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "eAe7ETfQ_aA",
+    "title": "Women's Experience Under Slavery: Crash Course Black American History #11",
+    "by": "CrashCourse"
+   }
+  ],
+  "Freedom and its limits": [
+   {
+    "id": "7QOTexnD-NE",
+    "title": "Frederick Douglass: Crash Course Black American History #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "_NgdnsjPFNE",
+    "title": "Black Americans in the Civil War: Crash Course Black American History #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "NGPAnLDzQYY",
+    "title": "Reconstruction: Crash Course Black American History #19",
+    "by": "CrashCourse"
+   }
+  ],
+  "Migration and movement": [
+   {
+    "id": "Woh63FlFDBk",
+    "title": "The Great Migration: Crash Course Black American History #24",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "vKaegbtcE00",
+    "title": "Arts and Letters of the Harlem Renaissance: Crash Course Black American History #26",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "ylOpide9dus",
+    "title": "The Montgomery Bus Boycott: Crash Course Black American History #35",
+    "by": "CrashCourse"
+   }
+  ],
+  "From Black Power to today": [
+   {
+    "id": "8woU9Rq0cPI",
+    "title": "Malcolm X and the Rise of Black Power: Crash Course Black American History #38",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "RHCA5b9TkVg",
+    "title": "Rap and Hip Hop: Crash Course Black American History #47",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "i_OU4EcWQ6I",
+    "title": "Black Lives Matter: Crash Course Black American History #51",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "spanish-2": {
+  "Telling what happened": [
+   {
+    "id": "3nVHhqblh88",
+    "title": "Spanish Past Tense: Preterite Vs. Imperfect, Rule of Thumb",
+    "by": "The Spanish Dude"
+   },
+   {
+    "id": "REKIC45YmQs",
+    "title": "Preterite vs Imperfect in Spanish: Snapshot or Video? (+ Quiz)",
+    "by": "Spanish Grammar"
+   }
+  ],
+  "Daily life in detail": [
+   {
+    "id": "TUmuavAKLEI",
+    "title": "Understand Spanish Object Pronouns in 8 Minutes",
+    "by": "Breakthrough Spanish"
+   },
+   {
+    "id": "gEe4NW1FXx4",
+    "title": "Intro To Spanish Direct And Indirect Object Pronouns",
+    "by": "BaseLang"
+   }
+  ],
+  "Plans, wishes and advice": [
+   {
+    "id": "iA__isdtmMk",
+    "title": "TÚ COMMANDS: How to form (conjugate) them in Spanish",
+    "by": "MaestroKaplan"
+   },
+   {
+    "id": "FcxObfhfp7E",
+    "title": "03 How to form Usted Commands in Spanish",
+    "by": "Señor Jordan"
+   },
+   {
+    "id": "-26KKqNqk4Y",
+    "title": "Learn the Spanish Subjunctive in 10 Minutes",
+    "by": "Tell Me In Spanish"
+   }
+  ]
+ },
+ "native-american-history": {
+  "Before 1492": [
+   {
+    "id": "XHXC0uOLOkA",
+    "title": "Introduction to Native American History: Ep 1 of Crash Course Native American History",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "0MMa2feSIiQ",
+    "title": "What Do Native Cultures Have in Common?: Ep 6 of Crash Course Native American History",
+    "by": "CrashCourse"
+   }
+  ],
+  "Contact and conflict": [
+   {
+    "id": "IIJwt3zO4fw",
+    "title": "The Truth About Columbus’s “First Contact”: Ep 10 of Crash Course Native American History",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "TTYOQ05oDOI",
+    "title": "The Natives and the English - Crash Course US History #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Removal and resistance": [
+   {
+    "id": "VyF8SOSP2YM",
+    "title": "From the Trail of Tears to Wounded Knee: Ep 11 of Crash Course Native American History",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "icqSBkFJNGU",
+    "title": "The History of America’s Indian Boarding Schools: Ep 12 of Crash Course Native American History",
+    "by": "CrashCourse"
+   }
+  ],
+  "Nations today": [
+   {
+    "id": "GgzR-RSfc9U",
+    "title": "Tribal Sovereignty Explained: Ep 2 of Crash Course Native American History",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "1O2LWteKuRc",
+    "title": "The Native Civil Rights Movement: Ep 15 of Crash Course Native American History",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "xtwJfk94CP8",
+    "title": "Modern Tribal Governments Explained: Ep 20 of Crash Course Native American History",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "media-literacy": {
+  "Who made this, and why?": [
+   {
+    "id": "AD7N-1Mj-DU",
+    "title": "Introduction to Media Literacy: Crash Course Media Literacy #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "QpYrSLiIoKo",
+    "title": "Media & Money: Crash Course Media Literacy #5",
+    "by": "CrashCourse"
+   }
+  ],
+  "Checking facts": [
+   {
+    "id": "GoQG6Tin-1E",
+    "title": "Check Yourself with Lateral Reading: Crash Course Navigating Digital Information #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "p7uvqb8fcdA",
+    "title": "Evaluating Photos & Videos: Crash Course Navigating Digital Information #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "EZsaA0w_0z0",
+    "title": "The Facts about Fact Checking: Crash Course Navigating Digital Information #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "Numbers and persuasion": [
+   {
+    "id": "OiND50qfCek",
+    "title": "Data & Infographics: Crash Course Navigating Digital Information #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "VXhLmkrN0-I",
+    "title": "Influence & Persuasion: Crash Course Media Literacy #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "TAdkzxB4WFo",
+    "title": "Media & the Mind: Crash Course Media Literacy #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "Taking part": [
+   {
+    "id": "Be-A-sCIMpg",
+    "title": "Media Skills: Crash Course Media Literacy #11",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "M5YKW6fhlss",
+    "title": "Social Media: Crash Course Navigating Digital Information #10",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "discrete-math": {
+  "Logic and sets": [
+   {
+    "id": "q2eyZZK-OIk",
+    "title": "Intro to Logical Statements",
+    "by": "Dr. Trefor Bazett"
+   },
+   {
+    "id": "7mulE-zramc",
+    "title": "Intro to Truth Tables |  Negation, Conjunction, and Disjunction",
+    "by": "Dr. Trefor Bazett"
+   },
+   {
+    "id": "F3544ZyO-eU",
+    "title": "Conditional Statements: if p then q",
+    "by": "Dr. Trefor Bazett"
+   }
+  ],
+  "Counting": [
+   {
+    "id": "XJnIdRXUi7A",
+    "title": "Permutations and Combinations Tutorial",
+    "by": "The Organic Chemistry Tutor"
+   },
+   {
+    "id": "NEGxh_D7yKU",
+    "title": "How to Use Permutations and Combinations",
+    "by": "Mario's Math Tutoring"
+   }
+  ],
+  "Patterns and proof": [
+   {
+    "id": "GdM_iA1Zek4",
+    "title": "Intro to Mathematical Induction",
+    "by": "Dr. Trefor Bazett"
+   },
+   {
+    "id": "wblW_M_HVQ8",
+    "title": "Proof by induction | Sequences, series and induction | Precalculus | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ],
+  "Graphs and numbers": [
+   {
+    "id": "nZwSo4vfw6c",
+    "title": "How the Königsberg bridge problem changed mathematics - Dan Van der Vieren",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "nutrition": {
+  "What food is made of": [
+   {
+    "id": "VEQaH4LruUo",
+    "title": "What is a calorie? - Emma Bryce",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "QhUrc4BnPgg",
+    "title": "What is fat? - George Zaidan",
+    "by": "TED-Ed"
+   }
+  ],
+  "Eating well": [
+   {
+    "id": "lEXBxijQREo",
+    "title": "How sugar affects the brain - Nicole Avena",
+    "by": "TED-Ed"
+   }
+  ],
+  "Food, body and mind": [
+   {
+    "id": "xyQY8a-ng6g",
+    "title": "How the food you eat affects your brain - Mia Nacamulli",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "film-studies": {
+  "The language of the shot": [
+   {
+    "id": "vR_l1vTfaNk",
+    "title": "The Cinematographer: Crash Course Film Production with Lily Gladstone #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "V7ZHd1xU2w8",
+    "title": "The Language of Film: Crash Course Film History #5",
+    "by": "CrashCourse"
+   }
+  ],
+  "Putting shots together": [
+   {
+    "id": "esa0NeQI8oc",
+    "title": "The Editor: Crash Course Film Production with Lily Gladstone #12",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "-RtBAa4YCgo",
+    "title": "Soviet Montage: Crash Course Film History #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "sgiZb8jJgF8",
+    "title": "Sound Production: Crash Course Film Production with Lily Gladstone #5",
+    "by": "CrashCourse"
+   }
+  ],
+  "A short history of film": [
+   {
+    "id": "aFkSjdaqbyE",
+    "title": "The Lumiere Brothers: Crash Course Film History #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "K6XDyth0qxc",
+    "title": "German Expressionism: Crash Course Film History #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "mpQrcxfNl-o",
+    "title": "World Cinema - Part 1: Crash Course Film History #14",
+    "by": "CrashCourse"
+   }
+  ],
+  "Making and judging": [
+   {
+    "id": "TARsoxST0tQ",
+    "title": "Screenplays: Crash Course Film Production with Lily Gladstone #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "7lIpcJVbbSA",
+    "title": "The Director: Crash Course Film Production with Lily Gladstone #7",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "multivariable-calculus": {
+  "Space and curves": [
+   {
+    "id": "iBgOoaeLUcM",
+    "title": "Representing points in 3d | Multivariable calculus | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "WsZj5Rb6do8",
+    "title": "Contour plots | Multivariable calculus | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "E9Q_Lc0g1xE",
+    "title": "Derivative of a position vector valued function | Multivariable Calculus | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ],
+  "Derivatives": [
+   {
+    "id": "AXqhWeUEtQU",
+    "title": "Partial derivatives, introduction",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "tIpKfDc295M",
+    "title": "Gradient",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "NO3AqAaAE6o",
+    "title": "Multivariable chain rule",
+    "by": "Khan Academy"
+   }
+  ],
+  "Vector fields": [
+   {
+    "id": "5FWAVmwMXWg",
+    "title": "Vector fields, introduction | Multivariable calculus | Khan Academy",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "c0MR-vWiUPU",
+    "title": "Divergence intuition, part 1",
+    "by": "Khan Academy"
+   },
+   {
+    "id": "eEwZeY51mT0",
+    "title": "2d curl intuition",
+    "by": "Khan Academy"
+   }
+  ]
+ },
+ "organic-chemistry": {
+  "Carbon and structure": [
+   {
+    "id": "PmvLB5dIEp8",
+    "title": "What Is Organic Chemistry?: Crash Course Organic Chemistry #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "HhT2E7wuAgg",
+    "title": "The Basics of Organic Nomenclature: Crash Course Organic Chemistry #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "cpWHgKgKxGk",
+    "title": "3D Structure and Bonding: Crash Course Organic Chemistry #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "Shape and electrons": [
+   {
+    "id": "Bw_cetheReo",
+    "title": "Stereochemistry: Crash Course Organic Chemistry #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "BLKqbC_QIZA",
+    "title": "Acidity: Crash Course Organic Chemistry #11",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "R3PLq3dOqv4",
+    "title": "Nucleophiles and Electrophiles: Crash Course Organic Chemistry #12",
+    "by": "CrashCourse"
+   }
+  ],
+  "Core reactions": [
+   {
+    "id": "Wxn5jvR-ffQ",
+    "title": "Substitution Reactions - SN1 and SN2 Mechanisms: Crash Course Organic Chemistry #21",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "ZOUS0Q_B4fQ",
+    "title": "E1 and E2 Reactions: Crash Course Organic Chemistry #22",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "3WbjKwRqOhk",
+    "title": "Alkene Addition Reactions: Crash Course Organic Chemistry #16",
+    "by": "CrashCourse"
+   }
+  ],
+  "Rings, carbonyls and life": [
+   {
+    "id": "C0ZHrfTuCGk",
+    "title": "Aromaticity, H√ºckel's Rule, and Chemical Equivalence in NMR: Crash Course Organic Chemistry #36",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "-fBPX-4kFlw",
+    "title": "An Overview of Aldehydes and Ketones: Crash Course Organic Chemistry #27",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "qygFjt2_LG4",
+    "title": "Medicinal Chemistry and Penicillin Total Synthesis: Crash Course Organic Chemistry #50",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "neuroscience": {
+  "Signals": [
+   {
+    "id": "6qS83wD29PY",
+    "title": "2-Minute Neuroscience: The Neuron",
+    "by": "Neuroscientifically Challenged"
+   },
+   {
+    "id": "W2hHt_PXe5o",
+    "title": "2-Minute Neuroscience: Action Potential",
+    "by": "Neuroscientifically Challenged"
+   },
+   {
+    "id": "WhowH0kb7n0",
+    "title": "2-Minute Neuroscience: Synaptic Transmission",
+    "by": "Neuroscientifically Challenged"
+   }
+  ],
+  "A map of the brain": [
+   {
+    "id": "WKBREYS9C9g",
+    "title": "2-Minute Neuroscience: Motor Neurons",
+    "by": "Neuroscientifically Challenged"
+   }
+  ],
+  "The changing brain": [
+   {
+    "id": "KkaXNvzE4pk",
+    "title": "What happens when you remove the hippocampus? - Sam Kean",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "BFKoCAB6e6w",
+    "title": "2-Minute Neuroscience: Neuroplasticity",
+    "by": "Neuroscientifically Challenged"
+   },
+   {
+    "id": "-mHgPfXHzJE",
+    "title": "2-Minute Neuroscience: Long-Term Potentiation (LTP)",
+    "by": "Neuroscientifically Challenged"
+   }
+  ],
+  "Trouble and tools": [
+   {
+    "id": "WuyPuH9ojCE",
+    "title": "How stress affects your brain - Madhumita Murgia",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "latin-american-history": {
+  "Before 1500": [
+   {
+    "id": "UO5ktwPXsyM",
+    "title": "The rise and fall of the Inca Empire - Gordon McEwan",
+    "by": "TED-Ed"
+   }
+  ],
+  "Independence and after": [
+   {
+    "id": "ZBw35Ze3bg8",
+    "title": "Latin American Revolutions: Crash Course World History #31",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5A_o-nU5s2U",
+    "title": "Haitian Revolutions: Crash Course World History #30",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "v6xi8_7Fy6Y",
+    "title": "War and Nation Building in Latin America: Crash Course World History 225",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "creative-writing": {
+  "Getting started": [
+   {
+    "id": "RSoRzTtwgP4",
+    "title": "How to write descriptively - Nalo Hopkinson",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "ZQTQSbjecLg",
+    "title": "How to build a fictional world - Kate Messner",
+    "by": "TED-Ed"
+   }
+  ],
+  "Fiction": [
+   {
+    "id": "xjKruwAfZWk",
+    "title": "How to make your writing suspenseful - Victoria Smith",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "K6r2ikSjnUo",
+    "title": "How to write comedy - Jodie Houlston-Lau",
+    "by": "TED-Ed"
+   }
+  ],
+  "Poetry": [
+   {
+    "id": "JwhouCNq-Fc",
+    "title": "What makes a poem … a poem? - Melissa Kovacs",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "URuMb15CWJs",
+    "title": "The pleasure of poetic pattern - David Silverstein",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "college-and-careers": {
+  "Getting a job": [
+   {
+    "id": "T_4JBbeGsSE",
+    "title": "How to Make a Resume Stand Out: Crash Course Business - Soft Skills #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "BssdOyLB2GU",
+    "title": "How to Ace the Interview: Crash Course Business - Soft Skills #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Doing well at work": [
+   {
+    "id": "sjdxUiAJ0UQ",
+    "title": "How to Speak With Confidence: Crash Course Business - Soft Skills #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "EFeEAtXdzFU",
+    "title": "Why You Need Trust to Do Business: Crash Course Business - Soft Skills #1",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "geology": {
+  "Minerals and rocks": [
+   {
+    "id": "ypH6dR7YGfU",
+    "title": "Intro to Geology: Crash Course Geology #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "jQvv7CskMuo",
+    "title": "How Do Minerals Form?: Crash Course Geology #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "lT_QAkL6lj0",
+    "title": "The Rock Episode: Crash Course Geology #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "A restless planet": [
+   {
+    "id": "krXXSCb_P9Y",
+    "title": "What is Plate Tectonics: Crash Course Geology #10",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "WNvAic8KLb0",
+    "title": "Earthquakes Explained: Crash Course Geology #14",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "BMZbbewOLvU",
+    "title": "Volcanoes Explained: Crash Course Geology #13",
+    "by": "CrashCourse"
+   }
+  ],
+  "Deep time": [
+   {
+    "id": "mIIJd66Ycr8",
+    "title": "How old is the Earth?: Crash Course Geology #17",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "iWUp2kMCv6o",
+    "title": "How Do Fossils Form?: Crash Course Geology #18",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "rWp5ZpJAIAE",
+    "title": "A Brief History of Geologic Time",
+    "by": "PBS Eons"
+   }
+  ]
+ },
+ "microbiology": {
+  "Meet the microbes": [
+   {
+    "id": "ORB866QSGv8",
+    "title": "Bacteria (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "VGcT1-XaWgk",
+    "title": "Archaea",
+    "by": "Amoeba Sisters"
+   }
+  ],
+  "How bacteria live": [
+   {
+    "id": "b15Hy3jCPDs",
+    "title": "Bacterial Structure and Functions",
+    "by": "Osmosis from Elsevier"
+   },
+   {
+    "id": "znnp-Ivj2ek",
+    "title": "What causes antibiotic resistance? - Kevin Wu",
+    "by": "TED-Ed"
+   }
+  ],
+  "Viruses and other agents": [
+   {
+    "id": "8FqlTslU22s",
+    "title": "Viruses (Updated)",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "J4BN4dARpio",
+    "title": "Viral replication: lytic vs lysogenic | Cells | MCAT | Khan Academy",
+    "by": "khanacademymedicine"
+   }
+  ],
+  "Microbes and us": [
+   {
+    "id": "fSEFXl2XQpc",
+    "title": "Immune System",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "uVUf_pt7Sh0",
+    "title": "Antibiotics, Antivirals, and Vaccines",
+    "by": "Amoeba Sisters"
+   },
+   {
+    "id": "CNbnLgetqHs",
+    "title": "The accident that changed the world - Allison Ramsey and Mary Staicu",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "ancient-history": {
+  "The first cities": [
+   {
+    "id": "sohXPx_XZ6Y",
+    "title": "Mesopotamia: Crash Course World History #3",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "Z3Wvw6BivVI",
+    "title": "Ancient Egypt: Crash Course World History #4",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "n7ndRwqJYDM",
+    "title": "Indus Valley Civilization: Crash Course World History #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "China, India and Persia": [
+   {
+    "id": "ylWORyToTo4",
+    "title": "2,000 Years of Chinese History! The Mandate of Heaven and Confucius: World History #7",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "8Nn5uqE3C9w",
+    "title": "Buddha and Ashoka: Crash Course World History #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Greece": [
+   {
+    "id": "Q-mkVSasZIM",
+    "title": "The Persians & Greeks: Crash Course World History #5",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "0LsrkWDCvxg",
+    "title": "Alexander the Great: Crash Course World History #8",
+    "by": "CrashCourse"
+   }
+  ],
+  "Rome and beyond": [
+   {
+    "id": "oPf27gAup9U",
+    "title": "The Roman Empire. Or Republic. Or...Which Was It?: Crash Course World History #10",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "TG55ErfdaeY",
+    "title": "Christianity from Judaism to Constantine: Crash Course World History #11",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "3PszVWZNWVA",
+    "title": "Fall of The Roman Empire...in the 15th Century: Crash Course World History #12",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "journalism": {
+  "Reporting": [
+   {
+    "id": "q-Y-z6HmRgI",
+    "title": "How to choose your news - Damon Brown",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "theater": {
+  "What theater is": [
+   {
+    "id": "sNWrOuwzax8",
+    "title": "What Is Theater? Crash Course Theater #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "VeTeK9kvxyo",
+    "title": "Thespis, Athens, and The Origins of Greek Drama: Crash Course Theater #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "nGlQkaoIfBI",
+    "title": "Tragedy Lessons from Aristotle: Crash Course Theater #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Acting": [
+   {
+    "id": "uMzuxuA1POU",
+    "title": "Chekhov and the Moscow Art Theater: Crash Course Theater #34",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "9m5I-HO3w8w",
+    "title": "Shakespeare's Tragedies and an Acting Lesson: Crash Course Theater #15",
+    "by": "CrashCourse"
+   }
+  ],
+  "Making your own": [
+   {
+    "id": "4kxzD4ASioI",
+    "title": "Broadway Book Musicals: Crash Course Theater #50",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "game-design": {
+  "What makes a game": [
+   {
+    "id": "QPqR2wOs8WI",
+    "title": "What is a Game?: Crash Course Games #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "MYJBRWT7JGU",
+    "title": "Psychology of Gaming: Crash Course Games #16",
+    "by": "CrashCourse"
+   }
+  ],
+  "Designing": [
+   {
+    "id": "TOQTZ6N_eVg",
+    "title": "Game Design: Crash Course Games #19",
+    "by": "CrashCourse"
+   }
+  ],
+  "Testing and sharing": [
+   {
+    "id": "DOhJX7SqJS8",
+    "title": "Gambling: Crash Course Games #27",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "meteorology": {
+  "The air above us": [
+   {
+    "id": "11ZI9aqurfA",
+    "title": "What Does the Atmosphere Do? Crash Course Geography #6",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "5K_2DtQOC1M",
+    "title": "Air Masses, Fronts, Storms and Pressure Systems. A Full Video Lesson On What Causes Weather 6.E.2B.2",
+    "by": "Asee Learning"
+   }
+  ],
+  "Water in the sky": [
+   {
+    "id": "YN6QftBbgls",
+    "title": "Air Masses & Weather Fronts Explained | Cold, Warm, Stationary & Occluded Fronts",
+    "by": "I Teach You Science"
+   }
+  ],
+  "Storms": [
+   {
+    "id": "wPDoIrGUrEc",
+    "title": "How Do Hurricanes Form?",
+    "by": "NOAA SciJinks"
+   },
+   {
+    "id": "lmWh9jV_1ac",
+    "title": "How do tornadoes form? - James Spann",
+    "by": "TED-Ed"
+   }
+  ],
+  "Forecast and climate": [
+   {
+    "id": "wVlfyhs64IY",
+    "title": "El Niño and La Niña Explained",
+    "by": "usoceangov"
+   },
+   {
+    "id": "tMwFNMfjFuU",
+    "title": "What is Climate Change? Crash Course Geography #14",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "NCPTbfQyMt8",
+    "title": "Is the weather actually becoming more extreme? - R. Saravanan",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "differential-equations": {
+  "First steps": [
+   {
+    "id": "p_di4Zn4wz4",
+    "title": "Differential equations, a tourist's guide | DE1",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Second-order equations": [
+   {
+    "id": "-j8PzkZ70Lg",
+    "title": "The Physics of Euler's Formula | Laplace Transform Prelude",
+    "by": "3Blue1Brown"
+   }
+  ],
+  "Systems and transforms": [
+   {
+    "id": "O85OWBJ2ayo",
+    "title": "How (and why) to raise e to the power of a matrix | DE6",
+    "by": "3Blue1Brown"
+   }
+  ]
+ },
+ "african-history": {
+  "Beginnings and old kingdoms": [
+   {
+    "id": "Z3Wvw6BivVI",
+    "title": "Ancient Egypt: Crash Course World History #4",
+    "by": "CrashCourse"
+   }
+  ],
+  "Gold, books and ports": [
+   {
+    "id": "O3YJMaL55TM",
+    "title": "Mansa Musa, one of the wealthiest people who ever lived - Jessica Smith",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "40ehHbdi95o",
+    "title": "The hidden treasures of Timbuktu - Elizabeth Cox",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "jvnU0v6hcUo",
+    "title": "Mansa Musa and Islam in Africa: Crash Course World History #16",
+    "by": "CrashCourse"
+   }
+  ],
+  "Slavery and conquest": [
+   {
+    "id": "S72vvfBTQws",
+    "title": "The Transatlantic Slave Trade: Crash Course Black American History #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "alJaltUmrGo",
+    "title": "Imperialism: Crash Course World History #35",
+    "by": "CrashCourse"
+   }
+  ],
+  "Freedom and today": [
+   {
+    "id": "T_sGTspaF4Y",
+    "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "everyday-law": {
+  "How law works": [
+   {
+    "id": "7sualy8OiKk",
+    "title": "Supreme Court of the United States Procedures: Crash Course Government and Politics #20",
+    "by": "CrashCourse"
+   }
+  ],
+  "Police, privacy and help": [
+   {
+    "id": "_4O1OlGyTuU",
+    "title": "Search and Seizure: Crash Course Government and Politics #27",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "UyHWRXAAgmQ",
+    "title": "Due Process of Law: Crash Course Government and Politics #28",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "photography": {
+  "The camera": [
+   {
+    "id": "XrGnPnHm8J8",
+    "title": "The EXPOSURE TRIANGLE - Understanding ISO, Shutter Speed and Aperture",
+    "by": "Vintage Insight Photography"
+   }
+  ],
+  "After the click": [
+   {
+    "id": "p7uvqb8fcdA",
+    "title": "Evaluating Photos & Videos: Crash Course Navigating Digital Information #7",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "asian-history": {
+  "Early India and China": [
+   {
+    "id": "wFt_VGG0kJU",
+    "title": "Who was Confucius? - Bryan W. Van Norden",
+    "by": "TED-Ed"
+   }
+  ],
+  "Roads, faiths and golden ages": [
+   {
+    "id": "vn3e37VWc0k",
+    "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "vfe-eNq-Qyg",
+    "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
+    "by": "CrashCourse"
+   }
+  ],
+  "Great empires": [
+   {
+    "id": "wUVvTqvjUaM",
+    "title": "The rise and fall of the Mongol Empire - Anne F. Broadbridge",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "Eq-Wk3YqeH4",
+    "title": "History vs. Genghis Khan - Alex Gendler",
+    "by": "TED-Ed"
+   }
+  ],
+  "The modern age": [
+   {
+    "id": "Nosq94oCl_M",
+    "title": "Samurai, Daimyo, Matthew Perry, and Nationalism: Crash Course World History #34",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "VlZpo580bA8",
+    "title": "Opium Wars  | World History | Khan Academy",
+    "by": "Khan Academy"
+   }
+  ]
+ },
+ "critical-thinking": {
+  "Arguments": [
+   {
+    "id": "NKEhdsnKKHs",
+    "title": "How to Argue - Philosophical Reasoning: Crash Course Philosophy #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "-wrCpLJ1XAw",
+    "title": "How to Argue - Induction & Abduction: Crash Course Philosophy #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Bad reasoning": [
+   {
+    "id": "Ghbkv0MKV-w",
+    "title": "Can you outsmart this logical fallacy? - Alex Gendler",
+    "by": "TED-Ed"
+   }
+  ],
+  "Thinking well in life": [
+   {
+    "id": "dItUGF8GdTw",
+    "title": "5 tips to improve your critical thinking - Samantha Agoos",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "8HLtFv_KqoE",
+    "title": "Can you outsmart the fallacy that fooled a generation of doctors? - Elizabeth Cox",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "modern-physics": {
+  "Relativity": [
+   {
+    "id": "AInCqm5nCzw",
+    "title": "Special Relativity: Crash Course Physics #42",
+    "by": "CrashCourse"
+   }
+  ],
+  "Quanta": [
+   {
+    "id": "Hk3fgjHNQ2Q",
+    "title": "Particles and waves: The central mystery of quantum mechanics - Chad Orzel",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "7kb1VT0J3DE",
+    "title": "Quantum Mechanics - Part 1: Crash Course Physics #43",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "qO_W70VegbQ",
+    "title": "Quantum Mechanics - Part 2: Crash Course Physics #44",
+    "by": "CrashCourse"
+   }
+  ],
+  "The nucleus": [
+   {
+    "id": "lUhJL7o6_cA",
+    "title": "Nuclear Physics: Crash Course Physics #45",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "dGr8VaITKbA",
+    "title": "How close are we to powering the world with nuclear fusion? - George Zaidan",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "graphic-design": {
+  "Making real things": [
+   {
+    "id": "b0eN2pMtgLY",
+    "title": "Icons: Susan Kare - MoMA",
+    "by": "Icons"
+   }
+  ]
+ },
+ "entrepreneurship": {
+  "Finding an idea": [
+   {
+    "id": "iywvlUk2Wfg",
+    "title": "How to Develop a Business Idea: Crash Course Business - Entrepreneurship #2",
+    "by": "CrashCourse"
+   }
+  ],
+  "Testing it": [
+   {
+    "id": "kmfC-i9WgH0",
+    "title": "Minimum Viable Product and Pivoting: Crash Course Business Entrepreneurship #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Running it": [
+   {
+    "id": "l0hVIH3EnlQ",
+    "title": "The Secret to Successfully Pitching an Idea | The Way We Work, a TED series",
+    "by": "TED"
+   }
+  ]
+ },
+ "public-health": {
+  "The health of everyone": [
+   {
+    "id": "5aww-Bpgkf4",
+    "title": "What is Public Health? Crash Course Public Health #1",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "VJ86D_DtyWg",
+    "title": "The 1850s map that changed how we fight outbreaks",
+    "by": "Vox"
+   }
+  ],
+  "Outbreaks": [
+   {
+    "id": "rb7TVW77ZCs",
+    "title": "How do vaccines work? - Kelwalin Dhanasarnsombut",
+    "by": "TED-Ed"
+   }
+  ],
+  "Finding out": [
+   {
+    "id": "_luU3I03JwE",
+    "title": "Intro to Epidemiology: Crash Course Public Health #6",
+    "by": "CrashCourse"
+   }
+  ],
+  "Better odds": [
+   {
+    "id": "2rfRk_mTf7M",
+    "title": "Global Health: Crash Course Public Health #9",
+    "by": "CrashCourse"
+   }
+  ]
+ },
+ "linguistics": {
+  "The science of language": [
+   {
+    "id": "3yLXNzDUH58",
+    "title": "What is Linguistics?: Crash Course Linguistics #1",
+    "by": "CrashCourse"
+   }
+  ],
+  "Sounds": [
+   {
+    "id": "vyea8Ph9BOM",
+    "title": "Phonetics - Consonants: Crash Course Linguistics #8",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "qPTL5x0QW-Y",
+    "title": "Phonetics - Vowels: Crash Course Linguistics #9",
+    "by": "CrashCourse"
+   }
+  ],
+  "Words and sentences": [
+   {
+    "id": "93sK4jTGrss",
+    "title": "Morphology: Crash Course Linguistics #2",
+    "by": "CrashCourse"
+   },
+   {
+    "id": "B1r1grQiLdk",
+    "title": "Syntax - Morphosyntax: Crash Course Linguistics #3",
+    "by": "CrashCourse"
+   }
+  ],
+  "Language in the world": [
+   {
+    "id": "iWDKsHm6gTA",
+    "title": "How languages evolve - Alex Gendler",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "YEaSxhcns7Y",
+    "title": "Where did English come from? - Claire Bowern",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "anthropology": {
+  "Seeing people": [
+   {
+    "id": "LYUzIf12qac",
+    "title": "Introduction to Anthropology",
+    "by": "Professor Dave Explains"
+   }
+  ],
+  "Where we came from": [
+   {
+    "id": "DZv8VyIQ7YU",
+    "title": "Seven Million Years of Human Evolution #datavisualization",
+    "by": "American Museum of Natural History"
+   },
+   {
+    "id": "_r4c2NT4naQ",
+    "title": "The science of skin color - Angela Koine Flynn",
+    "by": "TED-Ed"
+   }
+  ],
+  "Reading the ground": [
+   {
+    "id": "phZeE7Att_s",
+    "title": "How Does Radiocarbon Dating Work? - Instant Egghead #28",
+    "by": "Scientific American"
+   }
+  ],
+  "Ways of living": [
+   {
+    "id": "EaxjxICgahc",
+    "title": "What is a gift economy? - Alex Gendler",
+    "by": "TED-Ed"
+   }
+  ]
+ },
+ "middle-eastern-history": {
+  "Old lands": [
+   {
+    "id": "TpcbfxtdoI8",
+    "title": "Islam, the Quran, and the Five Pillars: Crash Course World History #13",
+    "by": "CrashCourse"
+   }
+  ],
+  "Learning and power": [
+   {
+    "id": "BnOS90_cwQA",
+    "title": "The rise of the Ottoman Empire - Mostafa Minawi",
+    "by": "TED-Ed"
+   },
+   {
+    "id": "oyhOlGsDXP8",
+    "title": "Who is Al Khwarizmi? The Grandfather of Algorithms and Algebra | The House of Wisdom | E1",
+    "by": "TRT World"
+   }
+  ],
+  "New borders": [
+   {
+    "id": "vRyoEoyXCEU",
+    "title": "What caused the fall of one of the most influential empires in history? - Mostafa Minawi",
+    "by": "TED-Ed"
+   }
+  ],
+  "Our times": [
+   {
+    "id": "Fgcd5ZcxDys",
+    "title": "Here's How the Arab Spring Started and How It Affected the World | History",
+    "by": "HISTORY"
+   }
+  ]
+ },
+ "electronics": {
+  "Current in a loop": [
+   {
+    "id": "HsLLq6Rm5tU",
+    "title": "Ohms Law Explained - The basics circuit theory",
+    "by": "The Engineering Mindset"
+   }
+  ],
+  "Parts on the bench": [
+   {
+    "id": "WhNyURBiJcU",
+    "title": "How transistors work - Gokul J. Krishnan",
+    "by": "TED-Ed"
+   }
+  ],
+  "Yes and no": [
+   {
+    "id": "INEtYZqtjTo",
+    "title": "Understanding Logic Gates",
+    "by": "Spanning Tree"
+   }
+  ],
+  "Build things": [
+   {
+    "id": "6WReFkfrUIk",
+    "title": "How to Use a Breadboard",
+    "by": "Science Buddies"
+   },
+   {
+    "id": "aRT3kPGD9U0",
+    "title": "Arduino Explained for Beginners in 3 MINUTES",
+    "by": "Danovation"
+   },
+   {
+    "id": "UoBUXOOdLXY",
+    "title": "How Arduino is open-sourcing imagination | Massimo Banzi",
+    "by": "TED"
+   }
+  ]
+ },
+ "databases": {
+  "Tables and questions": [
+   {
+    "id": "27axs9dO7AE",
+    "title": "What is SQL? [in 4 minutes for beginners]",
+    "by": "Danielle Thé"
+   },
+   {
+    "id": "IXycPq7MnwE",
+    "title": "Welcome to SQL | Intro to SQL: Querying and managing data | Computer programming | Khan Academy",
+    "by": "Khan Academy Computing"
+   }
+  ],
+  "Counting and grouping": [
+   {
+    "id": "x2_mOJ3skSc",
+    "title": "SQL Group By: An Explanation and How To Use It",
+    "by": "Database Star"
+   }
+  ],
+  "Joining tables": [
+   {
+    "id": "G3lJAxg1cy8",
+    "title": "Learn MySQL joins in 5 minutes!",
+    "by": "Bro Code"
+   }
+  ],
+  "Design and care": [
+   {
+    "id": "27VeGN1h0Pw",
+    "title": "Introduction to Database Normalization",
+    "by": "Cody Baldwin"
+   },
+   {
+    "id": "_jKylhJtPmI",
+    "title": "Hacking Websites with SQL Injection - Computerphile",
+    "by": "Computerphile"
+   }
+  ]
+ }
+}

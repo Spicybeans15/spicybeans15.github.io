@@ -1,0 +1,484 @@
+# algebra
+Expressions and equations | ea:1-2 ea:2-3 ea:2-7
+Lines and systems | ea:4-4 ea:4-5 ea:5-3
+Exponents and polynomials | ea:6-2 ea:6-3 ea:7-5
+Quadratics and growth | ea:7-6 ea:10-3 ia:10-2
+# algebra-honors
+Exponents and polynomials | ia:5-4
+Quadratics and growth | ia:8-8
+# geometry
+Foundations | cm:10-1 cm:10-2 cm:2-7
+Triangles | cm:10-3 cm:5-4 cm:10-8
+Circles and polygons | cm:10-4 cm:10-6
+Coordinates and solids | ia:11-1 cm:10-7
+# algebra-2
+Functions and quadratics | pc:1-5 ia:9-2 pc:3-1
+Polynomials and rational functions | pc:3-4 ia:7-2 ia:8-6
+Exponentials and logarithms | pc:4-1 pc:4-3 pc:4-6
+Sequences and probability | ia:12-2 ia:12-3 pc:11-5
+# algebra-2-honors
+Polynomials and rational functions | pc:3-6 pc:3-7
+Sequences and probability | ia:12-4
+# precalculus
+Trigonometric functions | pc:5-2 pc:6-1 pc:6-3
+Trigonometric identities and triangles | pc:7-1 pc:7-2 pc:8-1
+Vectors and polar coordinates | pc:8-8 pc:8-3 pc:8-4
+Toward calculus | pc:12-1 pc:12-3 pc:1-3
+# precalculus-honors
+Trigonometric identities and triangles | pc:7-5 pc:8-2
+Vectors and polar coordinates | pc:8-5 pc:8-6
+Toward calculus | pc:12-4
+# calculus
+Limits and derivatives | c1:2-2 c1:3-1 c1:3-3
+Using derivatives | c1:4-1 c1:4-5 c1:4-7
+Integrals | c1:5-2 c1:5-3 c1:5-5
+Using integrals | c1:6-1 c1:6-2 c2:4-3
+# calculus-honors
+Limits and derivatives | c1:4-8
+Integrals | c2:3-1 c2:3-7
+Using integrals | c2:4-4
+# statistics
+Describing data | st:2-5 st:2-7 st:2-2
+Relationships | st:12-2 st:12-5
+Probability | st:3-3 st:3-2 st:6-1
+Drawing conclusions | st:1-2 st:8-3 st:9-1
+# statistics-honors
+Probability | st:4-3 st:7-1
+Drawing conclusions | st:9-2 st:11-2
+# biology
+Cells | bio:4-3 bio:5-2 bio:4-2
+Energy for life | bio:6-5 bio:8-1 bio:7-3
+Genetics | bio:15-1 bio:10-2 bio:12-3
+Evolution and ecology | bio:18-1 bio:19-2 bio:46-2
+# biology-honors
+Energy for life | bio:7-4
+Genetics | bio:16-1 bio:17-1
+# chemistry
+Atoms and the periodic table | ch:2-3 ch:6-4 ch:2-5
+Bonding | ch:7-1 ch:7-2 ch:10-1
+Reactions and the mole | ch:4-1 ch:3-1 ch:4-3
+Rates, acids and energy | ch:5-1 ch:12-2 ch:14-2
+# chemistry-honors
+Bonding | ch:7-6
+Reactions and the mole | ch:4-4 ch:3-3
+Rates, acids and energy | ch:13-3 ch:14-3
+# physics
+Motion | ph:2-2 ph:2-4 ph:5-3
+Forces | ph:4-2 ph:4-3 ph:4-4
+Energy and momentum | ph:9-1 ph:9-2 ph:8-2
+Waves and electricity | ph:13-2 ph:19-1 ph:19-3
+# physics-honors
+Forces | ph:5-4 ph:6-3
+Waves and electricity | ph:20-1 ph:16-2
+# earth-science
+Rocks and minerals | https://www.nps.gov/subjects/geology/rocks-and-minerals.htm https://en.wikipedia.org/wiki/Rock_cycle https://en.wikipedia.org/wiki/Radiometric_dating
+The moving Earth | https://pubs.usgs.gov/gip/dynamic/dynamic.html as:8-2 https://www.nps.gov/subjects/geology/plate-tectonics.htm
+Water and land | https://en.wikipedia.org/wiki/Water_cycle https://en.wikipedia.org/wiki/Groundwater https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html
+Weather and climate | as:8-3 https://en.wikipedia.org/wiki/Weather_front https://science.nasa.gov/climate-change/
+# environmental-science
+How ecosystems work | bio:46-1 bio:46-2 bio:46-3
+Populations and biodiversity | bio:45-3 bio:47-2 bio:47-4
+Using Earth's resources | bio:31-2 https://www.eia.gov/energyexplained/ https://www.epa.gov/recycle
+Pollution and climate | bio:44-5 https://www.epa.gov/ground-level-ozone-pollution https://science.nasa.gov/climate-change/
+# astronomy
+The sky from Earth | as:4-2 as:4-5 as:4-7
+The solar system | as:3-1 as:7-1 as:14-3
+Light and stars | as:5-3 as:17-2 as:22-1
+Galaxies and the universe | as:26-2 as:29-3 as:28-4
+# anatomy
+How the body is organized | an:1-5 an:5-1 an:1-6
+Support, movement and control | an:6-3 an:10-2 an:12-1
+Transport and defense | an:19-1 an:22-3 an:21-1
+Fuel, balance and new life | an:23-1 an:25-1 an:28-1
+# psychology
+Studying the mind | ps:2-2 ps:3-2 ps:3-4
+Learning and memory | ps:6-2 ps:6-3 ps:8-1
+Development and personality | ps:9-3 ps:11-1 ps:10-1
+People together | ps:12-4 ps:12-3 ps:15-1
+# psychology-honors
+Studying the mind | ps:2-3 ps:4-3
+Learning and memory | ps:5-6 ps:7-3
+# sociology
+Seeing society | so:1-1 so:1-3 so:2-2
+Culture and becoming a person | so:3-2 so:5-3 so:4-3
+Groups and rules | so:6-1 so:6-3 so:7-2
+Inequality and change | so:9-2 so:11-3 so:21-2
+# economics
+Thinking like an economist | ec:1-1 ec:2-1 ec:33-1
+Markets | ec:3-1 ec:5-1 ec:12-1
+Money and the economy | ec:19-1 ec:22-1 ec:28-3
+Personal finance | ec:17-3 cm:6-5 cm:6-4
+# economics-honors
+Thinking like an economist | ec:2-2
+Markets | ec:3-5 ec:9-2
+Money and the economy | ec:24-2 ec:27-4
+# government
+Foundations | go:1-1 go:2-3 go:3-1
+The three branches | go:11-1 go:12-1 go:13-4
+Rights and liberties | go:4-2 go:4-3 go:5-1
+Taking part | go:7-3 go:9-1 go:14-5
+# us-history
+Founding a nation | us:1-1 us:6-2 us:7-4
+Expansion and Civil War | us:11-5 us:14-3 us:16-3
+Industry and world wars | us:18-2 us:26-2 us:27-3
+Modern America | us:28-2 us:29-3 us:31-1
+# us-history-honors
+Founding a nation | us:8-1
+Expansion and Civil War | us:16-4
+Industry and world wars | us:23-1
+# world-history
+Early civilizations | w1:3-1 w1:6-5 w1:11-1
+A connected world | w1:14-2 w2:5-2 w2:5-4
+Revolutions | w2:7-1 w2:7-3 w2:6-3
+The modern age | w2:9-2 w2:11-1 w2:14-4
+# world-history-honors
+Revolutions | w2:8-1
+The modern age | w2:11-3
+# european-history
+Renaissance and Reformation | w2:5-1 w2:5-2 https://en.wikipedia.org/wiki/Italian_Renaissance
+Kings, science and Enlightenment | w2:7-1 w2:7-2 w2:5-3
+Revolution and industry | w2:7-3 w2:7-4 w2:10-1
+War and recovery | w2:11-1 w2:13-2 w2:14-1
+# human-geography
+Thinking like a geographer | https://education.nationalgeographic.org/resource/map/ https://en.wikipedia.org/wiki/Geographic_information_system https://en.wikipedia.org/wiki/Map_projection
+Population and migration | so:20-1 https://ourworldindata.org/population-growth https://ourworldindata.org/migration
+Culture | hu:3-3 hu:13-1 hu:6-3
+Political geography | hu:8-4 go:3-1 https://www.un.org/en/about-us
+Farming and rural land | hu:7-2 hu:7-5 https://ourworldindata.org/land-use
+Cities | so:20-2 https://ourworldindata.org/urbanization
+Industry and development | ec:32-1 ec:32-2 so:18-2
+# computer-science
+How computers work | cs:5-1 cs:5-3 cs:6-1
+Algorithms | cs:3-1 cs:3-2 cs:3-5
+Networks and security | sk:1-3 cs:14-2 https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+Computing and society | cs:1-3 sk:1-4 ds:6-1
+# artificial-intelligence
+What AI is | ds:6-1 cs:2-1 https://plato.stanford.edu/entries/artificial-intelligence/
+How machines learn | ds:6-2 ds:10-2 ds:7-1
+Language and images | ds:7-5 ds:7-4
+AI and people | ds:8-2 cs:1-3 https://www.nist.gov/itl/ai-risk-management-framework
+# cybersecurity
+Security basics | cs:14-2 sk:1-4 https://www.cisa.gov/topics/cybersecurity-best-practices
+Protecting accounts | https://www.cisa.gov/secure-our-world/use-strong-passwords https://www.cisa.gov/secure-our-world/recognize-and-report-phishing https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
+Networks and secrets | sk:1-2 https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security https://www.cisa.gov/stopransomware
+Thinking like a defender | https://owasp.org/www-project-top-ten/ https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html cs:14-3
+# python
+First steps | py:1-2 py:1-3 https://docs.python.org/3/tutorial/introduction.html
+Decisions and loops | py:4-2 py:5-2 py:5-1
+Collections and functions | py:9-1 py:10-1 py:6-1
+Building real programs | py:7-1 py:14-4 https://docs.python.org/3/library/random.html
+# java
+Getting started | https://docs.oracle.com/javase/tutorial/java/nutsandbolts/variables.html https://docs.oracle.com/javase/tutorial/java/data/strings.html https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
+Decisions and loops | https://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html https://docs.oracle.com/javase/tutorial/java/nutsandbolts/while.html
+Objects | https://docs.oracle.com/javase/tutorial/java/javaOO/classes.html https://docs.oracle.com/javase/tutorial/java/javaOO/constructors.html https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html
+Collections and algorithms | https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html py:12-1
+# web-development
+Pages with HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
+Style with CSS | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+Behavior with JavaScript | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events
+Building something real | https://www.w3.org/WAI/fundamentals/accessibility-intro/ https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website
+# data-science
+Working with data | ds:1-1 ds:1-5 ds:2-4
+Seeing patterns | ds:3-1 ds:9-1 ds:8-3
+Drawing conclusions | ds:4-3 ds:4-1 ds:6-3
+Data and people | ds:8-1 ds:8-2 ds:10-1
+# writing
+Sentences that work | wr:3-6 wr:6-6 https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html
+Style | wr:9-6 https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html
+Building an essay | wr:10-3 wr:10-6 https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html
+Research and revision | wr:13-1 wr:12-6 https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/index.html
+# literature
+How stories are built | https://www.gutenberg.org/ebooks/1064 https://www.gutenberg.org/ebooks/1342 https://www.gutenberg.org/ebooks/2148
+Meaning | https://www.gutenberg.org/ebooks/84 https://www.gutenberg.org/ebooks/1952 wr:16-3
+Poetry | https://www.gutenberg.org/ebooks/12242 https://www.gutenberg.org/ebooks/1041 https://en.wikipedia.org/wiki/Iambic_pentameter
+Drama and writing about books | https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/ https://www.folger.edu/explore/shakespeares-works/macbeth/read/ wr:16-5
+# spanish
+First words | https://en.wikibooks.org/wiki/Spanish/Lesson_1 https://en.wikipedia.org/wiki/Spanish_orthography https://www.gutenberg.org/ebooks/22065
+Describing your world | https://en.wikibooks.org/wiki/Spanish/Adjectives https://en.wikibooks.org/wiki/Spanish/Lesson_2
+Doing things | https://en.wikibooks.org/wiki/Spanish/Verbs https://en.wikipedia.org/wiki/Spanish_verbs
+Talking about yesterday, and getting around | https://en.wikipedia.org/wiki/Spanish_conjugation https://en.wikivoyage.org/wiki/Spanish_phrasebook
+# personal-finance
+Earning and spending | cm:6-13 cm:6-5 https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/
+Banking and saving | cs1:10-3 cm:6-4 https://www.fdic.gov/resources/deposit-insurance/
+Borrowing | cm:6-10 cm:6-9 https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/
+Growing and protecting | cm:6-7 https://www.investor.gov/introduction-investing https://consumer.ftc.gov/scams
+# how-to-study
+How learning works | cs1:6-1 cs1:7-6 ps:8-4
+Better notes and reading | cs1:5-3 cs1:5-2
+Managing time and attention | cs1:3-4 cs1:3-3 cs1:3-5
+Tests and staying well | cs1:6-3 cs1:11-2 cs1:11-1
+# art-history
+Learning to look | https://en.wikipedia.org/wiki/Elements_of_art https://en.wikipedia.org/wiki/Composition_(visual_arts) https://en.wikipedia.org/wiki/Fresco
+The ancient world | https://en.wikipedia.org/wiki/Lascaux https://en.wikipedia.org/wiki/Art_of_ancient_Egypt https://en.wikipedia.org/wiki/Ancient_Greek_art
+Faith and rebirth | https://en.wikipedia.org/wiki/Gothic_architecture https://en.wikipedia.org/wiki/Islamic_geometric_patterns https://en.wikipedia.org/wiki/Renaissance_art
+The modern world | https://en.wikipedia.org/wiki/Impressionism https://en.wikipedia.org/wiki/Cubism https://www.artic.edu/collection
+# music-theory
+Reading music | https://viva.pressbooks.pub/openmusictheory/chapter/notation-of-notes-clefs-and-ledger-lines/ https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter/
+Scales and keys | https://viva.pressbooks.pub/openmusictheory/chapter/major-scales/ https://viva.pressbooks.pub/openmusictheory/chapter/minor-scales/ https://en.wikipedia.org/wiki/Circle_of_fifths
+Harmony | https://viva.pressbooks.pub/openmusictheory/chapter/intervals/ https://viva.pressbooks.pub/openmusictheory/chapter/triads/ https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/
+Making music | https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/ https://en.wikipedia.org/wiki/Cadence
+# french
+First words | https://en.wikibooks.org/wiki/French/Lessons/Alphabet https://en.wikibooks.org/wiki/French/Lessons/Greetings https://en.wikipedia.org/wiki/French_orthography
+Describing your world | https://en.wikibooks.org/wiki/French/Lessons/Family
+Doing things | https://en.wikipedia.org/wiki/French_verbs https://en.wikipedia.org/wiki/French_conjugation
+Talking about yesterday, and getting around | https://en.wikipedia.org/wiki/Pass%C3%A9_compos%C3%A9 https://en.wikivoyage.org/wiki/French_phrasebook
+# health
+Taking care of your body | https://medlineplus.gov/nutrition.html https://medlineplus.gov/exerciseforchildren.html https://medlineplus.gov/healthysleep.html
+Mind and feelings | https://988lifeline.org/ https://medlineplus.gov/teenmentalhealth.html https://medlineplus.gov/stress.html
+Avoiding harm | https://medlineplus.gov/vaccines.html https://medlineplus.gov/firstaid.html https://medlineplus.gov/cpr.html
+Making good choices | https://medlineplus.gov/evaluatinghealthinformation.html https://medlineplus.gov/talkingwithyourdoctor.html https://ourworldindata.org/life-expectancy
+# philosophy
+Thinking clearly | ip:1-1 ip:5-3 ip:5-5
+Knowledge and reality | ip:7-2 ip:7-4 ip:6-2 https://plato.stanford.edu/entries/descartes-epistemology/
+Right and wrong | ip:9-2 ip:9-3 ip:9-4
+Living together | ip:6-4 ip:10-3 https://plato.stanford.edu/entries/original-position/ https://www.gutenberg.org/ebooks/34901
+# test-prep
+How big tests work | https://satsuite.collegeboard.org/sat https://www.act.org/content/act/en/products-and-services/the-act.html cs1:6-1
+Reading and writing questions | https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html
+Math questions | ea:3-1 ia:2-2 pc:5-4
+Test day and beyond | cs1:6-3 https://studentaid.gov/
+# marine-biology
+The living ocean | https://oceanservice.noaa.gov/facts/exploration.html https://oceanservice.noaa.gov/education/tutorial_tides/ https://oceanservice.noaa.gov/education/tutorial_currents/
+From plankton to whales | https://oceanservice.noaa.gov/facts/plankton.html bio:28-2 bio:28-3 bio:29-2
+Places full of life | https://oceanservice.noaa.gov/education/tutorial_corals/ https://oceanservice.noaa.gov/education/tutorial_estuaries/ bio:44-4
+People and the ocean | https://oceanservice.noaa.gov/facts/acidification.html https://www.fisheries.noaa.gov/insight/understanding-fisheries-management-united-states bio:47-3
+# world-religions
+Studying religion | hu:13-1 hu:13-2 hu:13-4 https://www.bbc.co.uk/religion/religions/
+Traditions from India | w1:5-4 https://education.nationalgeographic.org/resource/buddhism/ https://en.wikipedia.org/wiki/Sikhism
+Three faiths of Abraham | w1:4-4 w1:11-1 https://en.wikipedia.org/wiki/Christianity
+Religion in the world | w1:5-1 so:15-2 https://www.pewresearch.org/religion/
+# public-speaking
+Getting ready | https://www.toastmasters.org/resources/public-speaking-tips
+Building the talk | https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html
+Giving the talk | https://www.americanrhetoric.com/ https://www.toastmasters.org/resources/public-speaking-tips
+Kinds of speaking | https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/aristotles_rhetorical_situation.html ip:5-5 https://www.americanrhetoric.com/
+# forensic-science
+At the scene | https://nij.ojp.gov/topics/forensics https://www.nist.gov/forensic-science
+Traces of people | https://www.genome.gov/genetics-glossary/DNA-Fingerprinting bio:17-1
+In the lab | https://www.nist.gov/spo/forensic-science-program ch:1-1
+From evidence to justice | https://innocenceproject.org/ st:3-1 https://en.wikipedia.org/wiki/Prosecutor%27s_fallacy
+# business
+What a business does | en:1-1 en:5-1 en:5-2 en:10-1
+Selling | en:8-1 en:8-2 bu:11-9 bu:12-5
+Money | en:9-1 en:9-3 bu:14-4 bu:14-5 https://www.sba.gov/business-guide
+Running it right | bu:4-1 en:13-1 bu:6-4 en:13-7 https://www.uspto.gov/trademarks/basics/what-trademark
+# linear-algebra
+Vectors and equations | pc:8-8 pc:9-1 https://immersivemath.com/ila/index.html
+Matrices | pc:9-5 pc:9-6 pc:9-7
+Spaces | https://textbooks.math.gatech.edu/ila/ https://hefferon.net/linearalgebra/
+Big ideas and uses | https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/ https://textbooks.math.gatech.edu/ila/
+# german
+First words | https://learngerman.dw.com/en/learn-german/s-9528 https://en.wikibooks.org/wiki/German/Lesson_1
+Building sentences | https://en.wikibooks.org/wiki/German/Grammar https://en.wikibooks.org/wiki/German/Grammar/Nouns https://en.wikibooks.org/wiki/German/Grammar/Verbs
+Daily life | https://en.wikibooks.org/wiki/German/Level_I https://en.wikivoyage.org/wiki/German_phrasebook
+Out and about | https://en.wikipedia.org/wiki/German_language https://en.wikivoyage.org/wiki/Germany
+# latin
+How Latin works | https://en.wikibooks.org/wiki/Latin/Lesson_1-Nominative https://en.wikipedia.org/wiki/Latin_declension
+Verbs and more nouns | https://en.wikibooks.org/wiki/Latin https://en.wikipedia.org/wiki/Latin_conjugation
+Romans at home and at war | w1:7-1 w1:6-4 https://en.wikipedia.org/wiki/Domus
+Latin after Rome | https://en.wikipedia.org/wiki/List_of_Latin_phrases_(full) https://en.wikipedia.org/wiki/Romance_languages
+# mythology
+What myths do | https://en.wikipedia.org/wiki/Comparative_mythology https://en.wikipedia.org/wiki/Hero's_journey https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+Greece and Rome | https://www.theoi.com/greek-mythology/olympian-gods.html https://www.gutenberg.org/ebooks/1727 https://www.gutenberg.org/ebooks/2199
+Egypt and the North | https://en.wikipedia.org/wiki/Osiris_myth https://norse-mythology.org/gods-and-creatures/ https://norse-mythology.org/tales/ragnarok/
+Around the world | https://en.wikipedia.org/wiki/Popol_Vuh https://en.wikipedia.org/wiki/Anansi https://en.wikipedia.org/wiki/Ramayana
+# genetics
+Mendel's rules | bio:12-1 bio:12-2 bio:12-3 https://learn.genetics.utah.edu/content/basics/
+DNA at work | bio:14-2 bio:14-3 bio:15-1 bio:15-5
+Changes and health | https://medlineplus.gov/genetics/understanding/inheritance/ https://medlineplus.gov/genetics/understanding/mutationsanddisorders/ https://www.genome.gov/genetics-glossary/Pedigree
+Genetics today | https://learn.genetics.utah.edu/content/labs/pcr/ https://learn.genetics.utah.edu/content/labs/gel/ https://medlineplus.gov/genetics/understanding/genomicresearch/genomeediting/
+# engineering
+Thinking like an engineer | https://www.teachengineering.org/design/designprocess https://en.wikipedia.org/wiki/Decision-matrix_method
+Drawing and measuring | https://science.nasa.gov/mission/mars-climate-orbiter/ https://www.nist.gov/pml/owm/metric-si https://en.wikipedia.org/wiki/Orthographic_projection
+Forces, materials and machines | https://en.wikipedia.org/wiki/Structural_load ph:9-3 https://en.wikipedia.org/wiki/Truss
+Build, test, improve | https://www.nspe.org/career-growth/ethics/code-ethics https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse
+# african-american-history
+Africa and slavery | https://www.slavevoyages.org/voyage/about w1:15-1 us:3-3
+Freedom and its limits | https://www.nps.gov/subjects/undergroundrailroad/what-is-the-underground-railroad.htm https://www.archives.gov/milestone-documents/13th-amendment https://www.loc.gov/exhibits/african-american-odyssey/reconstruction.html us:16-4
+Migration and movement | https://www.archives.gov/research/african-americans/migrations/great-migration https://guides.loc.gov/harlem-renaissance https://www.archives.gov/milestone-documents/brown-v-board-of-education https://www.archives.gov/milestone-documents/voting-rights-act
+From Black Power to today | https://www.archives.gov/research/african-americans/black-power https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/ https://history.house.gov/Exhibitions-and-Publications/BAIC/Black-Americans-in-Congress/
+# spanish-2
+Telling what happened | https://en.wikipedia.org/wiki/Spanish_verbs https://en.wikibooks.org/wiki/Spanish
+Daily life in detail | https://en.wikipedia.org/wiki/Spanish_pronouns https://en.wikipedia.org/wiki/Spanish_object_pronouns
+Plans, wishes and advice | https://en.wikipedia.org/wiki/Subjunctive_mood_in_Spanish
+The Spanish-speaking world | https://en.wikipedia.org/wiki/Spanish_dialects_and_varieties https://en.wikipedia.org/wiki/Arabic_language_influence_on_the_Spanish_language https://www.gutenberg.org/ebooks/996
+# native-american-history
+Before 1492 | https://www.nps.gov/chcu/index.htm https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm us:1-1
+Contact and conflict | https://www.archives.gov/research/native-americans/treaties https://en.wikipedia.org/wiki/Pueblo_Revolt us:2-3
+Removal and resistance | https://www.nps.gov/trte/index.htm https://www.archives.gov/milestone-documents/dawes-act https://www.archives.gov/education/lessons/fed-indian-policy us:17-4
+Nations today | https://www.ncai.org/ https://www.nps.gov/alca/index.htm https://en.wikipedia.org/wiki/McGirt_v._Oklahoma
+# media-literacy
+Who made this, and why? | https://medialiteracynow.org/ https://newslit.org/ https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+Checking facts | https://hapgood.us/2019/06/19/sift-the-four-moves/ https://en.wikipedia.org/wiki/Fact-checking
+Numbers and persuasion | https://en.wikipedia.org/wiki/Misleading_graph https://en.wikipedia.org/wiki/Propaganda_techniques https://en.wikipedia.org/wiki/Confirmation_bias
+Taking part | https://creativecommons.org/share-your-work/cclicenses/ https://www.copyright.gov/fair-use/ https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+# discrete-math
+Logic and sets | cm:2-1 cm:2-4 cm:1-4
+Counting | cm:7-1 cm:7-2 cm:7-3
+Patterns and proof | https://en.wikipedia.org/wiki/Mathematical_proof https://en.wikipedia.org/wiki/Fibonacci_sequence https://en.wikipedia.org/wiki/Mathematical_induction
+Graphs and numbers | cm:12-1 cm:12-2 cm:12-5 https://en.wikipedia.org/wiki/Seven_Bridges_of_Königsberg
+# nutrition
+What food is made of | https://medlineplus.gov/nutrition.html https://www.nutrition.gov/
+Eating well | https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label https://medlineplus.gov/dietaryfiber.html
+In the kitchen | https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program
+Food, body and mind | https://medlineplus.gov/eatingdisorders.html https://medlineplus.gov/dietarysupplements.html https://988lifeline.org/
+# film-studies
+The language of the shot | https://filmanalysis.yale.edu/ https://en.wikipedia.org/wiki/Shot_(filmmaking) https://en.wikipedia.org/wiki/Rule_of_thirds
+Putting shots together | https://en.wikipedia.org/wiki/180-degree_rule https://en.wikipedia.org/wiki/Kuleshov_effect https://en.wikipedia.org/wiki/Foley_(sound_design)
+A short history of film | https://en.wikipedia.org/wiki/History_of_film https://en.wikipedia.org/wiki/French_New_Wave
+Making and judging | https://en.wikipedia.org/wiki/Three-act_structure https://en.wikipedia.org/wiki/Storyboard
+# multivariable-calculus
+Space and curves | c3:2-3 c3:2-4 c3:3-3 c3:4-1
+Derivatives | c3:4-3 c3:4-6 c3:4-7 c3:4-8
+Multiple integrals | c3:5-2 c3:5-3 c3:5-4 c3:5-6
+Vector fields | c3:6-2 c3:6-4 c3:6-5 c3:6-8
+# organic-chemistry
+Carbon and structure | oc:1-6 oc:1-12 oc:3-1 oc:3-4
+Shape and electrons | oc:5-1 oc:2-4 oc:2-9 oc:6-5
+Core reactions | oc:11-2 oc:11-4 oc:11-7
+Rings, carbonyls and life | oc:15-2 oc:15-3 oc:19-4 oc:21-6
+# neuroscience
+Signals | bn:1-1 bn:2-4 bn:3-1
+A map of the brain | bn:1-4 bn:6-1 bn:10-3
+The changing brain | bn:18-1 bn:15-3 bn:5-4
+Trouble and tools | https://www.brainfacts.org/ bn:14-4 https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
+# latin-american-history
+Before 1500 | w1:8-2 w1:8-3
+Conquest and colony | w2:6-1 w2:8-3 w2:8-4
+Independence and after | w2:7-3 https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence https://www.archives.gov/milestone-documents/monroe-doctrine
+Revolution to today | https://en.wikipedia.org/wiki/Mexican_Revolution https://en.wikipedia.org/wiki/Mothers_of_the_Plaza_de_Mayo https://en.wikipedia.org/wiki/Cuban_Revolution
+# creative-writing
+Getting started | https://owl.purdue.edu/owl/subject_specific_writing/creative_writing/index.html
+Fiction | https://en.wikipedia.org/wiki/Dramatic_structure https://en.wikipedia.org/wiki/Subtext
+Poetry | https://poets.org/glossary
+Finishing | https://en.wikipedia.org/wiki/Creative_nonfiction
+# college-and-careers
+Finding a direction | https://www.mynextmove.org/explore/ip cs1:12-1 cs1:4-1
+Applying to college | https://collegescorecard.ed.gov/ https://studentaid.gov/h/apply-for-aid/fafsa cs1:10-5
+Getting a job | https://www.usa.gov/job-search cs1:12-2
+Doing well at work | https://www.irs.gov/individuals/tax-withholding-estimator cs1:10-1
+# geology
+Minerals and rocks | https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral https://en.wikipedia.org/wiki/Rock_cycle https://www.nps.gov/subjects/geology/rocks-and-minerals.htm
+A restless planet | https://pubs.usgs.gov/gip/dynamic/dynamic.html https://earthquake.usgs.gov/earthquakes/map/ https://www.usgs.gov/programs/VHP
+Deep time | https://www.nps.gov/subjects/geology/time-scale.htm https://pubs.usgs.gov/gip/geotime/ https://ucmp.berkeley.edu/help/timeform.php
+Shaping the surface | https://www.usgs.gov/special-topics/water-science-school https://www.usgs.gov/programs/landslide-hazards
+# microbiology
+Meet the microbes | mb:1-1 mb:1-3 mb:2-4
+How bacteria live | mb:3-3 mb:9-1 mb:14-5
+Viruses and other agents | mb:6-1 mb:6-4 mb:5-1
+Microbes and us | mb:17-1 mb:13-1 mb:4-1
+# ancient-history
+The first cities | w1:2-3 w1:3-2 w1:3-3
+China, India and Persia | w1:5-1 w1:5-4 w1:4-3
+Greece | w1:6-2 w1:6-3
+Rome and beyond | w1:6-4 w1:6-5 w1:7-1 w1:7-4
+# journalism
+What news is | https://www.spj.org/spj-code-of-ethics/ https://splc.org/ https://www.uscourts.gov/about-federal-courts/educational-resources
+Reporting | https://www.foia.gov/ https://www.rcfp.org/open-government-guide/ https://newslit.org/
+Writing the story | https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/index.html https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)
+Doing it right | https://www.spj.org/spj-code-of-ethics/ https://ethics.npr.org/
+# theater
+What theater is | https://en.wikipedia.org/wiki/History_of_theatre https://www.folger.edu/explore/shakespeares-works/
+Acting | https://en.wikipedia.org/wiki/Stanislavski%27s_system https://en.wikipedia.org/wiki/Improvisational_theatre
+Behind the scenes | https://en.wikipedia.org/wiki/Stage_management https://en.wikipedia.org/wiki/Blocking_(stage) https://en.wikipedia.org/wiki/Stage_lighting
+Making your own | https://www.folger.edu/explore/shakespeares-works/ https://www.copyright.gov/what-is-copyright/
+# game-design
+What makes a game | https://en.wikipedia.org/wiki/MDA_framework https://en.wikipedia.org/wiki/Flow_(psychology)
+Designing | https://en.wikipedia.org/wiki/Game_balance https://en.wikipedia.org/wiki/Level_(video_games)
+Building | https://scratch.mit.edu/ https://docs.godotengine.org/en/stable/getting_started/introduction/index.html https://gameprogrammingpatterns.com/game-loop.html
+Testing and sharing | https://gameaccessibilityguidelines.com/ https://itch.io/
+# meteorology
+The air above us | https://en.wikipedia.org/wiki/Atmosphere_of_Earth https://en.wikipedia.org/wiki/Coriolis_force
+Water in the sky | https://en.wikipedia.org/wiki/List_of_cloud_types https://en.wikipedia.org/wiki/Weather_front https://www.weather.gov/arx/why_dewpoint_vs_humidity
+Storms | https://www.weather.gov/safety/lightning https://www.nssl.noaa.gov/education/svrwx101/tornadoes/ https://www.nhc.noaa.gov/aboutsshws.php
+Forecast and climate | https://oceanservice.noaa.gov/facts/ninonina.html https://science.nasa.gov/climate-change/evidence/ https://en.wikipedia.org/wiki/Ensemble_forecasting
+# differential-equations
+First steps | c2:4-1 c2:4-2 https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+First-order equations | c2:4-3 c2:4-4 c2:4-5
+Second-order equations | c3:7-1 c3:7-2 c3:7-3
+Systems and transforms | https://tutorial.math.lamar.edu/Classes/DE/LaplaceIntro.aspx https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations https://en.wikipedia.org/wiki/Phase_plane
+# african-history
+Beginnings and old kingdoms | https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens https://en.wikipedia.org/wiki/Kingdom_of_Aksum https://en.wikipedia.org/wiki/Kingdom_of_Kush
+Gold, books and ports | https://en.wikipedia.org/wiki/Mali_Empire https://en.wikipedia.org/wiki/Great_Zimbabwe https://en.wikipedia.org/wiki/Swahili_coast
+Slavery and conquest | https://www.slavevoyages.org/ https://en.wikipedia.org/wiki/Battle_of_Adwa https://en.wikipedia.org/wiki/Berlin_Conference
+Freedom and today | https://en.wikipedia.org/wiki/Decolonisation_of_Africa https://en.wikipedia.org/wiki/Apartheid https://ourworldindata.org/child-mortality
+# everyday-law
+How law works | https://www.uscourts.gov/about-federal-courts/types-cases https://www.law.cornell.edu/wex/burden_of_proof
+Promises and money | https://www.law.cornell.edu/wex/contract https://consumer.ftc.gov/articles/debt-collection-faqs https://www.identitytheft.gov/
+Work, home and the road | https://www.dol.gov/general/topic/youthlabor https://www.eeoc.gov/youth https://www.law.cornell.edu/wex/landlord-tenant_law
+Police, privacy and help | https://www.law.cornell.edu/wex/miranda_warning https://www.lawhelp.org/ https://takeitdown.ncmec.org/
+# photography
+Seeing | https://en.wikipedia.org/wiki/Rule_of_thirds https://en.wikipedia.org/wiki/Golden_hour_(photography)
+The camera | https://en.wikipedia.org/wiki/Exposure_(photography) https://en.wikipedia.org/wiki/Depth_of_field
+Subjects | https://www.loc.gov/rr/print/list/128_migm.html https://en.wikipedia.org/wiki/Portrait_photography
+After the click | https://en.wikipedia.org/wiki/History_of_photography https://creativecommons.org/share-your-work/cclicenses/ https://www.copyright.gov/engage/photographers/
+# asian-history
+Early India and China | https://en.wikipedia.org/wiki/Indus_Valley_Civilisation https://en.wikipedia.org/wiki/Ashoka https://en.wikipedia.org/wiki/Qin_dynasty
+Roads, faiths and golden ages | https://en.wikipedia.org/wiki/Song_dynasty https://en.wikipedia.org/wiki/Silk_Road https://en.wikipedia.org/wiki/Hangul
+Great empires | https://en.wikipedia.org/wiki/Mongol_Empire https://en.wikipedia.org/wiki/Mughal_Empire https://en.wikipedia.org/wiki/Edo_period
+The modern age | https://history.state.gov/milestones/1830-1860/opening-to-japan https://history.state.gov/milestones/1945-1952/chinese-rev https://en.wikipedia.org/wiki/Partition_of_India
+# critical-thinking
+Arguments | https://plato.stanford.edu/entries/argument/ https://iep.utm.edu/val-snd/
+The tools of logic | https://en.wikipedia.org/wiki/De_Morgan%27s_laws https://en.wikipedia.org/wiki/Contraposition https://en.wikipedia.org/wiki/Necessity_and_sufficiency
+Bad reasoning | https://iep.utm.edu/fallacy/ https://plato.stanford.edu/entries/fallacies/ https://en.wikipedia.org/wiki/Cognitive_bias
+Thinking well in life | https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation https://en.wikipedia.org/wiki/Base_rate_fallacy https://en.wikipedia.org/wiki/Pre-mortem
+# modern-physics
+Relativity | ph:10-1 https://en.wikipedia.org/wiki/Time_dilation https://www.ligo.caltech.edu/page/what-are-gw
+Quanta | ph:21-2 https://en.wikipedia.org/wiki/Photoelectric_effect https://en.wikipedia.org/wiki/Double-slit_experiment
+The nucleus | ph:22-4 https://www.energy.gov/science/doe-explainsfusion-energy-science https://www.epa.gov/radiation/radiation-basics
+Particles and open questions | ph:23-2 https://home.cern/science/physics/standard-model https://home.cern/science/physics/antimatter https://science.nasa.gov/dark-matter/
+# graphic-design
+Seeing like a designer | https://edu.gcfglobal.org/en/beginning-graphic-design/fundamentals-of-design/1/ https://en.wikipedia.org/wiki/Visual_hierarchy
+Type | https://edu.gcfglobal.org/en/beginning-graphic-design/typography/1/ https://practicaltypography.com/typography-in-ten-minutes.html
+Color and space | https://edu.gcfglobal.org/en/beginning-graphic-design/color/1/ https://webaim.org/resources/contrastchecker/ https://edu.gcfglobal.org/en/beginning-graphic-design/layout-and-composition/1/
+Making real things | https://edu.gcfglobal.org/en/beginning-graphic-design/branding-and-identity/1/ https://en.wikipedia.org/wiki/Swoosh
+# italian
+First words | https://en.wikipedia.org/wiki/Italian_orthography https://en.wiktionary.org/wiki/Appendix:Italian_pronunciation
+People and things | https://en.wikipedia.org/wiki/Italian_grammar
+Every day | https://en.wikipedia.org/wiki/Italian_conjugation https://en.wikipedia.org/wiki/Italian_meal_structure
+Out and about | https://en.wikipedia.org/wiki/Italian_language https://en.wikipedia.org/wiki/Languages_of_Italy
+# entrepreneurship
+Finding an idea | en:4-1 en:6-1 https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis
+Testing it | en:10-1 https://en.wikipedia.org/wiki/Minimum_viable_product
+The money | en:9-1 https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
+Running it | en:8-1 https://www.sba.gov/business-guide/launch-your-business/choose-business-structure https://www.uspto.gov/trademarks/basics/what-trademark
+# public-health
+The health of everyone | https://www.cdcfoundation.org/what-public-health https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak https://www.who.int/health-topics/social-determinants-of-health
+Outbreaks | https://en.wikipedia.org/wiki/Outbreak https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work https://en.wikipedia.org/wiki/Herd_immunity
+Finding out | https://en.wikipedia.org/wiki/Sensitivity_and_specificity https://en.wikipedia.org/wiki/Cohort_study https://en.wikipedia.org/wiki/Prevalence
+Better odds | https://988lifeline.org/ https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance https://www.nimh.nih.gov/health/statistics/mental-illness
+# architecture
+Reading a building | https://en.wikipedia.org/wiki/Vitruvius https://en.wikipedia.org/wiki/Architectural_drawing
+How buildings stand | https://en.wikipedia.org/wiki/Arch https://en.wikipedia.org/wiki/Reinforced_concrete https://en.wikipedia.org/wiki/Vernacular_architecture
+A short history | https://en.wikipedia.org/wiki/Pantheon,_Rome https://en.wikipedia.org/wiki/Gothic_architecture https://en.wikipedia.org/wiki/Bauhaus
+Designing your own | https://www.ada.gov/law-and-regs/design-standards/2010-stds/ https://en.wikipedia.org/wiki/Passive_solar_building_design
+
+# linguistics
+The science of language | https://www.linguisticsociety.org/what-linguistics https://en.wikipedia.org/wiki/Language_acquisition https://www.nidcd.nih.gov/health/american-sign-language
+Sounds | https://en.wikipedia.org/wiki/International_Phonetic_Alphabet https://en.wikipedia.org/wiki/Phoneme https://www.ipachart.com/
+Words and sentences | https://en.wikipedia.org/wiki/Morpheme https://plato.stanford.edu/entries/pragmatics/ https://en.wikipedia.org/wiki/Syntax
+Language in the world | https://en.wikipedia.org/wiki/Endangered_language https://en.wikipedia.org/wiki/Great_Vowel_Shift https://en.wikipedia.org/wiki/Indo-European_languages
+
+# anthropology
+Seeing people | https://openstax.org/books/introduction-anthropology/pages/1-introduction https://openstax.org/books/introduction-anthropology/pages/2-4-participant-observation-and-interviewing https://en.wikipedia.org/wiki/Body_Ritual_among_the_Nacirema
+Where we came from | https://humanorigins.si.edu/evidence/human-fossils/species https://en.wikipedia.org/wiki/Lucy_(Australopithecus) https://en.wikipedia.org/wiki/Jane_Goodall
+Reading the ground | https://en.wikipedia.org/wiki/Radiocarbon_dating https://en.wikipedia.org/wiki/Archaeology https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe
+Ways of living | https://en.wikipedia.org/wiki/Kula_ring https://en.wikipedia.org/wiki/Potlatch https://en.wikipedia.org/wiki/Rite_of_passage
+
+# middle-eastern-history
+Old lands | https://en.wikipedia.org/wiki/Fertile_Crescent https://en.wikipedia.org/wiki/Achaemenid_Empire https://en.wikipedia.org/wiki/Early_Muslim_conquests
+Learning and power | https://en.wikipedia.org/wiki/House_of_Wisdom https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut https://en.wikipedia.org/wiki/Ottoman_Empire
+New borders | https://en.wikipedia.org/wiki/Tanzimat https://en.wikipedia.org/wiki/Armenian_genocide https://avalon.law.yale.edu/20th_century/balfour.asp
+Our times | https://history.state.gov/milestones/1945-1952/arab-israeli-war https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat https://en.wikipedia.org/wiki/Arab_Spring
+
+# electronics
+Current in a loop | https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law https://en.wikipedia.org/wiki/Series_and_parallel_circuits https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc
+Parts on the bench | https://learn.sparkfun.com/tutorials/resistors https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds https://learn.sparkfun.com/tutorials/transistors
+Yes and no | https://en.wikipedia.org/wiki/Logic_gate https://en.wikipedia.org/wiki/Flip-flop_(electronics) https://learn.sparkfun.com/tutorials/analog-to-digital-conversion
+Build things | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard https://en.wikipedia.org/wiki/Arduino https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter
+
+# databases
+Tables and questions | https://sqlbolt.com/ https://en.wikipedia.org/wiki/Relational_database https://www.sqlite.org/lang_select.html
+Counting and grouping | https://sqlbolt.com/lesson/select_queries_with_aggregates https://www.w3schools.com/sql/sql_groupby.asp https://www.sqlite.org/lang_aggfunc.html
+Joining tables | https://sqlbolt.com/lesson/select_queries_with_joins https://en.wikipedia.org/wiki/Join_(SQL) https://en.wikipedia.org/wiki/Foreign_key
+Design and care | https://en.wikipedia.org/wiki/Database_normalization https://owasp.org/www-community/attacks/SQL_Injection https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
