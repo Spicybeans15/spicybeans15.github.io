@@ -58,12 +58,12 @@ test('a draft is never used until it is approved, and edits are what gets used',
   assert.equal((await x.req('POST', `/notebooks/${id}/notes`)).json.notes, 'Generated notes [1]');
   assert.match(x.calls[0].at(-1).content, /\[1\] Fixed transcript/);
 });
-test('sections unlock in order and answers stay hidden until earned', async (t) => {
+test('any section can be opened and answers stay hidden until earned', async (t) => {
   const x = await setup(t), { u } = await ready(x);
   let b = (await x.req('POST', `${u}/route`)).json;
   assert.equal(b.title, 'Cells');
   const [one, two] = b.sections;
-  assert.equal((await x.req('POST', `${u}/sections/${two.id}/open`)).status, 409);
+  assert.equal((await x.req('POST', `${u}/sections/${two.id}/open`)).status, 200);
   b = (await x.req('POST', `${u}/sections/${one.id}/open`)).json;
   const checks = b.sections[0].checks;
   assert.deepEqual(Object.keys(checks[0]), ['question', 'options']);
@@ -372,7 +372,6 @@ test('a lesson is taught on the whiteboard, and carries on after a stop', async 
   const x = await setup(t, { async *stream(m) { asks.push(m); yield '{"say":"Cells are small.","draw":[{"op":"title","text":"Cells"}],"passages":[1]}\n{"say":"They have walls.","draw":[],"passages":[]}\n'; } });
   const { u } = await ready(x);
   const s = (await x.req('POST', `${u}/route`, {})).json.sections;
-  assert.notEqual((await x.req('POST', `${u}/explain`, { section: s[1].id })).status, 200);
   const steps = (await x.req('POST', `${u}/explain`, { section: s[0].id })).text.trim().split('\n').map((l) => JSON.parse(l));
   assert.ok(steps.filter((l) => l.step).length >= 2);
   let b = (await x.req('GET', u)).json;

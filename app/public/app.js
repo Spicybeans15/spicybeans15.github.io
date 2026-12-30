@@ -408,7 +408,7 @@ const pages = {
     const cur = nb.sections.find((s) => s.id === openSection) || next;
     const again = h('button', { class: 'link', onclick: (e) => { if (!confirm('Plan the route again from all your current material? Your progress on these sections will be cleared.')) return; busy(e.target, 'Planning', async () => { const at = location.hash; if (adopt(await api('POST', `${base()}/route`)) && location.hash === at) { openSection = null; paint(); } drawShelf(); }); } }, 'Plan the route again');
     const pace = paceSelect(h, nb.pace, async (e) => { try { await api('PATCH', base(), { pace: Number(e.target.value) }); await render(); } catch (err) { toast(err.message); } });
-    return [progressLine(), testCard({ h, api, toast, icon, nb, plural, refresh: render }), routeMap(), lesson(cur), h('div', { class: 'row between' }, h('label', { class: 'field pace' }, 'New lessons', pace), !nb.course && again)];
+    return [progressLine(), testCard({ h, api, toast, icon, nb, plural, refresh: render }), routeMap(), h('div', { id: 'lesson', class: 'stack wide', tabindex: '-1', role: 'region', 'aria-label': 'Lesson' }, cur !== next && !cur.done && !nb.nextAt && h('p', { class: 'soft small' }, `You can start anywhere. The route suggests “${next.title}” first.`), lesson(cur)), h('div', { class: 'row between' }, h('label', { class: 'field pace' }, 'New lessons', pace), !nb.course && again)];
   },
   notes() {
     const area = h('textarea', { rows: 22, value: nb.notes, 'aria-label': 'Notes in Markdown' });
@@ -522,7 +522,8 @@ const pages = {
 // The route as a winding trail. It folds onto new rows to fit, so it never needs sideways scrolling.
 // A textbook's route is split into its units, each under its own heading.
 const unitsOf = (list) => list.reduce((all, s) => { if (all.length && all.at(-1).title === s.chapter) all.at(-1).list.push(s); else all.push({ title: s.chapter, list: [s] }); return all; }, []);
-function routeMap() {
+function routeMap() { return h('div', { class: 'route-map stack wide' }, routeParts()); }
+function routeParts() {
   const all = unitsOf(nb.sections); if (all.length < 2 || all.some((u) => !u.title)) return trail(nb.sections, 0);
   const now = nb.sections.find((s) => !s.done); let from = 0;
   const parts = all.map((u, i) => { const done = u.list.filter((s) => s.done).length, here = u.list.includes(now), at = from; from += u.list.length;
@@ -533,7 +534,7 @@ function trail(list, offset) {
   const next = nb.sections.find((s) => !s.done) || nb.sections.at(-1), cur = nb.sections.find((s) => s.id === openSection) || next;
   const reached = list.every((s) => s.done) ? list.length - 1 : list.indexOf(next);
   const stops = list.map((s, i) => {
-    const b = h('button', { class: `stop ${s.done ? 'done' : s === next ? 'now' : ''}`, disabled: !s.done && s !== next, 'aria-pressed': String(s === cur), onclick: () => { openSection = s.id; paint(); $('.trail [aria-pressed=true]')?.focus(); } }, h('span', {}, s.title));
+    const b = h('button', { class: `stop ${s.done ? 'done' : s === next ? 'now' : 'later'}`, type: 'button', 'aria-pressed': String(s === cur), onclick: () => { openSection = s.id; paint(); const at = $('#lesson'); at?.focus({ preventScroll: true }); at?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } }, h('span', {}, s.title));
     b.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 43 41H5Z"/><text x="24" y="35">${offset + i + 1}</text></svg>`);
     return b;
   });
@@ -587,7 +588,7 @@ function lesson(s) {
       nb.mistakes = r.mistakes;
       if (!r.passed) { after.replaceChildren(h('p', {}, 'Look again at the ones marked wrong, then try once more.')); return; }
       const first = !s.done; s.done = 1; s.done_at ??= Date.now(); nb.nextAt = r.nextAt; drawShelf();
-      const book = nb; api('GET', base()).then((got) => { book.cards = got.cards; }).catch(() => {}); openSection = s.id; $('#progress')?.replaceWith(progressLine()); $('.trail')?.replaceWith(trail()); burst($('.trail [aria-pressed=true]'));
+      const book = nb; api('GET', base()).then((got) => { book.cards = got.cards; }).catch(() => {}); openSection = s.id; $('#progress')?.replaceWith(progressLine()); $('.route-map')?.replaceWith(routeMap()); burst($('.trail [aria-pressed=true]'));
       const next = nb.sections.find((x) => !x.done), chapterDone = s.chapter && nb.sections.every((x) => x.chapter !== s.chapter || x.done);
       if (first) { if (!next) celebrate(`You finished ${nb.title}!`, 'Every lesson done. That is a real climb.', true); else if (chapterDone) celebrate('Chapter complete!', s.chapter, true); else celebrate('Lesson done!', 'Its questions come back as cards tomorrow.'); }
       if (next && nb.nextAt) { after.replaceChildren(restCard({ h, nb, clockWords })); return; }

@@ -17,3 +17,5 @@ section { margin-top: 3rem; display: grid; gap: 1.1rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1rem; } .card { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 1.3rem; display: grid; gap: .4rem; align-content: start; } .card p { color: var(--soft); }
 .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 200px), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; } .books svg { display: block; width: 100%; height: auto; border-radius: 14px; } .books span { display: block; margin-top: .4rem; font-weight: 700; }
 footer { border-top: 1px solid var(--line); margin-top: 3.5rem; padding: 1.4rem 0 2.6rem; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+
+a.go { display: inline-block; background: #ffa25c; color: #2a1206; font-weight: 700; padding: .8rem 1.5rem; border-radius: 14px; text-decoration: none; } a.go:hover { background: #ffb67f; }

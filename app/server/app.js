@@ -620,7 +620,6 @@ export function createApp({ db, ai, dataDir, now = Date.now, autoCards = false, 
   const section = (b, sid) => {
     const all = db.all('SELECT * FROM sections WHERE notebook_id = ? ORDER BY position', b.id);
     const s = all.find((x) => x.id === Number(sid)) ?? fail('That section no longer exists.', 404);
-    if (all.some((x) => x.position < s.position && !x.done)) fail('Finish the earlier sections first.', 409);
     return { s, all };
   };
   const begun = (s) => db.run('UPDATE sections SET started_at = COALESCE(started_at, ?) WHERE id = ? AND done = 0', now(), s.id);
