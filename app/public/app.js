@@ -387,10 +387,10 @@ function needMaterial() {
     h('a', { class: 'btn go', href: draft ? `#/n/${nb.id}/sources/${draft.id}` : `#/n/${nb.id}/sources` }, draft ? 'Check it now' : 'Add material'));
 }
 
-let openSection = null;
 const kit = () => ({ h, api, busy, toast, go, prose, cite, icon, inline, ring, clock, plural, questions, adopt, nb, live: status.live, repaint: () => paint(), needCards: () => (hasMaterial() ? h('div', { class: 'notice stack' }, h('p', {}, 'Games use your cards, and you need at least four.'), h('a', { class: 'btn go', href: `#/n/${nb.id}/cards` }, 'Make some cards')) : needMaterial()) });
 const pages = {
-  route() {
+  route(sid) {
+    const picked = nb.sections.find((s) => s.id === Number(sid)); if (picked) return lessonPage(picked);
     if (!nb.sections.length) {
       if (!hasMaterial()) return [needMaterial()];
       const pace = paceSelect(h, nb.pace || 1);
@@ -405,10 +405,9 @@ const pages = {
         }) }, nb.passages.length && !nb.notes.trim() ? 'Make lessons and notes' : 'Make lessons'))];
     }
     const next = nb.sections.find((s) => !s.done) || nb.sections.at(-1);
-    const cur = nb.sections.find((s) => s.id === openSection) || next;
-    const again = h('button', { class: 'link', onclick: (e) => { if (!confirm('Plan the route again from all your current material? Your progress on these sections will be cleared.')) return; busy(e.target, 'Planning', async () => { const at = location.hash; if (adopt(await api('POST', `${base()}/route`)) && location.hash === at) { openSection = null; paint(); } drawShelf(); }); } }, 'Plan the route again');
+    const again = h('button', { class: 'link', onclick: (e) => { if (!confirm('Plan the route again from all your current material? Your progress on these sections will be cleared.')) return; busy(e.target, 'Planning', async () => { const at = location.hash; if (adopt(await api('POST', `${base()}/route`)) && location.hash === at) paint(); drawShelf(); }); } }, 'Plan the route again');
     const pace = paceSelect(h, nb.pace, async (e) => { try { await api('PATCH', base(), { pace: Number(e.target.value) }); await render(); } catch (err) { toast(err.message); } });
-    return [progressLine(), testCard({ h, api, toast, icon, nb, plural, refresh: render }), routeMap(), h('div', { id: 'lesson', class: 'stack wide', tabindex: '-1', role: 'region', 'aria-label': 'Lesson' }, cur !== next && !cur.done && !nb.nextAt && h('p', { class: 'soft small' }, `You can start anywhere. The route suggests “${next.title}” first.`), lesson(cur)), h('div', { class: 'row between' }, h('label', { class: 'field pace' }, 'New lessons', pace), !nb.course && again)];
+    return [progressLine(), testCard({ h, api, toast, icon, nb, plural, refresh: render }), nb.nextAt ? restCard({ h, nb, clockWords }) : !next.done && h('div', { class: 'notice row between' }, h('div', {}, h('small', { class: 'soft' }, 'Up next'), h('h2', {}, next.title)), h('a', { class: 'btn go', href: `#/n/${nb.id}/route/${next.id}` }, 'Open lesson')), h('p', { class: 'soft small' }, 'Press any stop to open that lesson.'), routeMap(), h('div', { class: 'row between' }, h('label', { class: 'field pace' }, 'New lessons', pace), !nb.course && again)];
   },
   notes() {
     const area = h('textarea', { rows: 22, value: nb.notes, 'aria-label': 'Notes in Markdown' });
@@ -519,6 +518,16 @@ const pages = {
   },
 };
 
+// One lesson, on a page of its own.
+function lessonPage(s) {
+  const all = nb.sections, i = all.indexOf(s), to = (x) => `#/n/${nb.id}/route/${x.id}`, first = all.find((x) => !x.done);
+  const rest = nb.nextAt && !s.done;
+  return [h('div', { class: 'row between' }, h('a', { href: `#/n/${nb.id}/route` }, '‹ Back to the route'), h('span', { class: 'soft' }, `Lesson ${i + 1} of ${all.length}`)),
+    !s.done && first !== s && !rest && h('p', { class: 'soft small' }, `You can start anywhere. The route suggests “${first.title}” first.`),
+    rest && h('div', { class: 'notice stack' }, h('h2', {}, s.title), h('p', {}, 'You reached the daily limit you chose for new lessons, so this one opens tomorrow.'), h('div', { class: 'row' }, h('button', { class: 'btn', onclick: (e) => busy(e.target, 'Opening', async () => { await api('PATCH', base(), { pace: 0 }); await render(); }) }, 'Turn off the limit and open it'))),
+    h('div', { id: 'lesson', class: 'stack wide' }, lesson(s)),
+    h('nav', { class: 'row between', 'aria-label': 'Other lessons' }, i > 0 ? h('a', { href: to(all[i - 1]) }, `‹ ${all[i - 1].title}`) : h('span', {}), i < all.length - 1 && h('a', { href: to(all[i + 1]) }, `${all[i + 1].title} ›`))];
+}
 // The route as a winding trail. It folds onto new rows to fit, so it never needs sideways scrolling.
 // A textbook's route is split into its units, each under its own heading.
 const unitsOf = (list) => list.reduce((all, s) => { if (all.length && all.at(-1).title === s.chapter) all.at(-1).list.push(s); else all.push({ title: s.chapter, list: [s] }); return all; }, []);
@@ -531,10 +540,10 @@ function routeParts() {
   return h('div', { class: 'stack wide' }, parts, nb.course && h('section', { class: 'group wide' }, h('h2', {}, 'Get ready for exams'), prepLinks(h, (k) => `#/textbooks/${nb.course}/${k}`, { chapters: all, midterm: nb.midterm }, nb.prep)));
 }
 function trail(list, offset) {
-  const next = nb.sections.find((s) => !s.done) || nb.sections.at(-1), cur = nb.sections.find((s) => s.id === openSection) || next;
+  const next = nb.sections.find((s) => !s.done) || nb.sections.at(-1);
   const reached = list.every((s) => s.done) ? list.length - 1 : list.indexOf(next);
   const stops = list.map((s, i) => {
-    const b = h('button', { class: `stop ${s.done ? 'done' : s === next ? 'now' : 'later'}`, type: 'button', 'aria-pressed': String(s === cur), onclick: () => { openSection = s.id; paint(); const at = $('#lesson'); at?.focus({ preventScroll: true }); at?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } }, h('span', {}, s.title));
+    const b = h('a', { class: `stop ${s.done ? 'done' : s === next ? 'now' : 'later'}`, href: `#/n/${nb.id}/route/${s.id}`, 'aria-label': `${s.title}${s.done ? ', finished' : ''}`, 'aria-current': s === next && !s.done && 'step' }, h('span', {}, s.title));
     b.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 43 41H5Z"/><text x="24" y="35">${offset + i + 1}</text></svg>`);
     return b;
   });
@@ -571,7 +580,7 @@ function classroom(s, o) {
     try {
       const got = await api('GET', `/notebooks/${id}`);
       if (location.hash !== at || !adopt(got)) return;
-      openSection = s.id; paint();
+      paint();
       if (taught) $('#checks')?.scrollIntoView({ block: 'start' });
     } catch (e) { toast(e.message); }
   } });
@@ -588,11 +597,11 @@ function lesson(s) {
       nb.mistakes = r.mistakes;
       if (!r.passed) { after.replaceChildren(h('p', {}, 'Look again at the ones marked wrong, then try once more.')); return; }
       const first = !s.done; s.done = 1; s.done_at ??= Date.now(); nb.nextAt = r.nextAt; drawShelf();
-      const book = nb; api('GET', base()).then((got) => { book.cards = got.cards; }).catch(() => {}); openSection = s.id; $('#progress')?.replaceWith(progressLine()); $('.route-map')?.replaceWith(routeMap()); burst($('.trail [aria-pressed=true]'));
+      const book = nb; api('GET', base()).then((got) => { book.cards = got.cards; }).catch(() => {}); burst(after);
       const next = nb.sections.find((x) => !x.done), chapterDone = s.chapter && nb.sections.every((x) => x.chapter !== s.chapter || x.done);
       if (first) { if (!next) celebrate(`You finished ${nb.title}!`, 'Every lesson done. That is a real climb.', true); else if (chapterDone) celebrate('Chapter complete!', s.chapter, true); else celebrate('Lesson done!', 'Its questions come back as cards tomorrow.'); }
       if (next && nb.nextAt) { after.replaceChildren(restCard({ h, nb, clockWords })); return; }
-      after.replaceChildren(h('div', { class: 'row' }, h('strong', {}, next ? 'Section done.' : 'That was the last section. Route complete.'), next && h('button', { class: 'btn go', onclick: () => { openSection = next.id; paint(); main.focus(); scrollTo(0, 0); } }, `Next: ${next.title}`)));
+      after.replaceChildren(h('div', { class: 'row' }, h('strong', {}, next ? 'Section done.' : 'That was the last section. Route complete.'), next && h('button', { class: 'btn go', onclick: () => go(`#/n/${nb.id}/route/${next.id}`) }, `Next: ${next.title}`)));
     }), after, reading(s));
 }
 function reading(s) {
@@ -843,13 +852,9 @@ async function render() {
   const mine = ++renderId, [, page, id] = location.hash.split('/');
   try {
     if (page === 'n') {
-      if (nb?.id !== Number(id)) openSection = null;
       const got = await api('GET', `/notebooks/${Number(id)}`);
       if (mine !== renderId) return;
       nb = got;
-      // A link to one lesson opens it once; after that the route is moved through by hand.
-      const [, , , tab, sid] = location.hash.split('/'), want = tab === 'route' && got.sections.find((s) => s.id === Number(sid));
-      if (want) { openSection = want.id; history.replaceState(null, '', `#/n/${got.id}/route`); current = location.hash; }
       if (got.cardJob?.busy) watchCards(got.id); if (!shelf.childElementCount) allFolders = await api('GET', '/folders'); paint(); enter(); await drawShelf();
     } else {
       nb = null; unguard();
