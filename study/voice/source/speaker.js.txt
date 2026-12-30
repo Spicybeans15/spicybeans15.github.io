@@ -1,0 +1,37 @@
+// The natural voice. It runs in a worker of its own, on the student's device: words go in, sound comes out, nothing is sent anywhere.
+import * as ort from 'onnxruntime-web/wasm';
+import { KokoroTTS } from 'kokoro-js';
+import { Tensor } from '@huggingface/transformers';
+
+const HERE = new URL('./', self.location.href), STORE = 'cairn-voice-1';
+ort.env.wasm.numThreads = 1; ort.env.wasm.wasmPaths = { mjs: new URL('engine.js', HERE).href };
+// Files are kept on the device after the first download.
+async function file(name, onBytes = () => {}) {
+  const url = new URL(name, HERE).href, box = await caches.open(STORE).catch(() => null), had = await box?.match(url);
+  if (had) { const b = new Uint8Array(await had.arrayBuffer()); onBytes(b.length); return b; }
+  const r = await fetch(url); if (!r.ok) throw new Error('The voice could not be downloaded.');
+  const parts = [], reader = r.body.getReader(); let size = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); size += value.length; onBytes(value.length); }
+  const out = new Uint8Array(size); let at = 0; for (const p of parts) { out.set(p, at); at += p.length; }
+  await box?.put(url, new Response(out)).catch(() => {});
+  return out;
+}
+let tts;
+async function load() {
+  const info = JSON.parse(new TextDecoder().decode(await file('voice.json'))), all = new Uint8Array(info.bytes); let got = 0, at = 0;
+  const count = (n) => { got += n; postMessage({ progress: Math.min(1, got / info.total) }); };
+  ort.env.wasm.wasmBinary = (await file('engine.wasm', count)).buffer;
+  for (const p of info.parts) { const b = await file(p, count); if (at + b.length > all.length) throw new Error('The voice did not download completely.'); all.set(b, at); at += b.length; }
+  if (at !== info.bytes) throw new Error('The voice did not download completely.');
+  const session = await ort.InferenceSession.create(all, { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
+  const model = async (x) => { const feeds = Object.fromEntries(Object.entries(x).map(([k, t]) => [k, new ort.Tensor(t.type, t.data, t.dims)])), out = await session.run(feeds); return { waveform: out.waveform ?? Object.values(out)[0] }; };
+  const tokenizer = (s) => { const ids = [...s].map((c) => info.vocab[c]).filter((n) => n !== undefined).slice(0, 510); return { input_ids: new Tensor('int64', BigInt64Array.from([0, ...ids, 0], BigInt), [1, ids.length + 2]) }; };
+  return new KokoroTTS(model, tokenizer);
+}
+let line = Promise.resolve();
+onmessage = ({ data: m }) => {
+  if (m.load) { tts ??= load(); tts.then(() => postMessage({ ready: true }), (e) => { tts = undefined; postMessage({ failed: e.message }); }); return; }
+  line = line.then(async () => {
+    try { const { audio } = await (await tts).generate(m.text, { voice: m.voice, speed: m.speed ?? 1 }); const own = audio.slice(); postMessage({ id: m.id, audio: own }, [own.buffer]); } catch (e) { postMessage({ id: m.id, error: e.message }); }
+  });
+};

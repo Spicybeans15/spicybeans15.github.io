@@ -1,0 +1,20 @@
+// Builds the natural voice into <study>/voice: the program and the voice files.
+import * as esbuild from 'esbuild'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const HERE = path.dirname(fileURLToPath(import.meta.url)), REG = path.join(HERE, '../fieldnote'), PART = 24e6;
+export async function speaker(OUT) {
+  const to = path.join(OUT, 'voice'), MODS = path.join(REG, 'node_modules'); fs.mkdirSync(to, { recursive: true });
+  await esbuild.build({ entryPoints: { speaker: path.join(HERE, 'src/speaker.js') }, outdir: to, bundle: true, minify: true, format: 'esm', target: 'es2022', platform: 'browser', conditions: ['onnxruntime-web-use-extern-wasm'], nodePaths: [MODS], logLevel: 'warning', legalComments: 'none', banner: { js: '/* Cairn’s voice program. Contains eSpeak NG. GNU GPL version 3; source and licenses: ../licenses.html */' }, plugins: [{ name: 'speaker', setup(b) {
+    b.onResolve({ filter: /^@huggingface\/transformers$/ }, () => ({ path: path.join(HERE, 'src/speaker-kit.js') }));
+    b.onResolve({ filter: /^(path|fs\/promises)$/ }, (a) => ({ path: a.path, namespace: 'none' })); b.onLoad({ filter: /.*/, namespace: 'none' }, () => ({ contents: 'export default undefined' }));
+    b.onLoad({ filter: /kokoro-js[\\/]dist[\\/]kokoro\.js$/ }, (a) => { const s = fs.readFileSync(a.path, 'utf8'), from = '`https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/voices/${e}.bin`'; if (s.split(from).length !== 2) throw new Error('kokoro-js changed'); return { contents: s.replace(from, () => 'new URL(`${e}.bin`,self.location.href).href'), loader: 'js' }; });
+  } }] });
+  fs.mkdirSync(path.join(to, 'source'), { recursive: true });
+  for (const f of ['src/speaker.js', 'src/speaker-kit.js', 'speaker-build.js']) fs.copyFileSync(path.join(HERE, f), path.join(to, 'source', `${path.basename(f)}.txt`));
+  const model = fs.readFileSync(path.join(REG, 'models/k/model_quantized.onnx')), parts = [];
+  for (let i = 0; i * PART < model.length; i++) { parts.push(`model-${i + 1}.bin`); fs.writeFileSync(path.join(to, parts[i]), model.subarray(i * PART, (i + 1) * PART)); }
+  const chars = JSON.parse(fs.readFileSync(path.join(REG, 'models/k/tokenizer.json'), 'utf8')).model.vocab;
+  fs.writeFileSync(path.join(to, 'voice.json'), JSON.stringify({ bytes: model.length, total: model.length + fs.statSync(path.join(MODS, 'onnxruntime-web/dist/ort-wasm-simd-threaded.wasm')).size, parts, vocab: chars }));
+  for (const v of ['af_heart', 'am_michael']) fs.copyFileSync(path.join(MODS, 'kokoro-js/voices', `${v}.bin`), path.join(to, `${v}.bin`));
+  for (const [f, name] of [['mjs', 'engine.js'], ['wasm', 'engine.wasm']]) fs.copyFileSync(path.join(MODS, 'onnxruntime-web/dist', `ort-wasm-simd-threaded.${f}`), path.join(to, name));
+}
+if (path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await speaker(path.join(HERE, 'dist/study'));

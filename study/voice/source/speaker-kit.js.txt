@@ -1,0 +1,5 @@
+// The little that kokoro-js needs from the Transformers library, which is far too big to send to a phone for this.
+export class Tensor { constructor(type, data, dims) { Object.assign(this, { type, data, dims }); } }
+export class RawAudio { constructor(audio, rate) { this.audio = audio; this.sampling_rate = rate; } }
+export const env = { backends: { onnx: { wasm: {} } } };
+export const StyleTextToSpeech2Model = {}, AutoTokenizer = {};
